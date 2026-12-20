@@ -1,0 +1,8 @@
+name = "almanac-fabric-1.20.1-1.26.11.1.jar"
+filename = "almanac-fabric-1.20.1-1.26.11.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Gi02250Z/versions/jrx4zGVm/almanac-fabric-1.20.1-1.26.11.1.jar"
+hash-format = "sha1"
+hash = "bec2ff989d20f48fb343f7096e038fd21183e22c"

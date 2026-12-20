@@ -1,0 +1,29 @@
+{
+ "id": "tiered:uncommon_ranged_4",
+ "verifiers": [
+  {
+   "tag": "c:bows"
+  },
+  {
+   "tag": "c:crossbows"
+  }
+ ],
+ "weight": 140,
+ "style": {
+  "color": "dark_green"
+ },
+ "attributes": [
+  {
+   "type": "generic.movement_speed",
+   "modifier": {
+    "name": "tiered:uncommon_ranged_4",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.03
+   },
+   "optional_equipment_slots": [
+    "MAINHAND",
+    "OFFHAND"
+   ]
+  }
+ ]
+}

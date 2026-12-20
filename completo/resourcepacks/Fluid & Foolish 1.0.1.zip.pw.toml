@@ -1,0 +1,8 @@
+name = "Fluid & Foolish 1.0.1.zip"
+filename = "Fluid & Foolish 1.0.1.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fQdwNxte/versions/UAp4jRDk/Fluid%20%26%20Foolish%201.0.1.zip"
+hash-format = "sha1"
+hash = "45a52f5456bc56686e1587dcc182c3e4601baec8"

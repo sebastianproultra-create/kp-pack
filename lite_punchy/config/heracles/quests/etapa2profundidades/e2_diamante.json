@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:diamond"
+    },
+    "title": "Diamantes",
+    "subtitle": "Bajo la capa de pizarra",
+    "description": [
+      "El diamante desbloquea la segunda armadura de clase."
+    ],
+    "groups": {
+      "Etapa 2 · Profundidades": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e1_campeon"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "minecraft:diamond",
+      "amount": 5,
+      "title": ""
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 5
+    }
+  }
+}

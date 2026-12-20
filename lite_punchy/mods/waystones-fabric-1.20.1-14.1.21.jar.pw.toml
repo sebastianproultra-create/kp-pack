@@ -1,0 +1,8 @@
+name = "waystones-fabric-1.20.1-14.1.21.jar"
+filename = "waystones-fabric-1.20.1-14.1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LOpKHB2A/versions/LcO5SBoa/waystones-fabric-1.20.1-14.1.21.jar"
+hash-format = "sha1"
+hash = "67c5264f0d728185099ace963a08a25bbc946097"

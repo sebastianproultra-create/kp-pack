@@ -1,0 +1,8 @@
+name = "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar"
+filename = "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
+hash-format = "sha1"
+hash = "0f6486d270a42d8004139b593fee2367756a3b2b"

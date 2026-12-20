@@ -1,0 +1,8 @@
+name = "Hafen_2.24.zip"
+filename = "Hafen_2.24.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/llj3y2ZH/versions/gvVQJWiP/Hafen_2.24.zip"
+hash-format = "sha1"
+hash = "89d384c95a00b36378af74485bb30f478c3fe460"

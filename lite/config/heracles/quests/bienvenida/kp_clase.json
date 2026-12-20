@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:nether_star"
+    },
+    "title": "Elige tu camino",
+    "subtitle": "El árbol de habilidades (F8)",
+    "description": [
+      "Pulsa F8. El árbol tiene dos pestañas:",
+      "",
+      "Clase: hechizos y mejoras de tu clase. Clases: Guerrero, Pícaro, Paladín,",
+      "Sacerdote, Arquero, Mago (arcano, fuego o hielo) y Mago elemental.",
+      "",
+      "Armas: una rama por tipo de arma. Cualquier clase puede subirla.",
+      "",
+      "Ganas puntos subiendo de nivel."
+    ],
+    "groups": {
+      "Bienvenida": {
+        "position": [
+          100,
+          -45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "kp_inicio"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Abrí el árbol y elegí clase"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 3
+    }
+  }
+}

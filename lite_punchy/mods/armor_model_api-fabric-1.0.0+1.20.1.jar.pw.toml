@@ -1,0 +1,8 @@
+name = "armor_model_api-fabric-1.0.0+1.20.1.jar"
+filename = "armor_model_api-fabric-1.0.0+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/onz2NN2n/versions/1yvucvYz/armor_model_api-fabric-1.0.0%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "29b81076f83852e7a162845cbbad0250f27ffffc"

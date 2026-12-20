@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "bosses_of_mass_destruction:ancient_anima"
+    },
+    "title": "Night Lich",
+    "subtitle": "Jefe del frío",
+    "description": [
+      "Vuela, invoca y dispara desde el aire. Llevad arcos o hechizos a distancia."
+    ],
+    "groups": {
+      "Etapa 3 · El Frío": {
+        "position": [
+          100,
+          -45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e3_torre"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Derrotamos al Night Lich"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 15
+    },
+    "r1": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:diamond",
+        "count": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+name = "Corgilib-Fabric-1.20.1-4.0.3.6.jar"
+filename = "Corgilib-Fabric-1.20.1-4.0.3.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ziOp6EO8/versions/pPMtrkJ7/Corgilib-Fabric-1.20.1-4.0.3.6.jar"
+hash-format = "sha1"
+hash = "1f03910c63924db2e6df9d295d42c0f919a6a990"

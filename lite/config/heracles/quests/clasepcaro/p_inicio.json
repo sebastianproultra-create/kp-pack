@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "rogues:iron_dagger"
+    },
+    "title": "El Pícaro",
+    "subtitle": "Rápido, crítico y esquivo",
+    "description": [
+      "Armas: dagas y hoces (y todo lo que diga «Daga» u «Hoz» en dorado).",
+      "Armadura: ligera, con velocidad de ataque y evasión.",
+      "En el árbol sube la rama Daga o la rama Hoz."
+    ],
+    "groups": {
+      "Clase · Pícaro": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "kp_clase"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Soy pícaro"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "rogues:flint_dagger",
+        "count": 1
+      }
+    }
+  }
+}

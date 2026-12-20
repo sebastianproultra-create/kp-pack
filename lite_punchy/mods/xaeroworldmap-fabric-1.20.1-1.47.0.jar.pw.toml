@@ -1,0 +1,8 @@
+name = "xaeroworldmap-fabric-1.20.1-1.47.0.jar"
+filename = "xaeroworldmap-fabric-1.20.1-1.47.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NcUtCpym/versions/rjV8OOdS/xaeroworldmap-fabric-1.20.1-1.47.0.jar"
+hash-format = "sha1"
+hash = "eab3fd66485e245c824de40657877c41df5d247d"

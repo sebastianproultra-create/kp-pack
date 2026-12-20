@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "mythicmetals:celestium_ingot"
+    },
+    "title": "Celestium",
+    "subtitle": "Metal del cielo",
+    "description": [
+      "Aleación de metales raros + caparazón de shulker."
+    ],
+    "groups": {
+      "Etapa 5 · El End": {
+        "position": [
+          300,
+          -45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e5_end"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "mythicmetals:celestium_ingot",
+      "amount": 1,
+      "title": ""
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 20
+    }
+  }
+}

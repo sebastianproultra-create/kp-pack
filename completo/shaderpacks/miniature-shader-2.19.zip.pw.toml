@@ -1,0 +1,8 @@
+name = "miniature-shader-2.19.zip"
+filename = "miniature-shader-2.19.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UaS8ROxa/versions/LWmZ94RG/miniature-shader-2.19.zip"
+hash-format = "sha1"
+hash = "f66501ebcc5197f72ef19065eb0fa851707d7f9f"

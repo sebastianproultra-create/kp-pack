@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "armory_rpgs:slayer_armor_chest"
+    },
+    "title": "Etapa 5: leyenda",
+    "subtitle": "Defensa 16 + dureza 2",
+    "description": [
+      "Armadura Deathmantle o Slayer (de Armory, con cristales de mejora).",
+      "Legendarias: Mehrunes' Razor, Pure Moonlight Shortsword y guadañas de Darkin."
+    ],
+    "groups": {
+      "Clase · Pícaro": {
+        "position": [
+          400,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "p_4"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Tengo Deathmantle o Slayer"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 30
+    }
+  }
+}

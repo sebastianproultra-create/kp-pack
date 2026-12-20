@@ -1,0 +1,8 @@
+name = "mrpgc_skill_tree-fabric-1.3.0+1.20.1.jar"
+filename = "mrpgc_skill_tree-fabric-1.3.0+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3OYmNUDq/versions/DhdvPyv8/mrpgc_skill_tree-fabric-1.3.0%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "5b9eb536c96bb71d1ae29b88ca8f791f0339bca2"

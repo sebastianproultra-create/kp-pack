@@ -1,0 +1,8 @@
+name = "dungeons-and-taverns-3.0.3.f.jar"
+filename = "dungeons-and-taverns-3.0.3.f.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tpehi7ww/versions/d1sY0JqV/dungeons-and-taverns-3.0.3.f.jar"
+hash-format = "sha1"
+hash = "b1b86b4615d078fb592e9f067c94f9f97c6e2f25"

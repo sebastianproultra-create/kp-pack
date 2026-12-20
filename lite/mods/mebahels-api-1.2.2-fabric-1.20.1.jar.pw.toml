@@ -1,0 +1,8 @@
+name = "mebahels-api-1.2.2-fabric-1.20.1.jar"
+filename = "mebahels-api-1.2.2-fabric-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7PmL8Hql/versions/xbkqyFv8/mebahels-api-1.2.2-fabric-1.20.1.jar"
+hash-format = "sha1"
+hash = "8a32283d331a796d2e4b43300eb94b3d1baa06b4"

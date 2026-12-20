@@ -1,0 +1,8 @@
+name = "crittersandcompanions-fabric-1.20.1-2.7.2.jar"
+filename = "crittersandcompanions-fabric-1.20.1-2.7.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/W46Shfcb/crittersandcompanions-fabric-1.20.1-2.7.2.jar"
+hash-format = "sha1"
+hash = "59d67212e8fa8dae7631ac49325747bcd4ee7eec"

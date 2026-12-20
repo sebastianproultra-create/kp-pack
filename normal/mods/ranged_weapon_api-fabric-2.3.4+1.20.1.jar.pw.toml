@@ -1,0 +1,8 @@
+name = "ranged_weapon_api-fabric-2.3.4+1.20.1.jar"
+filename = "ranged_weapon_api-fabric-2.3.4+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AqaIIO6D/versions/7VQ4OHzQ/ranged_weapon_api-fabric-2.3.4%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "4d746baec038cc9bd445877232e16136678e3a1f"

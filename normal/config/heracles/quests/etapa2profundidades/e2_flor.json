@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "bosses_of_mass_destruction:void_thorn"
+    },
+    "title": "Void Blossom",
+    "subtitle": "Jefe de las cavernas",
+    "description": [
+      "Una flor gigante que lanza espinas desde el suelo. Vive en una caverna profunda."
+    ],
+    "groups": {
+      "Etapa 2 · Profundidades": {
+        "position": [
+          200,
+          -45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e2_mazmorra"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:structure",
+      "structures": "bosses_of_mass_destruction:void_blossom",
+      "title": "Encuentra su caverna"
+    },
+    "t1": {
+      "type": "heracles:check",
+      "title": "Derrotamos al Void Blossom"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 10
+    },
+    "r1": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:diamond",
+        "count": 3
+      }
+    }
+  }
+}

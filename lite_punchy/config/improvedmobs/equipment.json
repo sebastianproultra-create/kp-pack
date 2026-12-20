@@ -1,0 +1,3364 @@
+{
+  "__comment": [
+    "Mobs will be able to equip items declared here",
+    "The first number is the weight while the second number is the quality",
+    "Weight is the weight of an item. Higher weight means that the item is more likely to get choosen",
+    "Quality is a modifier applied to the weight. The final weight used is weight + quality * current difficulty"
+  ],
+  "MAINHAND": {
+    "aquamirae:coral_lance": [
+      3237,
+      4.662123
+    ],
+    "aquamirae:dagger_of_greed": [
+      5678,
+      0.019699998
+    ],
+    "aquamirae:divider": [
+      2045,
+      7.172319
+    ],
+    "aquamirae:fin_cutter": [
+      4110,
+      2.0735214
+    ],
+    "aquamirae:poisoned_blade": [
+      4981,
+      0.94598794
+    ],
+    "aquamirae:remnants_saber": [
+      5661,
+      0.021399999
+    ],
+    "aquamirae:sweet_lance": [
+      3237,
+      4.662123
+    ],
+    "aquamirae:terrible_sword": [
+      4535,
+      1.5193686
+    ],
+    "aquamirae:whisper_of_the_abyss": [
+      3237,
+      4.662123
+    ],
+    "archers:composite_longbow": [
+      3145,
+      4.861489
+    ],
+    "archers:diamond_spear": [
+      3132,
+      4.889481
+    ],
+    "archers:flint_spear": [
+      5609,
+      0.026599998
+    ],
+    "archers:golden_spear": [
+      5794,
+      0.0081
+    ],
+    "archers:heavy_crossbow": [
+      1409,
+      8.496547
+    ],
+    "archers:iron_spear": [
+      5385,
+      0.049
+    ],
+    "archers:mechanic_shortbow": [
+      953,
+      9.447597
+    ],
+    "archers:netherite_heavy_crossbow": [
+      469,
+      10.4594755
+    ],
+    "archers:netherite_longbow": [
+      13,
+      11.415394
+    ],
+    "archers:netherite_rapid_crossbow": [
+      469,
+      10.4594755
+    ],
+    "archers:netherite_shortbow": [
+      13,
+      11.415394
+    ],
+    "archers:netherite_spear": [
+      2304,
+      6.632802
+    ],
+    "archers:rapid_crossbow": [
+      1409,
+      8.496547
+    ],
+    "archers:royal_longbow": [
+      953,
+      9.447597
+    ],
+    "bards_rpg:diamond_harp_crossbow": [
+      1409,
+      8.496547
+    ],
+    "bards_rpg:diamond_rapier": [
+      3171,
+      4.8053827
+    ],
+    "bards_rpg:golden_rapier": [
+      5806,
+      0.0069
+    ],
+    "bards_rpg:harp_crossbow": [
+      3601,
+      3.826627
+    ],
+    "bards_rpg:iron_rapier": [
+      5414,
+      0.0461
+    ],
+    "bards_rpg:netherite_harp_crossbow": [
+      469,
+      10.4594755
+    ],
+    "bards_rpg:netherite_rapier": [
+      2336,
+      6.5660825
+    ],
+    "deeperdarker:resonarium_axe": [
+      3695,
+      3.5768492
+    ],
+    "deeperdarker:resonarium_sword": [
+      3757,
+      3.385685
+    ],
+    "deeperdarker:warden_axe": [
+      1363,
+      8.592401
+    ],
+    "deeperdarker:warden_sword": [
+      1441,
+      8.429875
+    ],
+    "graveyard:bone_dagger": [
+      5609,
+      0.026599998
+    ],
+    "mebahelcreaturesdraugr:bow/ancient_nord/ancient_nord_bow": [
+      2795,
+      5.6053925
+    ],
+    "mebahelcreaturesdraugr:bow/dragonbone_bow": [
+      875,
+      9.610488
+    ],
+    "mebahelcreaturesdraugr:bow/ebony_bow": [
+      1515,
+      8.275727
+    ],
+    "mebahelcreaturesdraugr:bow/stalhrim_bow": [
+      1515,
+      8.275727
+    ],
+    "mebahelcreaturesdraugr:stalhrim_sword": [
+      3136,
+      4.8808722
+    ],
+    "mebahelcreaturesdraugr:weapon/ancient_nord/ancient_nord_axe": [
+      4615,
+      1.4160495
+    ],
+    "mebahelcreaturesdraugr:weapon/ancient_nord/ancient_nord_sword": [
+      4642,
+      1.3812455
+    ],
+    "mebahelcreaturesdraugr:weapon/dragonbone/dragonbone_axe": [
+      885,
+      9.5896
+    ],
+    "mebahelcreaturesdraugr:weapon/dragonbone/dragonbone_dagger": [
+      996,
+      9.357827
+    ],
+    "mebahelcreaturesdraugr:weapon/dragonbone/dragonbone_greatsword": [
+      879,
+      9.602134
+    ],
+    "mebahelcreaturesdraugr:weapon/dragonbone/dragonbone_mace": [
+      926,
+      9.503976
+    ],
+    "mebahelcreaturesdraugr:weapon/ebony/ebony_axe": [
+      2205,
+      6.8391137
+    ],
+    "mebahelcreaturesdraugr:weapon/ebony/ebony_dagger": [
+      2304,
+      6.632802
+    ],
+    "mebahelcreaturesdraugr:weapon/ebony/ebony_greatsword": [
+      2164,
+      6.9245186
+    ],
+    "mebahelcreaturesdraugr:weapon/ebony/ebony_mace": [
+      2242,
+      6.762023
+    ],
+    "minecraft:bow": [
+      3307,
+      4.508568
+    ],
+    "minecraft:crossbow": [
+      3601,
+      3.826627
+    ],
+    "minecraft:diamond_axe": [
+      3070,
+      5.022479
+    ],
+    "minecraft:diamond_sword": [
+      3132,
+      4.889481
+    ],
+    "minecraft:enchanted_book": [
+      4275,
+      1.8573177
+    ],
+    "minecraft:golden_axe": [
+      5731,
+      0.014399999
+    ],
+    "minecraft:golden_sword": [
+      5794,
+      0.0081
+    ],
+    "minecraft:iron_axe": [
+      5298,
+      0.51635593
+    ],
+    "minecraft:iron_sword": [
+      5385,
+      0.049
+    ],
+    "minecraft:lingering_potion{Potion:\"minecraft:harming\"}": [
+      4375,
+      1.7269388
+    ],
+    "minecraft:netherite_axe": [
+      2234,
+      6.778693
+    ],
+    "minecraft:netherite_sword": [
+      2304,
+      6.632802
+    ],
+    "minecraft:snowball": [
+      5325,
+      0.46844563
+    ],
+    "minecraft:splash_potion{Potion:\"minecraft:harming\"}": [
+      4375,
+      1.7269388
+    ],
+    "minecraft:stone_axe": [
+      5501,
+      0.0374
+    ],
+    "minecraft:stone_sword": [
+      5609,
+      0.026599998
+    ],
+    "minecraft:tnt": [
+      4175,
+      1.9881918
+    ],
+    "minecraft:trident": [
+      3375,
+      4.357304
+    ],
+    "minecraft:wooden_axe": [
+      5685,
+      0.019
+    ],
+    "minecraft:wooden_sword": [
+      5748,
+      0.0127
+    ],
+    "mythicmetals:adamantite_axe": [
+      3905,
+      2.3439429
+    ],
+    "mythicmetals:adamantite_sword": [
+      4016,
+      2.1972775
+    ],
+    "mythicmetals:aquarium_axe": [
+      4983,
+      0.9434178
+    ],
+    "mythicmetals:aquarium_sword": [
+      5037,
+      0.87388456
+    ],
+    "mythicmetals:banglum_axe": [
+      5314,
+      0.48897007
+    ],
+    "mythicmetals:banglum_sword": [
+      5368,
+      0.33213976
+    ],
+    "mythicmetals:bronze_axe": [
+      5139,
+      0.74107856
+    ],
+    "mythicmetals:bronze_sword": [
+      5197,
+      0.66355544
+    ],
+    "mythicmetals:carmot_axe": [
+      3802,
+      3.2142005
+    ],
+    "mythicmetals:carmot_sword": [
+      3864,
+      2.7374742
+    ],
+    "mythicmetals:celestium_axe": [
+      1440,
+      8.431959
+    ],
+    "mythicmetals:celestium_sword": [
+      1506,
+      8.294472
+    ],
+    "mythicmetals:copper_axe": [
+      5454,
+      0.0421
+    ],
+    "mythicmetals:copper_sword": [
+      5504,
+      0.0371
+    ],
+    "mythicmetals:durasteel_axe": [
+      4311,
+      1.8103237
+    ],
+    "mythicmetals:durasteel_sword": [
+      4377,
+      1.7243363
+    ],
+    "mythicmetals:gilded_midas_gold_sword": [
+      4058,
+      2.1419308
+    ],
+    "mythicmetals:hallowed_axe": [
+      2273,
+      6.697421
+    ],
+    "mythicmetals:hallowed_sword": [
+      2368,
+      6.4993424
+    ],
+    "mythicmetals:kyber_axe": [
+      4229,
+      1.9174588
+    ],
+    "mythicmetals:kyber_sword": [
+      4287,
+      1.8416458
+    ],
+    "mythicmetals:legendary_banglum_axe": [
+      3918,
+      2.326737
+    ],
+    "mythicmetals:legendary_banglum_sword": [
+      3988,
+      2.2342207
+    ],
+    "mythicmetals:metallurgium_axe": [
+      517,
+      10.359001
+    ],
+    "mythicmetals:metallurgium_sword": [
+      566,
+      10.256462
+    ],
+    "mythicmetals:midas_gold_sword": [
+      5275,
+      0.5526204
+    ],
+    "mythicmetals:mythril_axe": [
+      3065,
+      5.033171
+    ],
+    "mythicmetals:mythril_sword": [
+      3127,
+      4.900237
+    ],
+    "mythicmetals:orichalcum_axe": [
+      2205,
+      6.8391137
+    ],
+    "mythicmetals:orichalcum_sword": [
+      2275,
+      6.693252
+    ],
+    "mythicmetals:osmium_axe": [
+      4612,
+      1.4199187
+    ],
+    "mythicmetals:osmium_sword": [
+      4670,
+      1.3451859
+    ],
+    "mythicmetals:palladium_axe": [
+      3608,
+      3.808981
+    ],
+    "mythicmetals:palladium_sword": [
+      3674,
+      3.6355927
+    ],
+    "mythicmetals:prometheum_axe": [
+      3184,
+      4.777264
+    ],
+    "mythicmetals:prometheum_sword": [
+      3254,
+      4.6250005
+    ],
+    "mythicmetals:quadrillum_axe": [
+      5189,
+      0.67440087
+    ],
+    "mythicmetals:quadrillum_sword": [
+      5248,
+      0.59247464
+    ],
+    "mythicmetals:red_aegis_sword": [
+      1950,
+      7.370086
+    ],
+    "mythicmetals:royal_midas_gold_sword": [
+      2074,
+      7.1119385
+    ],
+    "mythicmetals:runite_axe": [
+      3441,
+      4.207815
+    ],
+    "mythicmetals:runite_sword": [
+      3505,
+      4.0593624
+    ],
+    "mythicmetals:star_platinum_axe": [
+      3476,
+      4.127136
+    ],
+    "mythicmetals:star_platinum_sword": [
+      3546,
+      3.9617841
+    ],
+    "mythicmetals:steel_axe": [
+      4550,
+      1.4999734
+    ],
+    "mythicmetals:steel_sword": [
+      4608,
+      1.425078
+    ],
+    "mythicmetals:stormyx_axe": [
+      3487,
+      4.1015363
+    ],
+    "mythicmetals:stormyx_sword": [
+      3553,
+      3.9448824
+    ],
+    "mythicmetals:tidesinger_axe": [
+      3627,
+      3.7604628
+    ],
+    "mythicmetals:tidesinger_sword": [
+      3689,
+      3.5938609
+    ],
+    "mythicmetals:white_aegis_sword": [
+      2167,
+      6.9182696
+    ],
+    "paladins:diamond_claymore": [
+      2997,
+      5.17817
+    ],
+    "paladins:diamond_great_hammer": [
+      2974,
+      5.227054
+    ],
+    "paladins:diamond_mace": [
+      3060,
+      5.04386
+    ],
+    "paladins:golden_claymore": [
+      5752,
+      0.0123
+    ],
+    "paladins:golden_great_hammer": [
+      5715,
+      0.015999999
+    ],
+    "paladins:golden_mace": [
+      5772,
+      0.010299999
+    ],
+    "paladins:iron_claymore": [
+      5288,
+      0.53247225
+    ],
+    "paladins:iron_great_hammer": [
+      5219,
+      0.63336974
+    ],
+    "paladins:iron_mace": [
+      5331,
+      0.45638117
+    ],
+    "paladins:netherite_claymore": [
+      2183,
+      6.884942
+    ],
+    "paladins:netherite_great_hammer": [
+      2148,
+      6.957843
+    ],
+    "paladins:netherite_mace": [
+      2210,
+      6.8286967
+    ],
+    "paladins:stone_claymore": [
+      5541,
+      0.0334
+    ],
+    "paladins:stone_great_hammer": [
+      5483,
+      0.039199997
+    ],
+    "paladins:wooden_great_hammer": [
+      5669,
+      0.020599999
+    ],
+    "rogues:diamond_dagger": [
+      3178,
+      4.790248
+    ],
+    "rogues:diamond_double_axe": [
+      3060,
+      5.04386
+    ],
+    "rogues:diamond_glaive": [
+      3103,
+      4.951788
+    ],
+    "rogues:diamond_sickle": [
+      3157,
+      4.8356147
+    ],
+    "rogues:flint_dagger": [
+      5632,
+      0.024299998
+    ],
+    "rogues:golden_dagger": [
+      5810,
+      0.0064999997
+    ],
+    "rogues:golden_double_axe": [
+      5772,
+      0.010299999
+    ],
+    "rogues:golden_glaive": [
+      5786,
+      0.0089
+    ],
+    "rogues:golden_sickle": [
+      5803,
+      0.0071999994
+    ],
+    "rogues:iron_dagger": [
+      5419,
+      0.045599997
+    ],
+    "rogues:iron_double_axe": [
+      5331,
+      0.45638117
+    ],
+    "rogues:iron_glaive": [
+      5366,
+      0.3462419
+    ],
+    "rogues:iron_sickle": [
+      5405,
+      0.047
+    ],
+    "rogues:netherite_dagger": [
+      2365,
+      6.5056
+    ],
+    "rogues:netherite_double_axe": [
+      2210,
+      6.8286967
+    ],
+    "rogues:netherite_glaive": [
+      2268,
+      6.7078414
+    ],
+    "rogues:netherite_sickle": [
+      2336,
+      6.5660825
+    ],
+    "rogues:stone_double_axe": [
+      5574,
+      0.0301
+    ],
+    "simplyswords:arcanethyst": [
+      70,
+      11.295764
+    ],
+    "simplyswords:awakened_lichblade": [
+      70,
+      11.295764
+    ],
+    "simplyswords:bloodwake": [
+      226,
+      10.968559
+    ],
+    "simplyswords:bramblethorn": [
+      164,
+      11.098565
+    ],
+    "simplyswords:brimstone_claymore": [
+      80,
+      11.274778
+    ],
+    "simplyswords:caelestis": [
+      80,
+      11.274778
+    ],
+    "simplyswords:chompolotl": [
+      251,
+      10.916151
+    ],
+    "simplyswords:dawnquiver": [
+      80,
+      11.274778
+    ],
+    "simplyswords:decaying_relic": [
+      127,
+      11.176172
+    ],
+    "simplyswords:diamond_chakram": [
+      3157,
+      4.8356147
+    ],
+    "simplyswords:diamond_claymore": [
+      3070,
+      5.022479
+    ],
+    "simplyswords:diamond_cutlass": [
+      3132,
+      4.889481
+    ],
+    "simplyswords:diamond_glaive": [
+      3132,
+      4.889481
+    ],
+    "simplyswords:diamond_greataxe": [
+      3033,
+      5.1015
+    ],
+    "simplyswords:diamond_greathammer": [
+      2992,
+      5.1888037
+    ],
+    "simplyswords:diamond_halberd": [
+      3033,
+      5.1015
+    ],
+    "simplyswords:diamond_katana": [
+      3132,
+      4.889481
+    ],
+    "simplyswords:diamond_longsword": [
+      3132,
+      4.889481
+    ],
+    "simplyswords:diamond_rapier": [
+      3157,
+      4.8356147
+    ],
+    "simplyswords:diamond_sai": [
+      3195,
+      4.753436
+    ],
+    "simplyswords:diamond_scythe": [
+      3103,
+      4.951788
+    ],
+    "simplyswords:diamond_spear": [
+      3132,
+      4.889481
+    ],
+    "simplyswords:diamond_twinblade": [
+      3132,
+      4.889481
+    ],
+    "simplyswords:diamond_warglaive": [
+      3132,
+      4.889481
+    ],
+    "simplyswords:dormant_relic": [
+      164,
+      11.098565
+    ],
+    "simplyswords:dreadwhisper": [
+      164,
+      11.098565
+    ],
+    "simplyswords:emberblade": [
+      164,
+      11.098565
+    ],
+    "simplyswords:emberlash": [
+      251,
+      10.916151
+    ],
+    "simplyswords:enigma": [
+      70,
+      11.295764
+    ],
+    "simplyswords:flamewind": [
+      164,
+      11.098565
+    ],
+    "simplyswords:frostfall": [
+      86,
+      11.26219
+    ],
+    "simplyswords:gloampiercer": [
+      127,
+      11.176172
+    ],
+    "simplyswords:gold_chakram": [
+      5807,
+      0.0068
+    ],
+    "simplyswords:gold_claymore": [
+      5756,
+      0.011899999
+    ],
+    "simplyswords:gold_cutlass": [
+      5794,
+      0.0081
+    ],
+    "simplyswords:gold_glaive": [
+      5794,
+      0.0081
+    ],
+    "simplyswords:gold_greataxe": [
+      5731,
+      0.014399999
+    ],
+    "simplyswords:gold_greathammer": [
+      5702,
+      0.0173
+    ],
+    "simplyswords:gold_halberd": [
+      5731,
+      0.014399999
+    ],
+    "simplyswords:gold_katana": [
+      5794,
+      0.0081
+    ],
+    "simplyswords:gold_longsword": [
+      5794,
+      0.0081
+    ],
+    "simplyswords:gold_rapier": [
+      5807,
+      0.0068
+    ],
+    "simplyswords:gold_sai": [
+      5821,
+      0.0053999997
+    ],
+    "simplyswords:gold_scythe": [
+      5777,
+      0.009799999
+    ],
+    "simplyswords:gold_spear": [
+      5794,
+      0.0081
+    ],
+    "simplyswords:gold_twinblade": [
+      5794,
+      0.0081
+    ],
+    "simplyswords:gold_warglaive": [
+      5794,
+      0.0081
+    ],
+    "simplyswords:harbinger": [
+      164,
+      11.098565
+    ],
+    "simplyswords:hearthflame": [
+      58,
+      11.320946
+    ],
+    "simplyswords:hiveheart": [
+      70,
+      11.295764
+    ],
+    "simplyswords:icewhisper": [
+      70,
+      11.295764
+    ],
+    "simplyswords:ionbound_stormscale": [
+      164,
+      11.098565
+    ],
+    "simplyswords:iron_chakram": [
+      5406,
+      0.0469
+    ],
+    "simplyswords:iron_claymore": [
+      5331,
+      0.45638117
+    ],
+    "simplyswords:iron_cutlass": [
+      5385,
+      0.049
+    ],
+    "simplyswords:iron_glaive": [
+      5385,
+      0.049
+    ],
+    "simplyswords:iron_greataxe": [
+      5298,
+      0.51635593
+    ],
+    "simplyswords:iron_greathammer": [
+      5261,
+      0.57356006
+    ],
+    "simplyswords:iron_halberd": [
+      5298,
+      0.51635593
+    ],
+    "simplyswords:iron_katana": [
+      5385,
+      0.049
+    ],
+    "simplyswords:iron_longsword": [
+      5385,
+      0.049
+    ],
+    "simplyswords:iron_rapier": [
+      5406,
+      0.0469
+    ],
+    "simplyswords:iron_sai": [
+      5436,
+      0.043899998
+    ],
+    "simplyswords:iron_scythe": [
+      5360,
+      0.37663084
+    ],
+    "simplyswords:iron_spear": [
+      5385,
+      0.049
+    ],
+    "simplyswords:iron_twinblade": [
+      5385,
+      0.049
+    ],
+    "simplyswords:iron_warglaive": [
+      5385,
+      0.049
+    ],
+    "simplyswords:livyatan": [
+      127,
+      11.176172
+    ],
+    "simplyswords:magiblade": [
+      164,
+      11.098565
+    ],
+    "simplyswords:magiscythe": [
+      127,
+      11.176172
+    ],
+    "simplyswords:magispear": [
+      127,
+      11.176172
+    ],
+    "simplyswords:mjolnir": [
+      164,
+      11.098565
+    ],
+    "simplyswords:molten_edge": [
+      127,
+      11.176172
+    ],
+    "simplyswords:netherite_chakram": [
+      2333,
+      6.5723376
+    ],
+    "simplyswords:netherite_claymore": [
+      2234,
+      6.778693
+    ],
+    "simplyswords:netherite_cutlass": [
+      2304,
+      6.632802
+    ],
+    "simplyswords:netherite_glaive": [
+      2304,
+      6.632802
+    ],
+    "simplyswords:netherite_greataxe": [
+      2193,
+      6.8641124
+    ],
+    "simplyswords:netherite_greathammer": [
+      2187,
+      6.876611
+    ],
+    "simplyswords:netherite_halberd": [
+      2193,
+      6.8641124
+    ],
+    "simplyswords:netherite_katana": [
+      2304,
+      6.632802
+    ],
+    "simplyswords:netherite_longsword": [
+      2304,
+      6.632802
+    ],
+    "simplyswords:netherite_rapier": [
+      2333,
+      6.5723376
+    ],
+    "simplyswords:netherite_sai": [
+      2379,
+      6.476395
+    ],
+    "simplyswords:netherite_scythe": [
+      2271,
+      6.701589
+    ],
+    "simplyswords:netherite_spear": [
+      2304,
+      6.632802
+    ],
+    "simplyswords:netherite_twinblade": [
+      2304,
+      6.632802
+    ],
+    "simplyswords:netherite_warglaive": [
+      2304,
+      6.632802
+    ],
+    "simplyswords:ribboncleaver": [
+      70,
+      11.295764
+    ],
+    "simplyswords:riftmane": [
+      80,
+      11.274778
+    ],
+    "simplyswords:righteous_relic": [
+      164,
+      11.098565
+    ],
+    "simplyswords:runic_chakram": [
+      2304,
+      6.632802
+    ],
+    "simplyswords:runic_claymore": [
+      2193,
+      6.8641124
+    ],
+    "simplyswords:runic_cutlass": [
+      2271,
+      6.701589
+    ],
+    "simplyswords:runic_glaive": [
+      2271,
+      6.701589
+    ],
+    "simplyswords:runic_greataxe": [
+      2187,
+      6.876611
+    ],
+    "simplyswords:runic_greathammer": [
+      2177,
+      6.8974404
+    ],
+    "simplyswords:runic_halberd": [
+      2187,
+      6.876611
+    ],
+    "simplyswords:runic_katana": [
+      2271,
+      6.701589
+    ],
+    "simplyswords:runic_longsword": [
+      2271,
+      6.701589
+    ],
+    "simplyswords:runic_rapier": [
+      2304,
+      6.632802
+    ],
+    "simplyswords:runic_sai": [
+      2358,
+      6.5202
+    ],
+    "simplyswords:runic_scythe": [
+      2234,
+      6.778693
+    ],
+    "simplyswords:runic_spear": [
+      2271,
+      6.701589
+    ],
+    "simplyswords:runic_twinblade": [
+      2271,
+      6.701589
+    ],
+    "simplyswords:runic_warglaive": [
+      2271,
+      6.701589
+    ],
+    "simplyswords:shadowsting": [
+      226,
+      10.968559
+    ],
+    "simplyswords:slumbering_lichblade": [
+      70,
+      11.295764
+    ],
+    "simplyswords:soulkeeper": [
+      58,
+      11.320946
+    ],
+    "simplyswords:soulpyre": [
+      70,
+      11.295764
+    ],
+    "simplyswords:soulrender": [
+      164,
+      11.098565
+    ],
+    "simplyswords:soulstalker": [
+      164,
+      11.098565
+    ],
+    "simplyswords:soulstealer": [
+      251,
+      10.916151
+    ],
+    "simplyswords:stars_edge": [
+      164,
+      11.098565
+    ],
+    "simplyswords:stormbringer": [
+      164,
+      11.098565
+    ],
+    "simplyswords:storms_edge": [
+      164,
+      11.098565
+    ],
+    "simplyswords:stormscale": [
+      164,
+      11.098565
+    ],
+    "simplyswords:sunfire": [
+      164,
+      11.098565
+    ],
+    "simplyswords:sword_on_a_stick": [
+      5710,
+      0.0165
+    ],
+    "simplyswords:tainted_relic": [
+      164,
+      11.098565
+    ],
+    "simplyswords:tempest": [
+      251,
+      10.916151
+    ],
+    "simplyswords:the_devourer": [
+      80,
+      11.274778
+    ],
+    "simplyswords:thunderbrand": [
+      70,
+      11.295764
+    ],
+    "simplyswords:toxic_longsword": [
+      164,
+      11.098565
+    ],
+    "simplyswords:twisted_blade": [
+      251,
+      10.916151
+    ],
+    "simplyswords:waking_lichblade": [
+      70,
+      11.295764
+    ],
+    "simplyswords:watcher_claymore": [
+      80,
+      11.274778
+    ],
+    "simplyswords:watching_warglaive": [
+      164,
+      11.098565
+    ],
+    "simplyswords:waxweaver": [
+      80,
+      11.274778
+    ],
+    "simplyswords:whisperwind": [
+      164,
+      11.098565
+    ],
+    "simplyswords:wickpiercer": [
+      127,
+      11.176172
+    ],
+    "simplyswords:wraithfang": [
+      226,
+      10.968559
+    ],
+    "simplyswords:wraithmaw": [
+      226,
+      10.968559
+    ],
+    "soulsweapons:bloodlust": [
+      3173,
+      4.8010597
+    ],
+    "soulsweapons:bloodthirster": [
+      2384,
+      6.4659643
+    ],
+    "soulsweapons:bluemoon_greatsword": [
+      2771,
+      5.655892
+    ],
+    "soulsweapons:bluemoon_shortsword": [
+      2800,
+      5.594865
+    ],
+    "soulsweapons:chungus_staff": [
+      3585,
+      3.866548
+    ],
+    "soulsweapons:comet_spear": [
+      2771,
+      5.655892
+    ],
+    "soulsweapons:crucible_sword": [
+      2738,
+      5.725262
+    ],
+    "soulsweapons:dark_moon_greatsword": [
+      2701,
+      5.802954
+    ],
+    "soulsweapons:darkin_blade": [
+      2273,
+      6.697421
+    ],
+    "soulsweapons:darkin_scythe": [
+      2654,
+      5.9015265
+    ],
+    "soulsweapons:darkin_scythe_pre": [
+      2738,
+      5.725262
+    ],
+    "soulsweapons:darkmoon_longbow": [
+      1275,
+      8.775823
+    ],
+    "soulsweapons:dawnbreaker": [
+      2771,
+      5.655892
+    ],
+    "soulsweapons:dragon_staff": [
+      2771,
+      5.655892
+    ],
+    "soulsweapons:dragonbane": [
+      2738,
+      5.725262
+    ],
+    "soulsweapons:dragonslayer_swordspear": [
+      2771,
+      5.655892
+    ],
+    "soulsweapons:draugr": [
+      2890,
+      5.405014
+    ],
+    "soulsweapons:draupnir_spear": [
+      2771,
+      5.655892
+    ],
+    "soulsweapons:empowered_dawnbreaker": [
+      2701,
+      5.802954
+    ],
+    "soulsweapons:excalibur": [
+      1425,
+      8.463211
+    ],
+    "soulsweapons:featherlight": [
+      2771,
+      5.655892
+    ],
+    "soulsweapons:forlorn_scythe": [
+      3033,
+      5.1015
+    ],
+    "soulsweapons:freyr_sword": [
+      2800,
+      5.594865
+    ],
+    "soulsweapons:frostmourne": [
+      2660,
+      5.88895
+    ],
+    "soulsweapons:galeforce": [
+      1475,
+      8.359047
+    ],
+    "soulsweapons:glaive_of_hodir": [
+      2771,
+      5.655892
+    ],
+    "soulsweapons:guts_sword": [
+      3074,
+      5.0139213
+    ],
+    "soulsweapons:holy_greatsword": [
+      3144,
+      4.8636436
+    ],
+    "soulsweapons:holy_moonlight_greatsword": [
+      2701,
+      5.802954
+    ],
+    "soulsweapons:holy_moonlight_sword": [
+      2800,
+      5.594865
+    ],
+    "soulsweapons:kirkhammer": [
+      3111,
+      4.934618
+    ],
+    "soulsweapons:kraken_slayer": [
+      1559,
+      8.184088
+    ],
+    "soulsweapons:kraken_slayer_crossbow": [
+      2015,
+      7.234774
+    ],
+    "soulsweapons:leviathan_axe": [
+      2701,
+      5.802954
+    ],
+    "soulsweapons:lich_bane": [
+      2800,
+      5.594865
+    ],
+    "soulsweapons:master_sword": [
+      2771,
+      5.655892
+    ],
+    "soulsweapons:mehrunes_razor": [
+      2825,
+      5.542202
+    ],
+    "soulsweapons:mjolnir": [
+      2738,
+      5.725262
+    ],
+    "soulsweapons:moonlight_greatsword": [
+      2738,
+      5.725262
+    ],
+    "soulsweapons:moonlight_shortsword": [
+      2771,
+      5.655892
+    ],
+    "soulsweapons:moonstone_axe": [
+      2798,
+      5.599076
+    ],
+    "soulsweapons:moonveil": [
+      2738,
+      5.725262
+    ],
+    "soulsweapons:nightfall": [
+      3033,
+      5.1015
+    ],
+    "soulsweapons:nightlords_sword": [
+      2701,
+      5.802954
+    ],
+    "soulsweapons:nights_edge_item": [
+      2701,
+      5.802954
+    ],
+    "soulsweapons:pure_moonlight_greatsword": [
+      2660,
+      5.88895
+    ],
+    "soulsweapons:rageblade": [
+      2800,
+      5.594865
+    ],
+    "soulsweapons:shadow_assassin_scythe": [
+      2654,
+      5.9015265
+    ],
+    "soulsweapons:silver_sword": [
+      3198,
+      4.746931
+    ],
+    "soulsweapons:simons_blade": [
+      3198,
+      4.746931
+    ],
+    "soulsweapons:simons_bowblade": [
+      1367,
+      8.584065
+    ],
+    "soulsweapons:skofnung": [
+      2771,
+      5.655892
+    ],
+    "soulsweapons:soul_reaper": [
+      2660,
+      5.88895
+    ],
+    "soulsweapons:sting": [
+      2825,
+      5.542202
+    ],
+    "soulsweapons:supernova": [
+      2660,
+      5.88895
+    ],
+    "soulsweapons:tonitrus": [
+      3198,
+      4.746931
+    ],
+    "soulsweapons:translucent_double_greatsword": [
+      5199,
+      0.66083413
+    ],
+    "soulsweapons:translucent_glaive": [
+      5228,
+      0.6208355
+    ],
+    "soulsweapons:translucent_sword": [
+      5253,
+      0.5852517
+    ],
+    "soulsweapons:whirligig_sawblade": [
+      3144,
+      4.8636436
+    ],
+    "soulsweapons:withered_wabbajack": [
+      2771,
+      5.655892
+    ],
+    "tide:blazing_swordfish": [
+      5360,
+      0.37663084
+    ],
+    "tide:sailfish": [
+      5406,
+      0.0469
+    ],
+    "tide:starlight_bow": [
+      2575,
+      6.0669603
+    ],
+    "tide:swordfish": [
+      5385,
+      0.049
+    ],
+    "witcher_rpg:dark_iron_witcher_sword": [
+      3157,
+      4.8356147
+    ],
+    "witcher_rpg:dark_steel_witcher_sword": [
+      2333,
+      6.5723376
+    ],
+    "witcher_rpg:diamond_witcher_sword": [
+      3157,
+      4.8356147
+    ],
+    "witcher_rpg:golden_witcher_sword": [
+      5807,
+      0.0068
+    ],
+    "witcher_rpg:iron_witcher_sword": [
+      5406,
+      0.0469
+    ],
+    "witcher_rpg:meteorite_silver_witcher_sword": [
+      2358,
+      6.5202
+    ],
+    "witcher_rpg:meteorite_witcher_sword": [
+      3168,
+      4.8118653
+    ],
+    "witcher_rpg:netherite_witcher_sword": [
+      2333,
+      6.5723376
+    ],
+    "witcher_rpg:silver_witcher_sword": [
+      5396,
+      0.0479
+    ],
+    "witcher_rpg:steel_witcher_sword": [
+      5396,
+      0.0479
+    ]
+  },
+  "OFFHAND": {
+    "minecraft:ender_pearl": [
+      3281,
+      1.2102311
+    ],
+    "minecraft:flint_and_steel": [
+      3253,
+      1.2461817
+    ],
+    "minecraft:lava_bucket": [
+      2881,
+      1.7269388
+    ],
+    "minecraft:shield": [
+      2959,
+      1.6255897
+    ],
+    "mythicmetals:stormyx_shield": [
+      271,
+      7.75518
+    ],
+    "paladins:diamond_kite_shield": [
+      2287,
+      3.2997048
+    ],
+    "paladins:golden_kite_shield": [
+      3295,
+      1.192264
+    ],
+    "paladins:iron_kite_shield": [
+      2959,
+      1.6255897
+    ],
+    "paladins:netherite_kite_shield": [
+      943,
+      6.3553553
+    ]
+  },
+  "FEET": {
+    "aquamirae:abyssal_boots": [
+      3394,
+      1.6554433
+    ],
+    "aquamirae:terrible_boots": [
+      3448,
+      1.5853943
+    ],
+    "aquamirae:three_bolt_boots": [
+      2786,
+      3.1174598
+    ],
+    "archers:archer_armor_feet": [
+      4289,
+      0.46844563
+    ],
+    "archers:netherite_ranger_armor_feet": [
+      4119,
+      0.7199134
+    ],
+    "archers:ranger_armor_feet": [
+      4214,
+      0.58959275
+    ],
+    "armory_rpgs:absolution_robe_feet": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:astral_robe_feet": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:avatar_robe_feet": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:deathmantle_armor_feet": [
+      3893,
+      1.0127393
+    ],
+    "armory_rpgs:destroyer_armor_feet": [
+      3025,
+      2.1379805
+    ],
+    "armory_rpgs:glacier_robe_feet": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:justicar_armor_feet": [
+      2869,
+      2.3439429
+    ],
+    "armory_rpgs:lightbringer_armor_feet": [
+      2869,
+      2.3439429
+    ],
+    "armory_rpgs:onslaught_armor_feet": [
+      3025,
+      2.1379805
+    ],
+    "armory_rpgs:riftstalker_armor_feet": [
+      3893,
+      1.0127393
+    ],
+    "armory_rpgs:rimeweave_robe_feet": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:scarlet_robe_feet": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:slayer_armor_feet": [
+      3893,
+      1.0127393
+    ],
+    "armory_rpgs:smouldering_robe_feet": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:strider_armor_feet": [
+      3893,
+      1.0127393
+    ],
+    "armory_rpgs:tempest_robe_feet": [
+      4273,
+      0.49778706
+    ],
+    "bards_rpg:entertainer_garb_feet": [
+      4528,
+      0.031099997
+    ],
+    "bards_rpg:netherite_troubadour_garb_feet": [
+      4358,
+      0.0481
+    ],
+    "bards_rpg:storyteller_garb_feet": [
+      4273,
+      0.49778706
+    ],
+    "bards_rpg:troubadour_garb_feet": [
+      4453,
+      0.038599998
+    ],
+    "deeperdarker:resonarium_boots": [
+      3283,
+      1.7998894
+    ],
+    "deeperdarker:warden_boots": [
+      1998,
+      5.0993676
+    ],
+    "elemental_wizards_rpg:dripstone_feet": [
+      4453,
+      0.038599998
+    ],
+    "elemental_wizards_rpg:elemental_feet": [
+      4528,
+      0.031099997
+    ],
+    "elemental_wizards_rpg:hurricane_robe_feet": [
+      4273,
+      0.49778706
+    ],
+    "elemental_wizards_rpg:kelp_feet": [
+      4453,
+      0.038599998
+    ],
+    "elemental_wizards_rpg:mountain_robe_feet": [
+      4273,
+      0.49778706
+    ],
+    "elemental_wizards_rpg:netherite_dripstone_feet": [
+      4358,
+      0.0481
+    ],
+    "elemental_wizards_rpg:netherite_kelp_feet": [
+      4358,
+      0.0481
+    ],
+    "elemental_wizards_rpg:netherite_wind_feet": [
+      4358,
+      0.0481
+    ],
+    "elemental_wizards_rpg:ocean_robe_feet": [
+      4273,
+      0.49778706
+    ],
+    "elemental_wizards_rpg:wind_feet": [
+      4453,
+      0.038599998
+    ],
+    "mebahelcreaturesdraugr:armor/ebony/ebony_boots": [
+      3828,
+      1.0960796
+    ],
+    "minecraft:chainmail_boots": [
+      4247,
+      0.540316
+    ],
+    "minecraft:diamond_boots": [
+      3331,
+      1.7373508
+    ],
+    "minecraft:golden_boots": [
+      4313,
+      0.4136078
+    ],
+    "minecraft:iron_boots": [
+      3999,
+      0.8764657
+    ],
+    "minecraft:leather_boots": [
+      4595,
+      0.0244
+    ],
+    "minecraft:netherite_boots": [
+      3204,
+      1.9030677
+    ],
+    "mutantmonsters:mutant_skeleton_boots": [
+      3894,
+      1.0114565
+    ],
+    "mythicmetals:adamantite_boots": [
+      2945,
+      2.243462
+    ],
+    "mythicmetals:aquarium_boots": [
+      4063,
+      0.7935043
+    ],
+    "mythicmetals:banglum_boots": [
+      3712,
+      1.2448974
+    ],
+    "mythicmetals:bronze_boots": [
+      3640,
+      1.337463
+    ],
+    "mythicmetals:carmot_boots": [
+      2857,
+      2.359832
+    ],
+    "mythicmetals:celestium_boots": [
+      1889,
+      5.3309655
+    ],
+    "mythicmetals:copper_boots": [
+      4336,
+      0.28690025
+    ],
+    "mythicmetals:durasteel_boots": [
+      3004,
+      2.1656408
+    ],
+    "mythicmetals:hallowed_boots": [
+      2116,
+      4.8464
+    ],
+    "mythicmetals:kyber_boots": [
+      2992,
+      2.1814556
+    ],
+    "mythicmetals:legendary_banglum_boots": [
+      3029,
+      2.1327145
+    ],
+    "mythicmetals:metallurgium_boots": [
+      61,
+      9.147048
+    ],
+    "mythicmetals:midas_gold_boots": [
+      4137,
+      0.6959233
+    ],
+    "mythicmetals:mythril_boots": [
+      2908,
+      2.292348
+    ],
+    "mythicmetals:orichalcum_boots": [
+      2029,
+      5.033171
+    ],
+    "mythicmetals:osmium_boots": [
+      2924,
+      2.2712004
+    ],
+    "mythicmetals:osmium_chainmail_boots": [
+      3926,
+      0.9703929
+    ],
+    "mythicmetals:palladium_boots": [
+      2959,
+      2.2249815
+    ],
+    "mythicmetals:prometheum_boots": [
+      3028,
+      2.1340306
+    ],
+    "mythicmetals:runite_boots": [
+      2981,
+      2.1959586
+    ],
+    "mythicmetals:silver_boots": [
+      4269,
+      0.5046589
+    ],
+    "mythicmetals:star_platinum_boots": [
+      2811,
+      2.9500935
+    ],
+    "mythicmetals:steel_boots": [
+      3749,
+      1.1973969
+    ],
+    "mythicmetals:stormyx_boots": [
+      2925,
+      2.269879
+    ],
+    "mythicmetals:tidesinger_boots": [
+      2931,
+      2.2619522
+    ],
+    "paladins:crusader_armor_feet": [
+      3014,
+      2.1524668
+    ],
+    "paladins:netherite_crusader_armor_feet": [
+      2905,
+      2.2963142
+    ],
+    "paladins:netherite_prior_robe_feet": [
+      4358,
+      0.0481
+    ],
+    "paladins:paladin_armor_feet": [
+      3789,
+      1.1460843
+    ],
+    "paladins:priest_robe_feet": [
+      4528,
+      0.031099997
+    ],
+    "paladins:prior_robe_feet": [
+      4453,
+      0.038599998
+    ],
+    "rogues:assassin_armor_feet": [
+      4038,
+      0.82601374
+    ],
+    "rogues:berserker_armor_feet": [
+      3170,
+      1.9475685
+    ],
+    "rogues:netherite_assassin_armor_feet": [
+      3929,
+      0.9665407
+    ],
+    "rogues:netherite_berserker_armor_feet": [
+      3061,
+      2.0906117
+    ],
+    "rogues:rogue_armor_feet": [
+      4433,
+      0.040599998
+    ],
+    "rogues:warrior_armor_feet": [
+      4113,
+      0.7278662
+    ],
+    "soulsweapons:forlorn_boots": [
+      2995,
+      2.1775014
+    ],
+    "soulsweapons:soul_ingot_boots": [
+      3305,
+      1.7712115
+    ],
+    "soulsweapons:soul_robes_boots": [
+      4033,
+      0.83249766
+    ],
+    "tide:dragonfin_boots": [
+      2458,
+      4.0851784
+    ],
+    "witcher_rpg:enhanced_feline_feet": [
+      4073,
+      0.7804518
+    ],
+    "witcher_rpg:enhanced_griffin_feet": [
+      3865,
+      1.0486451
+    ],
+    "witcher_rpg:enhanced_ursine_feet": [
+      3205,
+      1.9017597
+    ],
+    "witcher_rpg:enhanced_wolven_feet": [
+      3865,
+      1.0486451
+    ],
+    "witcher_rpg:feline_feet": [
+      4365,
+      0.047399998
+    ],
+    "witcher_rpg:grandmaster_feline_feet": [
+      3883,
+      1.0255646
+    ],
+    "witcher_rpg:grandmaster_griffin_feet": [
+      3675,
+      1.2924418
+    ],
+    "witcher_rpg:grandmaster_ursine_feet": [
+      3015,
+      2.1511495
+    ],
+    "witcher_rpg:grandmaster_wolven_feet": [
+      3675,
+      1.2924418
+    ],
+    "witcher_rpg:griffin_feet": [
+      4113,
+      0.7278662
+    ],
+    "witcher_rpg:mastercrafted_feline_feet": [
+      3949,
+      0.94084716
+    ],
+    "witcher_rpg:mastercrafted_griffin_feet": [
+      3741,
+      1.2076639
+    ],
+    "witcher_rpg:mastercrafted_ursine_feet": [
+      3081,
+      2.0643225
+    ],
+    "witcher_rpg:mastercrafted_wolven_feet": [
+      3741,
+      1.2076639
+    ],
+    "witcher_rpg:superior_feline_feet": [
+      4013,
+      0.8583848
+    ],
+    "witcher_rpg:superior_griffin_feet": [
+      3805,
+      1.1255676
+    ],
+    "witcher_rpg:superior_ursine_feet": [
+      3145,
+      1.9803258
+    ],
+    "witcher_rpg:superior_wolven_feet": [
+      3805,
+      1.1255676
+    ],
+    "witcher_rpg:ursine_feet": [
+      3789,
+      1.1460843
+    ],
+    "witcher_rpg:witcher_feet": [
+      4073,
+      0.7804518
+    ],
+    "witcher_rpg:wolven_feet": [
+      4113,
+      0.7278662
+    ],
+    "wizards:arcane_robe_feet": [
+      4453,
+      0.038599998
+    ],
+    "wizards:fire_robe_feet": [
+      4453,
+      0.038599998
+    ],
+    "wizards:frost_robe_feet": [
+      4453,
+      0.038599998
+    ],
+    "wizards:netherite_arcane_robe_feet": [
+      4358,
+      0.0481
+    ],
+    "wizards:netherite_fire_robe_feet": [
+      4358,
+      0.0481
+    ],
+    "wizards:netherite_frost_robe_feet": [
+      4358,
+      0.0481
+    ],
+    "wizards:wizard_robe_feet": [
+      4528,
+      0.031099997
+    ]
+  },
+  "LEGS": {
+    "aquamirae:abyssal_leggings": [
+      3394,
+      1.6554433
+    ],
+    "aquamirae:terrible_leggings": [
+      3448,
+      1.5853943
+    ],
+    "aquamirae:three_bolt_leggings": [
+      2786,
+      3.1174598
+    ],
+    "archers:archer_armor_legs": [
+      4289,
+      0.46844563
+    ],
+    "archers:netherite_ranger_armor_legs": [
+      4119,
+      0.7199134
+    ],
+    "archers:ranger_armor_legs": [
+      4214,
+      0.58959275
+    ],
+    "armory_rpgs:absolution_robe_legs": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:astral_robe_legs": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:avatar_robe_legs": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:deathmantle_armor_legs": [
+      3893,
+      1.0127393
+    ],
+    "armory_rpgs:destroyer_armor_legs": [
+      3025,
+      2.1379805
+    ],
+    "armory_rpgs:glacier_robe_legs": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:justicar_armor_legs": [
+      2869,
+      2.3439429
+    ],
+    "armory_rpgs:lightbringer_armor_legs": [
+      2869,
+      2.3439429
+    ],
+    "armory_rpgs:onslaught_armor_legs": [
+      3025,
+      2.1379805
+    ],
+    "armory_rpgs:riftstalker_armor_legs": [
+      3893,
+      1.0127393
+    ],
+    "armory_rpgs:rimeweave_robe_legs": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:scarlet_robe_legs": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:slayer_armor_legs": [
+      3893,
+      1.0127393
+    ],
+    "armory_rpgs:smouldering_robe_legs": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:strider_armor_legs": [
+      3893,
+      1.0127393
+    ],
+    "armory_rpgs:tempest_robe_legs": [
+      4273,
+      0.49778706
+    ],
+    "bards_rpg:entertainer_garb_legs": [
+      4528,
+      0.031099997
+    ],
+    "bards_rpg:netherite_troubadour_garb_legs": [
+      4358,
+      0.0481
+    ],
+    "bards_rpg:storyteller_garb_legs": [
+      4273,
+      0.49778706
+    ],
+    "bards_rpg:troubadour_garb_legs": [
+      4453,
+      0.038599998
+    ],
+    "deeperdarker:resonarium_leggings": [
+      3283,
+      1.7998894
+    ],
+    "deeperdarker:warden_leggings": [
+      1998,
+      5.0993676
+    ],
+    "elemental_wizards_rpg:dripstone_legs": [
+      4453,
+      0.038599998
+    ],
+    "elemental_wizards_rpg:elemental_legs": [
+      4528,
+      0.031099997
+    ],
+    "elemental_wizards_rpg:hurricane_robe_legs": [
+      4273,
+      0.49778706
+    ],
+    "elemental_wizards_rpg:kelp_legs": [
+      4453,
+      0.038599998
+    ],
+    "elemental_wizards_rpg:mountain_robe_legs": [
+      4273,
+      0.49778706
+    ],
+    "elemental_wizards_rpg:netherite_dripstone_legs": [
+      4358,
+      0.0481
+    ],
+    "elemental_wizards_rpg:netherite_kelp_legs": [
+      4358,
+      0.0481
+    ],
+    "elemental_wizards_rpg:netherite_wind_legs": [
+      4358,
+      0.0481
+    ],
+    "elemental_wizards_rpg:ocean_robe_legs": [
+      4273,
+      0.49778706
+    ],
+    "elemental_wizards_rpg:wind_legs": [
+      4453,
+      0.038599998
+    ],
+    "mebahelcreaturesdraugr:armor/ebony/ebony_leggings": [
+      2057,
+      4.973232
+    ],
+    "minecraft:chainmail_leggings": [
+      4247,
+      0.540316
+    ],
+    "minecraft:diamond_leggings": [
+      3331,
+      1.7373508
+    ],
+    "minecraft:golden_leggings": [
+      4313,
+      0.4136078
+    ],
+    "minecraft:iron_leggings": [
+      3999,
+      0.8764657
+    ],
+    "minecraft:leather_leggings": [
+      4595,
+      0.0244
+    ],
+    "minecraft:netherite_leggings": [
+      3204,
+      1.9030677
+    ],
+    "mutantmonsters:mutant_skeleton_leggings": [
+      3894,
+      1.0114565
+    ],
+    "mythicmetals:adamantite_leggings": [
+      2945,
+      2.243462
+    ],
+    "mythicmetals:aquarium_leggings": [
+      4063,
+      0.7935043
+    ],
+    "mythicmetals:banglum_leggings": [
+      3712,
+      1.2448974
+    ],
+    "mythicmetals:bronze_leggings": [
+      3640,
+      1.337463
+    ],
+    "mythicmetals:carmot_leggings": [
+      2857,
+      2.359832
+    ],
+    "mythicmetals:celestium_leggings": [
+      1889,
+      5.3309655
+    ],
+    "mythicmetals:copper_leggings": [
+      4336,
+      0.28690025
+    ],
+    "mythicmetals:durasteel_leggings": [
+      3004,
+      2.1656408
+    ],
+    "mythicmetals:hallowed_leggings": [
+      2116,
+      4.8464
+    ],
+    "mythicmetals:kyber_leggings": [
+      2992,
+      2.1814556
+    ],
+    "mythicmetals:legendary_banglum_leggings": [
+      3029,
+      2.1327145
+    ],
+    "mythicmetals:metallurgium_leggings": [
+      61,
+      9.147048
+    ],
+    "mythicmetals:midas_gold_leggings": [
+      4137,
+      0.6959233
+    ],
+    "mythicmetals:mythril_leggings": [
+      2908,
+      2.292348
+    ],
+    "mythicmetals:orichalcum_leggings": [
+      2029,
+      5.033171
+    ],
+    "mythicmetals:osmium_chainmail_leggings": [
+      3926,
+      0.9703929
+    ],
+    "mythicmetals:osmium_leggings": [
+      2924,
+      2.2712004
+    ],
+    "mythicmetals:palladium_leggings": [
+      2959,
+      2.2249815
+    ],
+    "mythicmetals:prometheum_leggings": [
+      3028,
+      2.1340306
+    ],
+    "mythicmetals:runite_leggings": [
+      2981,
+      2.1959586
+    ],
+    "mythicmetals:silver_leggings": [
+      4269,
+      0.5046589
+    ],
+    "mythicmetals:star_platinum_leggings": [
+      2811,
+      2.9500935
+    ],
+    "mythicmetals:steel_leggings": [
+      3749,
+      1.1973969
+    ],
+    "mythicmetals:stormyx_leggings": [
+      2925,
+      2.269879
+    ],
+    "mythicmetals:tidesinger_leggings": [
+      2931,
+      2.2619522
+    ],
+    "paladins:crusader_armor_legs": [
+      3014,
+      2.1524668
+    ],
+    "paladins:netherite_crusader_armor_legs": [
+      2905,
+      2.2963142
+    ],
+    "paladins:netherite_prior_robe_legs": [
+      4358,
+      0.0481
+    ],
+    "paladins:paladin_armor_legs": [
+      3789,
+      1.1460843
+    ],
+    "paladins:priest_robe_legs": [
+      4528,
+      0.031099997
+    ],
+    "paladins:prior_robe_legs": [
+      4453,
+      0.038599998
+    ],
+    "rogues:assassin_armor_legs": [
+      4038,
+      0.82601374
+    ],
+    "rogues:berserker_armor_legs": [
+      3170,
+      1.9475685
+    ],
+    "rogues:netherite_assassin_armor_legs": [
+      3929,
+      0.9665407
+    ],
+    "rogues:netherite_berserker_armor_legs": [
+      3061,
+      2.0906117
+    ],
+    "rogues:rogue_armor_legs": [
+      4433,
+      0.040599998
+    ],
+    "rogues:warrior_armor_legs": [
+      4113,
+      0.7278662
+    ],
+    "soulsweapons:forlorn_leggings": [
+      2994,
+      2.1788192
+    ],
+    "soulsweapons:soul_ingot_leggings": [
+      3302,
+      1.7751209
+    ],
+    "soulsweapons:soul_robes_leggings": [
+      4015,
+      0.8557993
+    ],
+    "witcher_rpg:enhanced_feline_legs": [
+      4073,
+      0.7804518
+    ],
+    "witcher_rpg:enhanced_griffin_legs": [
+      3865,
+      1.0486451
+    ],
+    "witcher_rpg:enhanced_ursine_legs": [
+      3205,
+      1.9017597
+    ],
+    "witcher_rpg:enhanced_wolven_legs": [
+      3865,
+      1.0486451
+    ],
+    "witcher_rpg:feline_legs": [
+      4365,
+      0.047399998
+    ],
+    "witcher_rpg:grandmaster_feline_legs": [
+      3883,
+      1.0255646
+    ],
+    "witcher_rpg:grandmaster_griffin_legs": [
+      3675,
+      1.2924418
+    ],
+    "witcher_rpg:grandmaster_ursine_legs": [
+      3015,
+      2.1511495
+    ],
+    "witcher_rpg:grandmaster_wolven_legs": [
+      3675,
+      1.2924418
+    ],
+    "witcher_rpg:griffin_legs": [
+      4113,
+      0.7278662
+    ],
+    "witcher_rpg:mastercrafted_feline_legs": [
+      3949,
+      0.94084716
+    ],
+    "witcher_rpg:mastercrafted_griffin_legs": [
+      3741,
+      1.2076639
+    ],
+    "witcher_rpg:mastercrafted_ursine_legs": [
+      3081,
+      2.0643225
+    ],
+    "witcher_rpg:mastercrafted_wolven_legs": [
+      3741,
+      1.2076639
+    ],
+    "witcher_rpg:superior_feline_legs": [
+      4013,
+      0.8583848
+    ],
+    "witcher_rpg:superior_griffin_legs": [
+      3805,
+      1.1255676
+    ],
+    "witcher_rpg:superior_ursine_legs": [
+      3145,
+      1.9803258
+    ],
+    "witcher_rpg:superior_wolven_legs": [
+      3805,
+      1.1255676
+    ],
+    "witcher_rpg:ursine_legs": [
+      3789,
+      1.1460843
+    ],
+    "witcher_rpg:witcher_legs": [
+      4073,
+      0.7804518
+    ],
+    "witcher_rpg:wolven_legs": [
+      4113,
+      0.7278662
+    ],
+    "wizards:arcane_robe_legs": [
+      4453,
+      0.038599998
+    ],
+    "wizards:fire_robe_legs": [
+      4453,
+      0.038599998
+    ],
+    "wizards:frost_robe_legs": [
+      4453,
+      0.038599998
+    ],
+    "wizards:netherite_arcane_robe_legs": [
+      4358,
+      0.0481
+    ],
+    "wizards:netherite_fire_robe_legs": [
+      4358,
+      0.0481
+    ],
+    "wizards:netherite_frost_robe_legs": [
+      4358,
+      0.0481
+    ],
+    "wizards:wizard_robe_legs": [
+      4528,
+      0.031099997
+    ]
+  },
+  "CHEST": {
+    "aquamirae:abyssal_brigantine": [
+      3394,
+      1.6554433
+    ],
+    "aquamirae:terrible_chestplate": [
+      3448,
+      1.5853943
+    ],
+    "aquamirae:three_bolt_suit": [
+      2786,
+      3.1174598
+    ],
+    "archers:archer_armor_chest": [
+      4289,
+      0.46844563
+    ],
+    "archers:netherite_ranger_armor_chest": [
+      4119,
+      0.7199134
+    ],
+    "archers:ranger_armor_chest": [
+      4214,
+      0.58959275
+    ],
+    "armory_rpgs:absolution_robe_chest": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:astral_robe_chest": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:avatar_robe_chest": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:deathmantle_armor_chest": [
+      3893,
+      1.0127393
+    ],
+    "armory_rpgs:destroyer_armor_chest": [
+      3025,
+      2.1379805
+    ],
+    "armory_rpgs:glacier_robe_chest": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:justicar_armor_chest": [
+      2869,
+      2.3439429
+    ],
+    "armory_rpgs:lightbringer_armor_chest": [
+      2869,
+      2.3439429
+    ],
+    "armory_rpgs:onslaught_armor_chest": [
+      3025,
+      2.1379805
+    ],
+    "armory_rpgs:riftstalker_armor_chest": [
+      3893,
+      1.0127393
+    ],
+    "armory_rpgs:rimeweave_robe_chest": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:scarlet_robe_chest": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:slayer_armor_chest": [
+      3893,
+      1.0127393
+    ],
+    "armory_rpgs:smouldering_robe_chest": [
+      4273,
+      0.49778706
+    ],
+    "armory_rpgs:strider_armor_chest": [
+      3893,
+      1.0127393
+    ],
+    "armory_rpgs:tempest_robe_chest": [
+      4273,
+      0.49778706
+    ],
+    "bards_rpg:entertainer_garb_chest": [
+      4528,
+      0.031099997
+    ],
+    "bards_rpg:netherite_troubadour_garb_chest": [
+      4358,
+      0.0481
+    ],
+    "bards_rpg:storyteller_garb_chest": [
+      4273,
+      0.49778706
+    ],
+    "bards_rpg:troubadour_garb_chest": [
+      4453,
+      0.038599998
+    ],
+    "deeperdarker:resonarium_chestplate": [
+      3283,
+      1.7998894
+    ],
+    "deeperdarker:warden_chestplate": [
+      1998,
+      5.0993676
+    ],
+    "elemental_wizards_rpg:dripstone_chest": [
+      4453,
+      0.038599998
+    ],
+    "elemental_wizards_rpg:elemental_chest": [
+      4528,
+      0.031099997
+    ],
+    "elemental_wizards_rpg:hurricane_robe_chest": [
+      4273,
+      0.49778706
+    ],
+    "elemental_wizards_rpg:kelp_chest": [
+      4453,
+      0.038599998
+    ],
+    "elemental_wizards_rpg:mountain_robe_chest": [
+      4273,
+      0.49778706
+    ],
+    "elemental_wizards_rpg:netherite_dripstone_chest": [
+      4358,
+      0.0481
+    ],
+    "elemental_wizards_rpg:netherite_kelp_chest": [
+      4358,
+      0.0481
+    ],
+    "elemental_wizards_rpg:netherite_wind_chest": [
+      4358,
+      0.0481
+    ],
+    "elemental_wizards_rpg:ocean_robe_chest": [
+      4273,
+      0.49778706
+    ],
+    "elemental_wizards_rpg:wind_chest": [
+      4453,
+      0.038599998
+    ],
+    "mebahelcreaturesdraugr:armor/ebony/ebony_chestplate": [
+      220,
+      8.8154335
+    ],
+    "minecraft:chainmail_chestplate": [
+      4247,
+      0.540316
+    ],
+    "minecraft:diamond_chestplate": [
+      3331,
+      1.7373508
+    ],
+    "minecraft:golden_chestplate": [
+      4313,
+      0.4136078
+    ],
+    "minecraft:iron_chestplate": [
+      3999,
+      0.8764657
+    ],
+    "minecraft:leather_chestplate": [
+      4595,
+      0.0244
+    ],
+    "minecraft:netherite_chestplate": [
+      3204,
+      1.9030677
+    ],
+    "mutantmonsters:mutant_skeleton_chestplate": [
+      3894,
+      1.0114565
+    ],
+    "mythicmetals:adamantite_chestplate": [
+      2945,
+      2.243462
+    ],
+    "mythicmetals:aquarium_chestplate": [
+      4063,
+      0.7935043
+    ],
+    "mythicmetals:banglum_chestplate": [
+      3712,
+      1.2448974
+    ],
+    "mythicmetals:bronze_chestplate": [
+      3640,
+      1.337463
+    ],
+    "mythicmetals:carmot_chestplate": [
+      2857,
+      2.359832
+    ],
+    "mythicmetals:celestium_chestplate": [
+      1889,
+      5.3309655
+    ],
+    "mythicmetals:copper_chestplate": [
+      4336,
+      0.28690025
+    ],
+    "mythicmetals:durasteel_chestplate": [
+      3004,
+      2.1656408
+    ],
+    "mythicmetals:hallowed_chestplate": [
+      2116,
+      4.8464
+    ],
+    "mythicmetals:kyber_chestplate": [
+      2992,
+      2.1814556
+    ],
+    "mythicmetals:legendary_banglum_chestplate": [
+      3029,
+      2.1327145
+    ],
+    "mythicmetals:metallurgium_chestplate": [
+      61,
+      9.147048
+    ],
+    "mythicmetals:midas_gold_chestplate": [
+      4137,
+      0.6959233
+    ],
+    "mythicmetals:mythril_chestplate": [
+      2908,
+      2.292348
+    ],
+    "mythicmetals:orichalcum_chestplate": [
+      2029,
+      5.033171
+    ],
+    "mythicmetals:osmium_chainmail_chestplate": [
+      3926,
+      0.9703929
+    ],
+    "mythicmetals:osmium_chestplate": [
+      2924,
+      2.2712004
+    ],
+    "mythicmetals:palladium_chestplate": [
+      2959,
+      2.2249815
+    ],
+    "mythicmetals:prometheum_chestplate": [
+      3028,
+      2.1340306
+    ],
+    "mythicmetals:runite_chestplate": [
+      2981,
+      2.1959586
+    ],
+    "mythicmetals:silver_chestplate": [
+      4269,
+      0.5046589
+    ],
+    "mythicmetals:star_platinum_chestplate": [
+      2811,
+      2.9500935
+    ],
+    "mythicmetals:steel_chestplate": [
+      3749,
+      1.1973969
+    ],
+    "mythicmetals:stormyx_chestplate": [
+      2925,
+      2.269879
+    ],
+    "mythicmetals:tidesinger_chestplate": [
+      2931,
+      2.2619522
+    ],
+    "paladins:crusader_armor_chest": [
+      3014,
+      2.1524668
+    ],
+    "paladins:netherite_crusader_armor_chest": [
+      2905,
+      2.2963142
+    ],
+    "paladins:netherite_prior_robe_chest": [
+      4358,
+      0.0481
+    ],
+    "paladins:paladin_armor_chest": [
+      3789,
+      1.1460843
+    ],
+    "paladins:priest_robe_chest": [
+      4528,
+      0.031099997
+    ],
+    "paladins:prior_robe_chest": [
+      4453,
+      0.038599998
+    ],
+    "rogues:assassin_armor_chest": [
+      4038,
+      0.82601374
+    ],
+    "rogues:berserker_armor_chest": [
+      3170,
+      1.9475685
+    ],
+    "rogues:netherite_assassin_armor_chest": [
+      3929,
+      0.9665407
+    ],
+    "rogues:netherite_berserker_armor_chest": [
+      3061,
+      2.0906117
+    ],
+    "rogues:rogue_armor_chest": [
+      4433,
+      0.040599998
+    ],
+    "rogues:warrior_armor_chest": [
+      4113,
+      0.7278662
+    ],
+    "soulsweapons:arkenplate": [
+      1411,
+      6.334477
+    ],
+    "soulsweapons:chaos_robes": [
+      4127,
+      0.7092771
+    ],
+    "soulsweapons:enhanced_arkenplate": [
+      1411,
+      6.334477
+    ],
+    "soulsweapons:enhanced_withered_chest": [
+      1411,
+      6.334477
+    ],
+    "soulsweapons:forlorn_chestplate": [
+      2976,
+      2.2025528
+    ],
+    "soulsweapons:soul_ingot_chestplate": [
+      3283,
+      1.7998894
+    ],
+    "soulsweapons:soul_robes_chestplate": [
+      3991,
+      0.88678515
+    ],
+    "soulsweapons:withered_chest": [
+      1411,
+      6.334477
+    ],
+    "witcher_rpg:enhanced_feline_chest": [
+      4073,
+      0.7804518
+    ],
+    "witcher_rpg:enhanced_griffin_chest": [
+      3865,
+      1.0486451
+    ],
+    "witcher_rpg:enhanced_ursine_chest": [
+      3205,
+      1.9017597
+    ],
+    "witcher_rpg:enhanced_wolven_chest": [
+      3865,
+      1.0486451
+    ],
+    "witcher_rpg:feline_chest": [
+      4365,
+      0.047399998
+    ],
+    "witcher_rpg:grandmaster_feline_chest": [
+      3883,
+      1.0255646
+    ],
+    "witcher_rpg:grandmaster_griffin_chest": [
+      3675,
+      1.2924418
+    ],
+    "witcher_rpg:grandmaster_ursine_chest": [
+      3015,
+      2.1511495
+    ],
+    "witcher_rpg:grandmaster_wolven_chest": [
+      3675,
+      1.2924418
+    ],
+    "witcher_rpg:griffin_chest": [
+      4113,
+      0.7278662
+    ],
+    "witcher_rpg:mastercrafted_feline_chest": [
+      3949,
+      0.94084716
+    ],
+    "witcher_rpg:mastercrafted_griffin_chest": [
+      3741,
+      1.2076639
+    ],
+    "witcher_rpg:mastercrafted_ursine_chest": [
+      3081,
+      2.0643225
+    ],
+    "witcher_rpg:mastercrafted_wolven_chest": [
+      3741,
+      1.2076639
+    ],
+    "witcher_rpg:superior_feline_chest": [
+      4013,
+      0.8583848
+    ],
+    "witcher_rpg:superior_griffin_chest": [
+      3805,
+      1.1255676
+    ],
+    "witcher_rpg:superior_ursine_chest": [
+      3145,
+      1.9803258
+    ],
+    "witcher_rpg:superior_wolven_chest": [
+      3805,
+      1.1255676
+    ],
+    "witcher_rpg:ursine_chest": [
+      3789,
+      1.1460843
+    ],
+    "witcher_rpg:witcher_chest": [
+      4073,
+      0.7804518
+    ],
+    "witcher_rpg:wolven_chest": [
+      4113,
+      0.7278662
+    ],
+    "wizards:arcane_robe_chest": [
+      4453,
+      0.038599998
+    ],
+    "wizards:fire_robe_chest": [
+      4453,
+      0.038599998
+    ],
+    "wizards:frost_robe_chest": [
+      4453,
+      0.038599998
+    ],
+    "wizards:netherite_arcane_robe_chest": [
+      4358,
+      0.0481
+    ],
+    "wizards:netherite_fire_robe_chest": [
+      4358,
+      0.0481
+    ],
+    "wizards:netherite_frost_robe_chest": [
+      4358,
+      0.0481
+    ],
+    "wizards:wizard_robe_chest": [
+      4528,
+      0.031099997
+    ]
+  },
+  "HEAD": {
+    "aquamirae:abyssal_heaume": [
+      3442,
+      1.6554433
+    ],
+    "aquamirae:abyssal_tiara": [
+      3103,
+      2.0985024
+    ],
+    "aquamirae:terrible_helmet": [
+      3496,
+      1.5853943
+    ],
+    "aquamirae:three_bolt_helmet": [
+      2834,
+      3.1174598
+    ],
+    "archers:archer_armor_head": [
+      4337,
+      0.46844563
+    ],
+    "archers:netherite_ranger_armor_head": [
+      4167,
+      0.7199134
+    ],
+    "archers:ranger_armor_head": [
+      4262,
+      0.58959275
+    ],
+    "armory_rpgs:absolution_robe_head": [
+      4321,
+      0.49778706
+    ],
+    "armory_rpgs:astral_robe_head": [
+      4321,
+      0.49778706
+    ],
+    "armory_rpgs:avatar_robe_head": [
+      4321,
+      0.49778706
+    ],
+    "armory_rpgs:deathmantle_armor_head": [
+      3941,
+      1.0127393
+    ],
+    "armory_rpgs:destroyer_armor_head": [
+      3073,
+      2.1379805
+    ],
+    "armory_rpgs:glacier_robe_head": [
+      4321,
+      0.49778706
+    ],
+    "armory_rpgs:justicar_armor_head": [
+      2917,
+      2.3439429
+    ],
+    "armory_rpgs:lightbringer_armor_head": [
+      2917,
+      2.3439429
+    ],
+    "armory_rpgs:onslaught_armor_head": [
+      3073,
+      2.1379805
+    ],
+    "armory_rpgs:riftstalker_armor_head": [
+      3941,
+      1.0127393
+    ],
+    "armory_rpgs:rimeweave_robe_head": [
+      4321,
+      0.49778706
+    ],
+    "armory_rpgs:scarlet_robe_head": [
+      4321,
+      0.49778706
+    ],
+    "armory_rpgs:slayer_armor_head": [
+      3941,
+      1.0127393
+    ],
+    "armory_rpgs:smouldering_robe_head": [
+      4321,
+      0.49778706
+    ],
+    "armory_rpgs:strider_armor_head": [
+      3941,
+      1.0127393
+    ],
+    "armory_rpgs:tempest_robe_head": [
+      4321,
+      0.49778706
+    ],
+    "bards_rpg:entertainer_garb_head": [
+      4576,
+      0.031099997
+    ],
+    "bards_rpg:netherite_troubadour_garb_head": [
+      4406,
+      0.0481
+    ],
+    "bards_rpg:storyteller_garb_head": [
+      4321,
+      0.49778706
+    ],
+    "bards_rpg:troubadour_garb_head": [
+      4501,
+      0.038599998
+    ],
+    "deeperdarker:resonarium_helmet": [
+      3331,
+      1.7998894
+    ],
+    "deeperdarker:warden_helmet": [
+      2046,
+      5.0993676
+    ],
+    "elemental_wizards_rpg:dripstone_head": [
+      4501,
+      0.038599998
+    ],
+    "elemental_wizards_rpg:elemental_head": [
+      4576,
+      0.031099997
+    ],
+    "elemental_wizards_rpg:hurricane_robe_head": [
+      4321,
+      0.49778706
+    ],
+    "elemental_wizards_rpg:kelp_head": [
+      4501,
+      0.038599998
+    ],
+    "elemental_wizards_rpg:mountain_robe_head": [
+      4321,
+      0.49778706
+    ],
+    "elemental_wizards_rpg:netherite_dripstone_head": [
+      4406,
+      0.0481
+    ],
+    "elemental_wizards_rpg:netherite_kelp_head": [
+      4406,
+      0.0481
+    ],
+    "elemental_wizards_rpg:netherite_wind_head": [
+      4406,
+      0.0481
+    ],
+    "elemental_wizards_rpg:ocean_robe_head": [
+      4321,
+      0.49778706
+    ],
+    "elemental_wizards_rpg:wind_head": [
+      4501,
+      0.038599998
+    ],
+    "mebahelcreaturesdraugr:armor/ebony/ebony_helmet": [
+      3876,
+      1.0960796
+    ],
+    "minecraft:chainmail_helmet": [
+      4295,
+      0.540316
+    ],
+    "minecraft:diamond_helmet": [
+      3379,
+      1.7373508
+    ],
+    "minecraft:golden_helmet": [
+      4361,
+      0.4136078
+    ],
+    "minecraft:iron_helmet": [
+      4047,
+      0.8764657
+    ],
+    "minecraft:leather_helmet": [
+      4643,
+      0.0244
+    ],
+    "minecraft:netherite_helmet": [
+      3252,
+      1.9030677
+    ],
+    "minecraft:turtle_helmet": [
+      3991,
+      0.948558
+    ],
+    "mythicmetals:adamantite_helmet": [
+      2974,
+      2.2685578
+    ],
+    "mythicmetals:aquarium_helmet": [
+      4099,
+      0.80912864
+    ],
+    "mythicmetals:banglum_helmet": [
+      3752,
+      1.2551731
+    ],
+    "mythicmetals:bronze_helmet": [
+      3679,
+      1.3490478
+    ],
+    "mythicmetals:carmot_helmet": [
+      2889,
+      2.3810277
+    ],
+    "mythicmetals:celestium_helmet": [
+      1911,
+      5.3859863
+    ],
+    "mythicmetals:copper_helmet": [
+      4379,
+      0.33957827
+    ],
+    "mythicmetals:durasteel_helmet": [
+      3037,
+      2.1854107
+    ],
+    "mythicmetals:hallowed_helmet": [
+      2138,
+      4.902387
+    ],
+    "mythicmetals:kyber_helmet": [
+      3027,
+      2.1985962
+    ],
+    "mythicmetals:legendary_banglum_helmet": [
+      3060,
+      2.155101
+    ],
+    "mythicmetals:metallurgium_helmet": [
+      61,
+      9.247207
+    ],
+    "mythicmetals:midas_gold_helmet": [
+      4177,
+      0.70661175
+    ],
+    "mythicmetals:mythril_helmet": [
+      2937,
+      2.3174753
+    ],
+    "mythicmetals:orichalcum_helmet": [
+      2050,
+      5.090835
+    ],
+    "mythicmetals:osmium_chainmail_helmet": [
+      3958,
+      0.9909296
+    ],
+    "mythicmetals:osmium_helmet": [
+      2955,
+      2.29367
+    ],
+    "mythicmetals:palladium_helmet": [
+      2990,
+      2.247424
+    ],
+    "mythicmetals:prometheum_helmet": [
+      3065,
+      2.1485152
+    ],
+    "mythicmetals:runite_helmet": [
+      3012,
+      2.2183836
+    ],
+    "mythicmetals:silver_helmet": [
+      4311,
+      0.51470804
+    ],
+    "mythicmetals:star_platinum_helmet": [
+      2837,
+      3.1009593
+    ],
+    "mythicmetals:steel_helmet": [
+      3785,
+      1.2127981
+    ],
+    "mythicmetals:stormyx_helmet": [
+      2954,
+      2.2949922
+    ],
+    "mythicmetals:tidesinger_helmet": [
+      2959,
+      2.2883818
+    ],
+    "paladins:crusader_armor_head": [
+      3062,
+      2.1524668
+    ],
+    "paladins:netherite_crusader_armor_head": [
+      2953,
+      2.2963142
+    ],
+    "paladins:netherite_prior_robe_head": [
+      4406,
+      0.0481
+    ],
+    "paladins:paladin_armor_head": [
+      3837,
+      1.1460843
+    ],
+    "paladins:priest_robe_head": [
+      4576,
+      0.031099997
+    ],
+    "paladins:prior_robe_head": [
+      4501,
+      0.038599998
+    ],
+    "rogues:assassin_armor_head": [
+      4086,
+      0.82601374
+    ],
+    "rogues:berserker_armor_head": [
+      3218,
+      1.9475685
+    ],
+    "rogues:netherite_assassin_armor_head": [
+      3977,
+      0.9665407
+    ],
+    "rogues:netherite_berserker_armor_head": [
+      3109,
+      2.0906117
+    ],
+    "rogues:rogue_armor_head": [
+      4481,
+      0.040599998
+    ],
+    "rogues:warrior_armor_head": [
+      4161,
+      0.7278662
+    ],
+    "soulsweapons:chaos_crown": [
+      4183,
+      0.69859964
+    ],
+    "soulsweapons:chaos_helmet": [
+      1446,
+      6.361618
+    ],
+    "soulsweapons:forlorn_helmet": [
+      3044,
+      2.1761835
+    ],
+    "soulsweapons:soul_ingot_helmet": [
+      3300,
+      1.8403403
+    ],
+    "soulsweapons:soul_robes_helmet": [
+      4047,
+      0.8764657
+    ],
+    "witcher_rpg:enhanced_feline_head": [
+      4121,
+      0.7804518
+    ],
+    "witcher_rpg:enhanced_griffin_head": [
+      3913,
+      1.0486451
+    ],
+    "witcher_rpg:enhanced_ursine_head": [
+      3253,
+      1.9017597
+    ],
+    "witcher_rpg:enhanced_wolven_head": [
+      3913,
+      1.0486451
+    ],
+    "witcher_rpg:feline_head": [
+      4413,
+      0.047399998
+    ],
+    "witcher_rpg:grandmaster_feline_head": [
+      3931,
+      1.0255646
+    ],
+    "witcher_rpg:grandmaster_griffin_head": [
+      3723,
+      1.2924418
+    ],
+    "witcher_rpg:grandmaster_ursine_head": [
+      3063,
+      2.1511495
+    ],
+    "witcher_rpg:grandmaster_wolven_head": [
+      3723,
+      1.2924418
+    ],
+    "witcher_rpg:griffin_head": [
+      4161,
+      0.7278662
+    ],
+    "witcher_rpg:mastercrafted_feline_head": [
+      3997,
+      0.94084716
+    ],
+    "witcher_rpg:mastercrafted_griffin_head": [
+      3789,
+      1.2076639
+    ],
+    "witcher_rpg:mastercrafted_ursine_head": [
+      3129,
+      2.0643225
+    ],
+    "witcher_rpg:mastercrafted_wolven_head": [
+      3789,
+      1.2076639
+    ],
+    "witcher_rpg:superior_feline_head": [
+      4061,
+      0.8583848
+    ],
+    "witcher_rpg:superior_griffin_head": [
+      3853,
+      1.1255676
+    ],
+    "witcher_rpg:superior_ursine_head": [
+      3193,
+      1.9803258
+    ],
+    "witcher_rpg:superior_wolven_head": [
+      3853,
+      1.1255676
+    ],
+    "witcher_rpg:ursine_head": [
+      3837,
+      1.1460843
+    ],
+    "witcher_rpg:witcher_head": [
+      4121,
+      0.7804518
+    ],
+    "witcher_rpg:wolven_head": [
+      4161,
+      0.7278662
+    ],
+    "wizards:arcane_robe_head": [
+      4501,
+      0.038599998
+    ],
+    "wizards:fire_robe_head": [
+      4501,
+      0.038599998
+    ],
+    "wizards:frost_robe_head": [
+      4501,
+      0.038599998
+    ],
+    "wizards:netherite_arcane_robe_head": [
+      4406,
+      0.0481
+    ],
+    "wizards:netherite_fire_robe_head": [
+      4406,
+      0.0481
+    ],
+    "wizards:netherite_frost_robe_head": [
+      4406,
+      0.0481
+    ],
+    "wizards:wizard_robe_head": [
+      4576,
+      0.031099997
+    ]
+  }
+}

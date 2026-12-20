@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:iron_sword"
+    },
+    "title": "Tu arma y el árbol",
+    "subtitle": "Mira la línea dorada",
+    "description": [
+      "Cada arma muestra en su descripción una línea como:",
+      "",
+      "⚔ Daga — rama «Daga» del árbol de armas",
+      "",
+      "Si la tiene, los nodos de esa rama funcionan con ella.",
+      "Si no la tiene, el árbol no la reconoce."
+    ],
+    "groups": {
+      "Bienvenida": {
+        "position": [
+          200,
+          -45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "kp_clase"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Entendido"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 2
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "rogues:netherite_assassin_armor_chest"
+    },
+    "title": "Etapa 4: sombra del Nether",
+    "subtitle": "Defensa 14 + dureza 1",
+    "description": [
+      "Daga de netherite + Assassin de netherite.",
+      "Legendarias que te sirven: Sting, espadas cortas de luna y guadañas de Marium's."
+    ],
+    "groups": {
+      "Clase · Pícaro": {
+        "position": [
+          300,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "p_2"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "rogues:netherite_dagger",
+      "amount": 1,
+      "title": ""
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "rogues:netherite_assassin_armor_chest",
+      "amount": 1,
+      "title": "Pechera Assassin de netherite"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 20
+    }
+  }
+}

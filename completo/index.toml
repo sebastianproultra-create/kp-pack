@@ -1,0 +1,3896 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/almanac/almanac.json5"
+hash = "74f858bad679e77d95b71631286b01564f116c65da8b2e1ab889099f03cae0d7"
+
+[[files]]
+file = "config/archers/effects.json"
+hash = "4b5fdae043b341c394860bba3292fb804f8773629e9c4bd0c5924eedb050edb9"
+
+[[files]]
+file = "config/archers/equipment.json"
+hash = "80eb41e6de72d126f415937e2ac178355eee47d3bf0865ddc63df21a76abe664"
+
+[[files]]
+file = "config/archers/summoned_entities.json"
+hash = "3e0e577af55bc964bb66f85f44d46f1e47e3d66c82ca48ca4bbb5d0b51b07737"
+
+[[files]]
+file = "config/archers/tweaks.json"
+hash = "8f7e16c3a3b2ddd496a7fd12cfdedae2874e9340820dde5db4bfffb53823d6c6"
+
+[[files]]
+file = "config/archers/villages.json"
+hash = "4408dae1e07e575518233ff8a53fbf918049f15ed51a0b570ea231e6dd85aa2e"
+
+[[files]]
+file = "config/archers_expansion/effects_v3.json"
+hash = "34ecb235a482b9e70c61aa245d32beec5ba7e95f3c05aea94312c51cb8d2070a"
+
+[[files]]
+file = "config/archers_expansion/equipment_v4.json"
+hash = "6796151e6ff3849dcb94aa41fd33907337bb4f0c7271f4decbe5dbf2c0d7e91c"
+
+[[files]]
+file = "config/archers_expansion/summoned_entities.json"
+hash = "8e89d6bdcae6632157d7813b52b2e87beaba3f6bfe78ddcb31939be26ac01358"
+
+[[files]]
+file = "config/archers_expansion/tweaks.json"
+hash = "56bd60dcbdae3784f383d7192bea4166d083f8bec2ac14bf65e557cdcd2d7fd6"
+
+[[files]]
+file = "config/armory_rpgs/client.json"
+hash = "0d9ebee9f062b2fa2d5b0b6648d35a59cbb63bdc4fd3d309213938604ae086d5"
+
+[[files]]
+file = "config/armory_rpgs/effects.json"
+hash = "6a536b0a67d857d51af410e3dd438402fc6cb040ba87ab347498d5048d6c8745"
+
+[[files]]
+file = "config/armory_rpgs/equipment_v3.json"
+hash = "b6b89f1dfc95a76e2765861c5f38dccc662e2c4f81321cd5ab5ad36b3a5bdf46"
+
+[[files]]
+file = "config/arsenal/effects.json"
+hash = "86ceb179362328b951649a3268dc92112be567d6695f8969db24e91064ac4c3b"
+
+[[files]]
+file = "config/arsenal/equipment_v2.json"
+hash = "40df321f5da709c3805fd5a952975c70a36459eb48551ffdb24a5076b705936b"
+
+[[files]]
+file = "config/arsenal/ranged_weapons.json"
+hash = "d8a781f4d2f217cf05d98639dd750ca09d2928ccf1396a1522f31a2b0ff6d2bf"
+
+[[files]]
+file = "config/arsenal/shields.json"
+hash = "12b3071568133a3a77573428594a24be0e0eb8157b40b5e5638888f7e4a08b22"
+
+[[files]]
+file = "config/attributefix.json"
+hash = "011b6ea58e36cc104bc84b4a9ed8520391a785d78d577e27aa2e35a4b3a22262"
+
+[[files]]
+file = "config/azurelib.json"
+hash = "9f136b36f13fb0f7d0de277ecf6d933914c7dcc3f646136cd09a68e904659109"
+
+[[files]]
+file = "config/badoptimizations.txt"
+hash = "1400016f63a861185659eae0425e3abec5537e9242c5f0dddad61552911e9e10"
+
+[[files]]
+file = "config/bards_rpg/effects.json"
+hash = "db71a7be15a41da154b5dcab59d058681bf3bd5fdf2c2620ae6953dab9910476"
+
+[[files]]
+file = "config/bards_rpg/equipment.json"
+hash = "d7c1dbed71db3627f2651ca26ffdedffd4514268733109d888e34a99ea0a15aa"
+
+[[files]]
+file = "config/bards_rpg/tweaks.json"
+hash = "aabd76493bd04882ac8a5154236e3b0fe86ba5b24fa222feb889b79709927ec8"
+
+[[files]]
+file = "config/bards_rpg/villages.json"
+hash = "0c45606946c7cdd690c2fc20bd32fcbcccb40e52dc59dcf31ea621b7600eafc8"
+
+[[files]]
+file = "config/berserker_rpg/effects_v5.json"
+hash = "f7f5ba4136dd3f803a238f1df6813ebcc6d40fa3bf9adf82950efb1d4c4e7ef2"
+
+[[files]]
+file = "config/berserker_rpg/equipment_v1.json"
+hash = "bd5ab9107439d73b0e612e84ccbef2e6b4b224cd12b37b57d560c84181484fc7"
+
+[[files]]
+file = "config/berserker_rpg/tweaks_v2.json"
+hash = "0d138f4e503a0b57cee8703a3b4e2419d21dee1a65c66d4c9d14f793fc561cfe"
+
+[[files]]
+file = "config/bettercombat/client.json5"
+hash = "8b11818b19f97decfcb119cce4038bfe28e83fbf3d2173a5472df678fce1a842"
+
+[[files]]
+file = "config/bettercombat/fallback_compatibility.json"
+hash = "754feb4474a3f4d9fe6bd08f38c248fd5a796ed51f38d7d5704680250f3a34ca"
+
+[[files]]
+file = "config/bettercombat/server.json5"
+hash = "cdf806c0ace89872a439f44f383132ed75003ae3445d55faa02a5f5b29aad4ef"
+
+[[files]]
+file = "config/betterdungeons-fabric-1_20.toml"
+hash = "c0809814af173f138d83495d36aabcccda93ba2f2a49ec5b7e1c87a201efee77"
+
+[[files]]
+file = "config/betterendisland-fabric-1_20.toml"
+hash = "8dc553b84ad47cefbfbe3706d2172a06caa2549ad8e6f151a3b2763ddf08936f"
+
+[[files]]
+file = "config/betterfortresses-fabric-1_20.toml"
+hash = "c6f718e24389dd618b788ea1ef0c64d3689e9408fd9a482e67ecece0dc392ece"
+
+[[files]]
+file = "config/betterfortresses/README.txt"
+hash = "a4e97263d2f099fcbc3fd7646c85c562e1eb7659bfa5ff66b11f76afaa2f9c06"
+
+[[files]]
+file = "config/betterfortresses/fabric-1_20/README.txt"
+hash = "1175dbf9cd2e7c91b1c852a51e3c0203c68484917e877465b283e2370ad62864"
+
+[[files]]
+file = "config/betterfortresses/fabric-1_20/itemframes.json"
+hash = "ba764f0dfd4f1b9a74e4d5e193396028a0a40804a032c47581cc4b09ace41a56"
+
+[[files]]
+file = "config/bettermineshafts-fabric-1_20.toml"
+hash = "d486f4672659b59f9a855d9ebce345d8a983c504d24b99613ce280db657c40f5"
+
+[[files]]
+file = "config/bloodyparticles-client.toml"
+hash = "df95ce693b06b4dcad6503a685819785b98b9d31bcfe9537359ab0009d47cdbd"
+
+[[files]]
+file = "config/boss_checklist/boss_checklist-client.json"
+hash = "d8e8508957fdcc41692a8ecd0fa56ddc1b0b5333645d0e1ca0b4dcdedc4dac7f"
+
+[[files]]
+file = "config/boss_checklist/boss_checklist-server.json"
+hash = "436e4e233be306a58f29d49e4f6cfb168719123a6f1f5f3e149c537d57802eec"
+
+[[files]]
+file = "config/bosses_of_mass_destruction.json5"
+hash = "6bf64126b4f95b7f41c468ed61851b823a9fd02c6cb4b4cdf4736530af5bb820"
+
+[[files]]
+file = "config/cardinal-components-api.properties"
+hash = "f7e7f346e0724cf9cfb77f44dec2e7d202ea2507729ec7b95ee6a8f089c82982"
+
+[[files]]
+file = "config/chunky/config.json"
+hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
+
+[[files]]
+file = "config/chunky/tasks/minecraft/overworld.properties"
+hash = "fd35d29c7e700581bc567b9f79229b9c1253d5f651626b7c2480ad73fe8355ba"
+
+[[files]]
+file = "config/chunky/tasks/minecraft/the_end.properties"
+hash = "dda4e8a57b93e89c12a7c1775bfc0ff2edffd2127f58595f2a6d0ac72394166f"
+
+[[files]]
+file = "config/chunky/tasks/minecraft/the_nether.properties"
+hash = "74fb4d6e9d7a30a1b7366505b1c69b7ec8fdac82f44da74a09ef662288cd27cd"
+
+[[files]]
+file = "config/combatroll/client.json5"
+hash = "e9714f119c3862a898e53eab1a4ba6220a2194a5bdf0aea86623042d6cbf57e3"
+
+[[files]]
+file = "config/combatroll/enchantments.json"
+hash = "b807ca9ebe5ca5e45c8367b08cb97a08aa73181b66da4ab7c9f92e02200ca01e"
+
+[[files]]
+file = "config/combatroll/hud_config.json"
+hash = "174f9be686eeb112482c3b5f2cc58d1f6060357cf75f1abd730c5f80f3ae9e84"
+
+[[files]]
+file = "config/combatroll/server.json5"
+hash = "6c3ec2b2926b78c73dddf0cfedaf483efb7c3fe8a093f557e560ab280a0683f4"
+
+[[files]]
+file = "config/corgilib/announcement_config.json5"
+hash = "5746e713a32d7a0c7fc3b1f48ffce4c3173b094108bbc7f4ebb5449ef7139e99"
+
+[[files]]
+file = "config/critical_strike/client_config.json"
+hash = "9d9fdc01bd2fd5a0bd2ab2edfd584d9d9f1e9ced929cdaf6fa33228b443023be"
+
+[[files]]
+file = "config/critical_strike/server_config.json"
+hash = "b93dda8f51a2f916ee21eb8b46ca29f9e97283849c665fd13a94ccdafa8d0f47"
+
+[[files]]
+file = "config/crittersandcompanions-common.json5"
+hash = "693ec9ac2dbf9e4446897f06ddb183c1db3c8020654e9807245a2400edb960a7"
+
+[[files]]
+file = "config/deeperdarker.json5"
+hash = "2c034b2362c538166452fa1c6d420daaf92d1150b0b5f682f0a478d69049aa1e"
+
+[[files]]
+file = "config/dungeonconfig/dungeonconfig.json5"
+hash = "5df33a55d688eb2dea2e918cd698ccbbd84fc9993bb9f74849bac5482e7c1595"
+
+[[files]]
+file = "config/dynamic_fps.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/elemental_wizards_rpg/effects_v2.json"
+hash = "13738252bb3e4fa8b297228ecaddb090b7d11650b48ef8b938af075cf5199487"
+
+[[files]]
+file = "config/elemental_wizards_rpg/equipment_v1.json"
+hash = "866d6c20f2596e0f05de29143c3d2f72a75b4e134d258f9c06e9ce8ead291d7c"
+
+[[files]]
+file = "config/elemental_wizards_rpg/summoned_entities.json"
+hash = "e22fa83ff77f5fae85f9fd872630d4811482305a5121d9a73cef7eaf6ba7d544"
+
+[[files]]
+file = "config/elemental_wizards_rpg/tweaks.json"
+hash = "c65d45723c82f675bafb6b6b7c91ce10dfdacede919f8e7ada1b582d1889c719"
+
+[[files]]
+file = "config/emi.css"
+hash = "7cbb4a60b8da5493643f1c272e1cfba346fcff34cdbb0fe45b38e9d15371af5a"
+
+[[files]]
+file = "config/enderzoology-common.toml"
+hash = "f4e1d7a0359132b1658f26702ed8f63ed753be9af06bee77d721e7e69aff244f"
+
+[[files]]
+file = "config/endrem.json"
+hash = "c04433d81706cf5c4ef543f636afd7353026dbac28a355d842062f68da1de223"
+
+[[files]]
+file = "config/enhanced_bes.properties"
+hash = "1771aeae2dd725ed10f00372810cdf15e1b9a43fb40e8c4ea7e426d965257d6d"
+
+[[files]]
+file = "config/entity_model_features.json"
+hash = "4e089e86197a91fb87f83820b9b4451c8f066b471b89f1d1783c95284862ac43"
+
+[[files]]
+file = "config/entity_texture_features.json"
+hash = "bd66edf9d1a72cd717bbe9b17b41ffd16963b089493e5ddae3d3ad69153105ba"
+
+[[files]]
+file = "config/entityculling.json"
+hash = "f67da2d756a2fabc6ea9adc1e74e1752b79d58d0391d1f7c8a0483924dfeb163"
+
+[[files]]
+file = "config/etf_warnings.json"
+hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
+
+[[files]]
+file = "config/fabric/indigo-renderer.properties"
+hash = "28d2e2ea1ee00f77d58529943d8bb34513593bc32fe093f079dcc9c32ce57302"
+
+[[files]]
+file = "config/farmersdelight-client.toml"
+hash = "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e"
+
+[[files]]
+file = "config/farmersdelight-common.toml"
+hash = "4956b6af02486332e9aa7769222019ab25ae3dfee6fab8f16b41912ff565f315"
+
+[[files]]
+file = "config/ferritecore.mixin.properties"
+hash = "a2091a291309db8920c8a80e913ed31c24c29687d8cd25ac18076ad85a90ddb8"
+
+[[files]]
+file = "config/forcemaster_rpg/effects_v6.json"
+hash = "2e46bfd2501856c66aee377290ce9fb330aac4cdd7af27c00c471cb088ed9465"
+
+[[files]]
+file = "config/forcemaster_rpg/equipment_v2.json"
+hash = "1ccc3520bda9fe1d0cc1cdf4a1383ef6c54903dda717686a16af0bc4a0447114"
+
+[[files]]
+file = "config/forcemaster_rpg/tweaks_v1.json"
+hash = "665d6e2f0db6a6e266b37f03446d7631c56733457c369e5d8910ec878cf8c3e0"
+
+[[files]]
+file = "config/forgeconfigapiport.toml"
+hash = "300b866a6251887cbd30b18438e123b2fa524315edbf8e2996a01acb4ecac91e"
+
+[[files]]
+file = "config/fzzy_config/keybinds.toml"
+hash = "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f"
+
+[[files]]
+file = "config/graveyard/the-graveyard-3.0-config.json5"
+hash = "d3c4b80ecc098946480ef5186657c671520a2d0592d30ad4b49a4ec2ae40aada"
+
+[[files]]
+file = "config/guardvillagers.json"
+hash = "fafe46cca2462296a4e37111db77ed8f8fc4e8078bbcaa04ce2785049bdc8552"
+
+[[files]]
+file = "config/heracles/groups.txt"
+hash = "3000fd98642c081239cc216debd4f222a64d670d7c36aa628e74873507023ec4"
+
+[[files]]
+file = "config/heracles/quests/bienvenida/kp_armas.json"
+hash = "b5de123616c20b58391d777c1225adbe608c657449f6b0d1a9473ea4cb2b1d7a"
+
+[[files]]
+file = "config/heracles/quests/bienvenida/kp_clase.json"
+hash = "4f1c7d40a7cfad4df977e859004fffc03864b3c81d4a55ae290f643e2d69f7a9"
+
+[[files]]
+file = "config/heracles/quests/bienvenida/kp_combate.json"
+hash = "86079c57819d05d55913ebfef499fe5661318d185ccd017c5deb5d656b4d1f9f"
+
+[[files]]
+file = "config/heracles/quests/bienvenida/kp_hechizos.json"
+hash = "431288bcd70891d7073131b826f1f487977b0092de15c5b3063dae98df6ef746"
+
+[[files]]
+file = "config/heracles/quests/bienvenida/kp_inicio.json"
+hash = "b8da2565bce62936251582eaff898e38621f6d7957c05f7b53db7a02fd7b9c79"
+
+[[files]]
+file = "config/heracles/quests/bienvenida/kp_viaje.json"
+hash = "8471b1bd636755b89d49d027022d32a97897a02409889bfda787ae1b63e79015"
+
+[[files]]
+file = "config/heracles/quests/clasepcaro/p_1.json"
+hash = "302615629132698f46a36481a1c93443455e02f182a408fe6f09a7e506ccd931"
+
+[[files]]
+file = "config/heracles/quests/clasepcaro/p_2.json"
+hash = "5149bec685c16afca67f831d2588f3838d8ad6369af509eaaa5db42102b8e7a7"
+
+[[files]]
+file = "config/heracles/quests/clasepcaro/p_4.json"
+hash = "99e563e54a66e8fa83ccf0c2d0cea426b4647908adfaa1989a84374f7e45abb8"
+
+[[files]]
+file = "config/heracles/quests/clasepcaro/p_5.json"
+hash = "cdbf932bc7c5ee8b3663861b9c000c48652b24c51b2bcddb3d7ec29d4913c102"
+
+[[files]]
+file = "config/heracles/quests/clasepcaro/p_inicio.json"
+hash = "9897fdee11461b2641d2f937552496c83d1e52504f14d8e36fcc06c58ce06f72"
+
+[[files]]
+file = "config/heracles/quests/etapa1supervivencia/e1_campeon.json"
+hash = "025138b22c648197220a697ef448f6495e3af114d13073f617e6d4634f906822"
+
+[[files]]
+file = "config/heracles/quests/etapa1supervivencia/e1_forja.json"
+hash = "4bfdb8b97ca796ca69778946ce7992b0ee7d3762833cb41544380fbcac282132"
+
+[[files]]
+file = "config/heracles/quests/etapa1supervivencia/e1_hierro.json"
+hash = "c79321e953454ff013193c5abd8c92780db61e2744c8e5d89be6883ab35fa46e"
+
+[[files]]
+file = "config/heracles/quests/etapa1supervivencia/e1_runas.json"
+hash = "49942ad48570cb1d669d1dfd558d788ce56c4a526f3deab2aeb271818dbeb537"
+
+[[files]]
+file = "config/heracles/quests/etapa2profundidades/e2_caballero.json"
+hash = "fb52b96cfbe04a89ffa7ca8e42f7c880cf7f97a6bbab0213d939b694482259bc"
+
+[[files]]
+file = "config/heracles/quests/etapa2profundidades/e2_diamante.json"
+hash = "829037f78f74d5c0feb335d6da6bb7cc3a704fb4b142c0bb49c81299bcf4c957"
+
+[[files]]
+file = "config/heracles/quests/etapa2profundidades/e2_flor.json"
+hash = "c85682d6b58030fe5d1e7c4f3635a49158de598d4ce82e73160530164610ba36"
+
+[[files]]
+file = "config/heracles/quests/etapa2profundidades/e2_mazmorra.json"
+hash = "1de4c4b85e551674f2280080f8166db4f0cc8411d72e56f1c067047db2270a3a"
+
+[[files]]
+file = "config/heracles/quests/etapa2profundidades/e2_mythril.json"
+hash = "05c8f60319ffca7142af224e11af310d676499fadb59b1178c52be1b0335fbcf"
+
+[[files]]
+file = "config/heracles/quests/etapa3elfro/e3_icono.json"
+hash = "403bb7690b04f966c23c3b026f9c363427a3e3febe78879cad75bba8cf20fca6"
+
+[[files]]
+file = "config/heracles/quests/etapa3elfro/e3_lich.json"
+hash = "fb82c43f1452d6097e5eb161dc2eb9014347a7dde3ca5593d2aa20d8876de5fd"
+
+[[files]]
+file = "config/heracles/quests/etapa3elfro/e3_torre.json"
+hash = "5a3ef5e4d80e4320a952a29dd6fb405b941c53441195c78bd470fa1b3bcb9f29"
+
+[[files]]
+file = "config/heracles/quests/etapa3elfro/e3_warden.json"
+hash = "7eaeee4d7767361e1b7aaa1990ac0267fb56702c460426969c2bdf3319bc6ba3"
+
+[[files]]
+file = "config/heracles/quests/etapa4elnether/e4_guantelete.json"
+hash = "d6b1b760794c190a2a9fe9142278e855ea604f2439edae805465ea30af038c0e"
+
+[[files]]
+file = "config/heracles/quests/etapa4elnether/e4_hallowed.json"
+hash = "c29a55c3002ce9b697d6b2bf9cc1263d2db39b7a09e6276890ef196f8224c89d"
+
+[[files]]
+file = "config/heracles/quests/etapa4elnether/e4_monarca.json"
+hash = "9c93706272eff00425e543a3d88dc3a9564aefe599de1a362b51cf9bd7c1a0ea"
+
+[[files]]
+file = "config/heracles/quests/etapa4elnether/e4_nether.json"
+hash = "8e78579a517354305bdfcfe3825f7a8299695a6036d340e504dea4f373d31c29"
+
+[[files]]
+file = "config/heracles/quests/etapa4elnether/e4_netherite.json"
+hash = "d5432353bfb0dc4184861d908c25c6e5c8b3445974f8e9500f7771d37fc8d08d"
+
+[[files]]
+file = "config/heracles/quests/etapa4elnether/e4_rey.json"
+hash = "53fb9f6c7a5ec124617b858231ee32c691fe87c54878baef7584d86c21eda112"
+
+[[files]]
+file = "config/heracles/quests/etapa4elnether/e4_wither.json"
+hash = "be85f943f5b603221681b598c502f7e20e3daecefbd2cafd0e24faf99d4ac443"
+
+[[files]]
+file = "config/heracles/quests/etapa5elend/e5_cazadores.json"
+hash = "681c98b00738a66cf3be27c7ceaff96bac9a34d3f49673578c3ff36d1b4590b4"
+
+[[files]]
+file = "config/heracles/quests/etapa5elend/e5_celestium.json"
+hash = "5d1fbb96ba20282fe6590d49ba8e93c6b836bdc86eff1bcce8d8ea9714cccedb"
+
+[[files]]
+file = "config/heracles/quests/etapa5elend/e5_dragon.json"
+hash = "b4bbad7cc463e2face6dcafaa65772826cc5aca75572ee17a1ee43ef6bd18c0b"
+
+[[files]]
+file = "config/heracles/quests/etapa5elend/e5_end.json"
+hash = "19321b76fdc1ac26bae38a19e629060b26f33b45df441c8f47057400cd1c05af"
+
+[[files]]
+file = "config/heracles/quests/etapa5elend/e5_final.json"
+hash = "36ce93876f8eaa73e076ef7f7e63f5238435157ab1d8dfb233f21532f1baf5f9"
+
+[[files]]
+file = "config/heracles/quests/etapa5elend/e5_obsidilith.json"
+hash = "329a00dbc3b4dc3a50cb61f336af4a42fc03083b7b193bc0dd59053f260e786c"
+
+[[files]]
+file = "config/heracles/tutorial.html"
+hash = "3ee4fc4dea2619980a842af8e3b992a25d5aa0e3405c693d4d5def280928fa03"
+
+[[files]]
+file = "config/illagerinvasion-server.toml"
+hash = "0746e312c6ecb13ab452227d4e9721a5dc1fd2e0df027089e6c75af26c8612f0"
+
+[[files]]
+file = "config/immediatelyfast.json"
+hash = "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa"
+
+[[files]]
+file = "config/improvedmobs/client.json"
+hash = "8fc0ae707eb111ba0bff515aef764f50c54a9784f66418decc3aa7d95893fe5d"
+
+[[files]]
+file = "config/improvedmobs/common.json"
+hash = "d43aef99e6adfc104c83bf6faa1a33e1327f9cce6c0efb5ba353798376d1b6f7"
+
+[[files]]
+file = "config/improvedmobs/equipment.json"
+hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
+
+[[files]]
+file = "config/indium-renderer.properties"
+hash = "0eb10012855b460fad6f5abcf9ee8021f53ca5c659bea4819fa1633ea41f2c2a"
+
+[[files]]
+file = "config/iris.properties"
+hash = "d2605f6277b75f90ffe017098431feb1cb2d12ec02a5befe7ccb12bbee4bb8c4"
+
+[[files]]
+file = "config/jade/hide-blocks.json"
+hash = "247df2699ebb5a0d4c9585aeeb267ef9388cd5bee2b13ca340f35124a135b35b"
+
+[[files]]
+file = "config/jade/hide-entities.json"
+hash = "22b4560c3dc05da35a70bb6611da0ce04cff295ab8c663afd58e725c396a24b3"
+
+[[files]]
+file = "config/jade/jade.json"
+hash = "4624fc2e033829004e59a6269ccc409529d653d7cfa902e8cb3dc570daba14a2"
+
+[[files]]
+file = "config/jade/plugins.json"
+hash = "81a757f50d72e1b9740cad92db6f045364c204ce4d9283b9c6b9cb88e685342e"
+
+[[files]]
+file = "config/jade/server-plugin-overrides.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "config/jade/sort-order.json"
+hash = "477842561502a6dcb4383a5c9afaa6b9bfbe509a8961238109a5e5c9be1b09f8"
+
+[[files]]
+file = "config/jade/usernamecache.json"
+hash = "1ed8607801e182748544b6fc8b273f05fc3c390fef9ed904713f81d4d29709e9"
+
+[[files]]
+file = "config/jewelry/items_v8.json"
+hash = "02133d1d1217d9044876e6f4f7b65193e6a489e7c2fddaf5e4b62e7e47c8ab99"
+
+[[files]]
+file = "config/jewelry/villages.json"
+hash = "3a0ad1c6bf844e60952867bbb67ebac157ce720a9904362b4a26d6048096a5f8"
+
+[[files]]
+file = "config/kp_hada/ajustes.txt"
+hash = "9cc9d4a595f14561c362b0734053823daeed1803f057c4f13f73fa25f2391478"
+
+[[files]]
+file = "config/kp_hada/skin_alune.tsv"
+hash = "95d873caab83a6359277704e28bb12070d455f0edb156db4827302c36630064d"
+
+[[files]]
+file = "config/kp_hada/skin_mago.tsv"
+hash = "3b6936d3601405c8deaf6b56b46a84a4305c762a43a368bdacd956521507b02d"
+
+[[files]]
+file = "config/kp_hada/skin_murcielago.tsv"
+hash = "0bf63ea2a17517689f3becd1d4e235bb66973065a4b5bf759f97c5893c94b1bf"
+
+[[files]]
+file = "config/kp_hada/skin_nyan.tsv"
+hash = "6bf7693af9fec59e06edeb81dbe21fe210298f33d8a0f0091040a60be7272da4"
+
+[[files]]
+file = "config/kp_hada_skin"
+hash = "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+
+[[files]]
+file = "config/letmedespawn/letmedespawn.json5"
+hash = "5bcd23cb2383983e6e86f35935bae8a088d8efa91633511437c401105c075123"
+
+[[files]]
+file = "config/libz.json5"
+hash = "ff49be40555a0fdb1d2dc0d27fbd3cf3701171f9a0074313619b681b37866783"
+
+[[files]]
+file = "config/lithium.properties"
+hash = "76765e8e5ff8e927d80beb0739aababcf36e7babfd94262f2afece256cc5cd2e"
+
+[[files]]
+file = "config/lithostitched.json"
+hash = "d8a63933ec4757186a594debea59dd35724a0a895fe601b324f96217c28312df"
+
+[[files]]
+file = "config/lootr.json"
+hash = "03d2e38a945a4e126cc64e8e3be8ce2e59fd2a033d054a287953afea4eb03f5a"
+
+[[files]]
+file = "config/mcdw/mcdw_enchantment_settings_config.json5"
+hash = "0153b28b2dcab0f3a4622a552a232860c3f05e8bf35e0ad63239526473daa2ff"
+
+[[files]]
+file = "config/mcdw/mcdw_enchantments_config.json5"
+hash = "05b9f57e500139d9bbfc9e6b4e1127aa798e4f2ea12ae162e829b39da4ff5caf"
+
+[[files]]
+file = "config/mcdw/mcdw_items_registry.json5"
+hash = "1dbea1d6493da0ccc770124a0dc6aaf4656f4e235ee1dccaa05321f193689a6d"
+
+[[files]]
+file = "config/mcdw/mcdw_loot_config.json5"
+hash = "3cec1fb266c1ce1ef81ef58f54b3c004553b37d308f5f024415c7f18ee83d6c1"
+
+[[files]]
+file = "config/mcdw/mcdw_stats_config.json5"
+hash = "dae17b3a525bea3ec0a74580ba02e289d31a0e83d546654501c8ab4ed9ecfb75"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/README.txt"
+hash = "dd76e76954443406120c970018aacc949d23084cda7bb227aaea9397bbbc159a"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/creatures/behavior.json"
+hash = "d6f054492dc24c6b9c254025881e58f06126e88b49a8896c5479d208b01bffb9"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/creatures/dragon_priest.json"
+hash = "a9e63ed5b3475a2b36ea3ccf3d78b0ac49fcb355219a1ff9b174c596fa9b103b"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/creatures/draugr_gear.json"
+hash = "ce7fdbaf40196be816c9f3cfa78171dbb0f8c147b55896f37e71c61d9c9273f1"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/creatures/spawns.json"
+hash = "0501ca4420eadfbf5cb4844bc70b7032d96924cfda037fe03bccc5d7f5c05de3"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/creatures/stats.json"
+hash = "c9b36500df35391e0e9008a4b6715a87166d59c95da2d55db0717bea6e171664"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/general.json"
+hash = "a6ef2def09e3b656834c63ca57f64e2ed68a990aa3b0b204f9c32e17907cb8dc"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/magic/alteration.json"
+hash = "26baa5754f84b9ca92ecc69a065a8c8940ff632f870af59da764a5a45454a362"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/magic/conjuration.json"
+hash = "c6f9f1f550ae96fdbd3c4cad9a726e1c4106253b79ab36933e1a16bdfa7d8098"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/magic/destruction.json"
+hash = "d7b1a9fe65f492b28211bd87f2898d32a3f47dc95b0a61f7cb0ccc6431a40ea4"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/magic/lightning_effects.json"
+hash = "8c651eaf827f8c456a0bef3dbb8d11de08bffc58ef06274d8995966a46157321"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/magic/traps.json"
+hash = "842e065c0e68067491fd72925f1da2dc52340c817e6134e21fd981b831452f39"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/raids/waves.json"
+hash = "e4658bbc0328cd7f680cae9a5265d0d6b509043af1bfd05cfb73872ed8f32bae"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/restart_required/equipment.json"
+hash = "66190d1f62d986954eb9c3c2332cadf942fb516dda3d4cb9bde1f19ac02c0ff0"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/world/structure_exclusion/dragon_mound.json"
+hash = "a36ce0ab1c7f4b2ae7e9f908d57b8830c5b3774791464a6df4dd2ec2024b0258"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/world/structure_exclusion/dragon_priest_mound.json"
+hash = "3ee5576e8fa7fd68e97c39d672e356a76a958fc5c5d8fa3594c5813f86616eec"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/world/structure_exclusion/draugr_bastion.json"
+hash = "d83cfbff62826ee9837d0c56c87d2184e3ea0df2b7d099facb8eab21f091304b"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/world/structure_exclusion/draugr_crypt.json"
+hash = "fbff6860af13ce0343fe712a06c8f17d71b00c8169dfd9fa7b87db2f958fbb42"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/world/structure_exclusion/draugr_fort.json"
+hash = "cbabc976582637b76aad170a8a885829708096fe0e09e85896dace618a14425e"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/world/structure_exclusion/draugr_tower.json"
+hash = "67677d6e7b16c307c38fa914c4449d8a5a2e3db6f027ca40ecbba829e27fbe6d"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/world/structure_exclusion/ebony_mine.json"
+hash = "05027d366359ebbe4a68aaef05a2249f76578c4731abc1270a7288be04d06754"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/world/structure_exclusion/ruin.json"
+hash = "1caa37840c67e616dcfca9c891a567c171d5fd4814cb9d738c9c3c394c4a928c"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/world/structure_exclusion/ruined_church.json"
+hash = "d24a6f7c3b8cdd04a594f9c9152a5b7711dee4c05870c4f23312c4c0735033e1"
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/world/structure_exclusion/simple_grave.json"
+hash = "ac2ca949c6d35bd2eb8d54d774e1381178a5e2e764fac5d0470c172caf982f10"
+
+[[files]]
+file = "config/mebahelelderscrollscore/alchemy.json"
+hash = "27c0145fe073a92d178e7cd82641e614a1ce22370e67b25719dd5d6603ae8cee"
+
+[[files]]
+file = "config/mebahelelderscrollscore/lockpicking.json"
+hash = "8dbc4a75ddd645289a169ec81219abea09363e6bf9300574fa91845be4e872d6"
+
+[[files]]
+file = "config/mebahelelderscrollscore/soul_trap.json"
+hash = "b7c007f6d2fae56db9890b81eeba9ed33e1e92b2ffb0d0555e020be9e452c362"
+
+[[files]]
+file = "config/mebahelelderscrollscore/standing_stones.json"
+hash = "d839e3576d39612b481671c13a0e8a16381500422dcb12426e29b6f7f9a584f5"
+
+[[files]]
+file = "config/mebahelelderscrollscore/structure_ambience.json"
+hash = "e6a98885088b426d7f26df56e2f6ead5faf65a742207aca5d1aac104ffc5aab1"
+
+[[files]]
+file = "config/mebahelelderscrollscore/weapon_coatings.json"
+hash = "b72b101b3809ae792101aac8e4a6c01a3a6a794f1abf8f397b8bca3c9c37caea"
+
+[[files]]
+file = "config/midnightlib.json"
+hash = "9bcdd9f5ae6c9fecc3a0dfee7507bf17c56702f14e40db9cdde90148f1d3b387"
+
+[[files]]
+file = "config/mobs_of_mythology.properties"
+hash = "6982d14c7eb8eabe1b3a61f88eed8f8bad9def40877e21fd8100e25c4b0f1b16"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "94eaec2a459f27b9e5726bd83c70584476b26705a1c0479dcd6eddaa46f1962e"
+
+[[files]]
+file = "config/more_rpg_classes/effects_v4.json"
+hash = "c2e69d90b6ce91ba517003425b3d2575d08afe36f2b7dea6e85a7bdef3e9d3c3"
+
+[[files]]
+file = "config/more_rpg_classes/elemental_weaknesses.json"
+hash = "d9e09a657df296558d14afb994d561b38fa2867f958ffa6f106af0e81aa2a5e7"
+
+[[files]]
+file = "config/more_rpg_classes/loot.json"
+hash = "ed1e02b6c35ced203158d41c236c1e7c9c3ceee7af5e6adfa962737d375e6375"
+
+[[files]]
+file = "config/more_rpg_classes/tweaks_v2.json"
+hash = "9ebab727d4edca966d1a7275c82c143d2cbc24cd8ba6f67d9c53fcee8bf2b458"
+
+[[files]]
+file = "config/moreculling.toml"
+hash = "a154837d5183da4ba1112b30c1459e785a1e640e8409abce695edfb160021f9d"
+
+[[files]]
+file = "config/mrpgc_skill_tree/effects_v0.json"
+hash = "05b41a72f67a124d38bd3b7f979923b392651f31e642ae939a4c89f1f7ace55c"
+
+[[files]]
+file = "config/mrpgc_skill_tree/tweaks_v0.json"
+hash = "c44243b05b0178794f2f54f18fd600551cef3439847d0c3afd30b91143d504b5"
+
+[[files]]
+file = "config/mutantmonsters-common.toml"
+hash = "5fa0d307e56f2987cce9da1f6832846d61baa41fd4e422486fbe2b00c13dc671"
+
+[[files]]
+file = "config/mutantmonsters-server.toml"
+hash = "e0d323fd61a6f93228bf115c878195aa497f6705c2a7c58adce434281b804ff9"
+
+[[files]]
+file = "config/mythicmetals-config.json5"
+hash = "905bd478c06b3d8c4bc8b1d7326e2ace99255670dbbd23259ffdc5aaa9a1ef0b"
+
+[[files]]
+file = "config/naturalist-client.properties"
+hash = "8a09715b676d59d1f3b585b4f5bdf647932f0a08455c417fc0894157ee6573b1"
+
+[[files]]
+file = "config/naturalist-server.properties"
+hash = "5205aa63220705a4e649508ed03223c4ab8e6b889ac5cbdc3c6cbfa14a54bdac"
+
+[[files]]
+file = "config/paladins/effects.json"
+hash = "5a0edce0b4ada345fd38de01f61e677a1e70f522ba68690f7b46008ab73189b7"
+
+[[files]]
+file = "config/paladins/equipment_v2.json"
+hash = "5c42281084ea5f4ce2de4a6c7cbe9b97562177b9258bf6f18fe6aa455338d769"
+
+[[files]]
+file = "config/paladins/shields.json"
+hash = "cadfa084adbe65323bb4eb7a25857ee3b5d1d4316d1fafd3e52f2dfaa33fe83f"
+
+[[files]]
+file = "config/paladins/summoned_entities.json"
+hash = "9462b9ea5e54ec02b1b2c27aca64f99c26b2e830bbd4bb44c1420a7091b7ad3f"
+
+[[files]]
+file = "config/paladins/tweaks.json"
+hash = "1f6f35489bc3b5df6476bd59a50d82919e393fa6b43715afb9d3428b0aacf780"
+
+[[files]]
+file = "config/paladins/villages.json"
+hash = "1f055f8cdc62d4035fecc05af7a1b6398ff0f9efdacc4422c4e58d8ec0a253bb"
+
+[[files]]
+file = "config/particle_core_config.toml"
+hash = "9f78cd6740c669aceea023504efd2e600168af4bb41c2f0b12caa9988384b609"
+
+[[files]]
+file = "config/particle_core_disabled_optimizations_v2.json"
+hash = "b7bc203723d72ea4be656397987c2994ead752d99677f003a8d2fd077f4a2e2a"
+
+[[files]]
+file = "config/patchouli.json5"
+hash = "f025fe9200c89f808a4459ce10b332a2f763c3d6d9622de61b10278e54161117"
+
+[[files]]
+file = "config/polymer/client.json"
+hash = "3825827c0ee37a298343a1975e66daeb0291d541124526d254bb4a544824daa2"
+
+[[files]]
+file = "config/polymer/common.json"
+hash = "310dee45deffb1f13169492bf25cee00503e91403daa8cffa653939feb76cc03"
+
+[[files]]
+file = "config/polymer/networking.json"
+hash = "2057a3b3b89214439199107df8a7fde5b76994d606af8f17c5872f8627f01bce"
+
+[[files]]
+file = "config/polymer/resource-pack.json"
+hash = "3f7d72ba47fc2dded9abac4df53416d7548fb7b2383b4310f7e63d571bac1bb4"
+
+[[files]]
+file = "config/polymer/server.json"
+hash = "7c9836cd8ee74f2a3e91a5d9fe2ab95716bfb6713fbde3f60ee5248c84fc3c26"
+
+[[files]]
+file = "config/puffish_skills/config.json"
+hash = "548156b84adda7e833d8f8d0cc5dd82dff1ba23a93011c4770ad548f1b9c82b0"
+
+[[files]]
+file = "config/punchy/menu_prefs.json"
+hash = "8fae0daf199c4ccab7961d5f67cd3fb222f43f3f635adc4c424d48a5ea7ec857"
+
+[[files]]
+file = "config/punchy/punchy_config.json"
+hash = "f110680d1d0e9f9c6db0a98c24b78539a0fbfe61dd420c8f31022482fdd60509"
+
+[[files]]
+file = "config/punchy/triggerable-keybindings.json"
+hash = "d2fe2219bd8365243606d8b49cf76274c18628c53271e6cbccc2eaabd7633046"
+
+[[files]]
+file = "config/punchy_moves/camera.json"
+hash = "e1a5a2537613adfab89ad660a1563c6782b52527219d01f465941e566cab2149"
+
+[[files]]
+file = "config/punchy_moves/tutorial_seen_v1"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
+
+[[files]]
+file = "config/refurbished_furniture.client.toml"
+hash = "7809f409eb6312421d1aeffa1ddfb3d8e12436552418934de548102ee7d2a2ec"
+
+[[files]]
+file = "config/refurbished_furniture.server.toml"
+hash = "0f9899bc16a974328ac5b9b25ec687fddc121b7498436045ad954ae0924f9b1e"
+
+[[files]]
+file = "config/relics/effects.json"
+hash = "74d597a8d43564399b857ec866f77e4667187fdcfbc708c1247c70143542eb1d"
+
+[[files]]
+file = "config/relics/items_v2.json"
+hash = "ec8f32890d3bb3f6aee8121d27136aa41adb500099fec6c9a2b3d26e7016f7bd"
+
+[[files]]
+file = "config/rogues/effects.json"
+hash = "1fd6eef19ca8b0a97f15588f17f7f6b8b159114cc255cd4c7161f46f6d01ba39"
+
+[[files]]
+file = "config/rogues/equipment_v3.json"
+hash = "c4a2e2bd264c3e2874daeab54e00965821aa99971bc211f40d1f3f6be8e6217f"
+
+[[files]]
+file = "config/rogues/tweaks.json"
+hash = "04da35dbe500c1546f0a26f295379d5e807dfd9326eeb5611ae27c89d956be2f"
+
+[[files]]
+file = "config/rogues/villages.json"
+hash = "df238509966b714649d6c7166fa102ea68863d265e6762bafa89577943842dc6"
+
+[[files]]
+file = "config/rottencreatures-common.toml"
+hash = "df3435fff28b5b7deb2329d2de56b369235b22798c00905cf0a24cdc367c61bf"
+
+[[files]]
+file = "config/rpg_series/loot_equipment_v2.json"
+hash = "1033686088a7f09ff250bf061e101616a597ae62c40ee2af5d6ef3b71edbdd05"
+
+[[files]]
+file = "config/rpg_series/loot_fallback_report.json"
+hash = "f93fb2c8c3fc84a2a6525559cc033725b6468dbff48128f47224d3b908503979"
+
+[[files]]
+file = "config/rpg_series/loot_misc.json"
+hash = "9c2a19fe10a7b6cb5ce5bec7da83bd37d348eeace71157c76697ff9371b172d7"
+
+[[files]]
+file = "config/rpg_series/loot_scrolls_v2.json"
+hash = "97635814eddfe6c691c13cc25c01345b9da87a7588e3b5af11d1903d6e52cf9e"
+
+[[files]]
+file = "config/rpg_series/tag_cache.json"
+hash = "916c249e940b0a892e2d31c4474f546503b913468df0a03e49ba928ebfad0e05"
+
+[[files]]
+file = "config/rpgdifficulty.json"
+hash = "d02ed79cd39b652709e7b35d0fce0538905865ef9ea2e1d222e3be2e7826daa0"
+
+[[files]]
+file = "config/rrp.properties"
+hash = "1fbf07bf5871ede194ec969acaca65520086185bbb000434d7202da6bb3ebb9a"
+
+[[files]]
+file = "config/simplyswords/compatibility.toml"
+hash = "909a2c74eb3583c9f116b2a63e868713da9fdccc43478550f4617485c42031d0"
+
+[[files]]
+file = "config/simplyswords/gem_powers.toml"
+hash = "4f911868905452dc01a779d424fe298c583cc31ae57b0c76157c806f70c38727"
+
+[[files]]
+file = "config/simplyswords/general.toml"
+hash = "0452c273bf163f178c6b03663070a9d732a63e3fecbb28b3fd4fb45dd3c6eafa"
+
+[[files]]
+file = "config/simplyswords/gui.toml"
+hash = "d34c7814baa027aa67fde721f3a437bcb6b3e9a89f0245970fd1489525ef5620"
+
+[[files]]
+file = "config/simplyswords/loot.toml"
+hash = "1b073c0652d274863289b65de7fcf95e52d94d7449eaf9a2d3b05e028d15e05f"
+
+[[files]]
+file = "config/simplyswords/status_effects.toml"
+hash = "978429e6e9aa6852c38d67cc221d7d71d8502b92df3a5803ff8c3b6966c890ce"
+
+[[files]]
+file = "config/simplyswords/unique_effects.toml"
+hash = "7bc78411abd8406bf6ffd41b4e93adb2b4d2922e71e6c99357b8d0ef666e6792"
+
+[[files]]
+file = "config/simplyswords/weapon_attributes.toml"
+hash = "2f267daf59e2c9452ae906bc4ceb1afd40da76bf30a5a55ad3b1be09edbf6921"
+
+[[files]]
+file = "config/simplytooltips/config.toml"
+hash = "3e5b250f6fa5e4ffb246fd04e6dcffde1cbf4da77d424e9d88e115444427cb09"
+
+[[files]]
+file = "config/skill_tree_rpgs/effects.json"
+hash = "6a536b0a67d857d51af410e3dd438402fc6cb040ba87ab347498d5048d6c8745"
+
+[[files]]
+file = "config/sodium-extra-options.json"
+hash = "bcdcee108023c7a5f60dc6bd3c5c4c237b7a20d4c3fb37334a134c424aacfafd"
+
+[[files]]
+file = "config/sodium-extra.properties"
+hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
+
+[[files]]
+file = "config/sodium-fingerprint.json"
+hash = "ca8ceae8f97e82e01f4783fc5aa4a2cba0ac8ea707c7b6e167ca3ac05bdab959"
+
+[[files]]
+file = "config/sodium-mixins.properties"
+hash = "8939df3a10627cf3b9a3cc0e2824337923e9a26d11e60f5a1f7c0cfbd171a574"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "91980d01f6499e7503ef307ecb8dac49a1fd086282f4c18873e5d6cb7586861f"
+
+[[files]]
+file = "config/soulsweapons/soulsweapons.json"
+hash = "81d9f60f787decc54364bd13599dda2340238240003fd343b43e2f85a261b8af"
+
+[[files]]
+file = "config/soulsweapons/soulsweapons_boss_config.json"
+hash = "9101dabc8b9a350ae226e5dd9d8d069d465fb4ab11c1c72790c56e3095351c52"
+
+[[files]]
+file = "config/soulsweapons/soulsweapons_chungus_tonic_whitelist.json"
+hash = "774b553576a62a67ff029185fb346fea4eb3770d4b197a8151d141f25c6fe547"
+
+[[files]]
+file = "config/soulsweapons/soulsweapons_client.json"
+hash = "7b4c84615f3a11c8313f215f1fe9388186baea251124059a04d12acb1fb1dbd6"
+
+[[files]]
+file = "config/spark/config.json"
+hash = "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42"
+
+[[files]]
+file = "config/spell_engine/client.json5"
+hash = "cbbe02482b857f1d1c460649a935a6232ce6ad17680f52949330e4a3036eaf9d"
+
+[[files]]
+file = "config/spell_engine/elemental_weaknesses.json"
+hash = "6979c988ceab84dfaca3aacb4c60cfe067987f6a323c8eaddb911ffa9a257219"
+
+[[files]]
+file = "config/spell_engine/enchantments.json"
+hash = "504170b7a22b5f6a18d1ae510b66386f0af3a9fe24ea98af2175ad9cf2b5ba8e"
+
+[[files]]
+file = "config/spell_engine/hud_config.json"
+hash = "0b5bdb344e4a4f804a7ff5a7d2ebad5d59f98ddd2aa4d5bc810cfc8feceb473b"
+
+[[files]]
+file = "config/spell_engine/server.json5"
+hash = "a1f8cb3071bf9db94ff246eb94607be6e206ae58798555eec04c7ec53ebe0db6"
+
+[[files]]
+file = "config/spell_engine/spell_container_templates_v2.json"
+hash = "acd0869d6cce36ffe7a6f44db42c7ad8aa66183d94d05a9740484da9766bb972"
+
+[[files]]
+file = "config/spell_engine/weapon_fallback.json"
+hash = "9962841ccc06487c97ec1d4bdac6a505fcbece925c978ff9b4e866f2ad6bab8d"
+
+[[files]]
+file = "config/spell_power/attributes.json"
+hash = "a027f8bb5b55291878216d97bb7e059e8aa542255dc23153dc207cd1e7469b27"
+
+[[files]]
+file = "config/spell_power/enchantments.json"
+hash = "47c3c2bf13753f185fd60d0158e03212e303fc33031c679210cf05a00f04e201"
+
+[[files]]
+file = "config/structure_layout_optimizer.jsonc"
+hash = "c1150586b8ab28b23913ed762c3907952a00835f5f2e5dc3dd493efe64c67f77"
+
+[[files]]
+file = "config/takesapillage-common.toml"
+hash = "0ead9458d86e3d8d89c580f82522c733522caa06351135d6c5e88a0dd246986f"
+
+[[files]]
+file = "config/tide/tide_client.json"
+hash = "6a6d3f77f88598206f8edeb23e48afafbcee758f69eb4f430fbeded6e76d0cfb"
+
+[[files]]
+file = "config/tide/tide_server.json"
+hash = "83e0d650511b8a3780c26bf5bc158d0e7378fbb79c4acb247cfefa07ff5dbd89"
+
+[[files]]
+file = "config/tiered.json5"
+hash = "3e7ee5222dbf2d8cf7f84ec634b59d02dbaa25b3c7a696cd0bfb4a0f44f98eac"
+
+[[files]]
+file = "config/transition.json"
+hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
+
+[[files]]
+file = "config/travelersbackpack.json5"
+hash = "43b912ed884967f9e6998821881cd0c51688775056b76a68e75bf8f2e2b1dd14"
+
+[[files]]
+file = "config/trender.json"
+hash = "fe0bed19bd0927b3d519816c73378730689080a8f07e66a6167c266ffde29dd2"
+
+[[files]]
+file = "config/universal-graves/config.json"
+hash = "06ef4573d756092442a13bf9e7a5ca3783dcf46faa125e878d9458f5cef04ecb"
+
+[[files]]
+file = "config/universal-graves/example_models/corpse_player.json"
+hash = "7a5d06bb65a05beabb48f74a7f9aead1ddd88cbed5033ce8a284c1504a545eac"
+
+[[files]]
+file = "config/universal-graves/example_models/corpse_zombie.json"
+hash = "6f8b61ca512ac41462824a4642e2019abdb6778e79d3925a818924233e532a75"
+
+[[files]]
+file = "config/universal-graves/example_models/default.json"
+hash = "c21378801d8da7d70190fb72cf91afcb4bc67d1e49e65d210018a078b5c6d90c"
+
+[[files]]
+file = "config/universal-graves/example_models/player_head.json"
+hash = "c21378801d8da7d70190fb72cf91afcb4bc67d1e49e65d210018a078b5c6d90c"
+
+[[files]]
+file = "config/universal-graves/example_models/soul.json"
+hash = "4cefc36dc1ad8737b92db8c912bb8386e43ca0323e0515ac2ed13be5b5082af5"
+
+[[files]]
+file = "config/voicechat/category-volumes.properties"
+hash = "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56"
+
+[[files]]
+file = "config/voicechat/player-volumes.properties"
+hash = "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96"
+
+[[files]]
+file = "config/voicechat/translations.properties"
+hash = "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
+
+[[files]]
+file = "config/voicechat/username-cache.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "config/voicechat/voicechat-client.properties"
+hash = "8b119d94273299335a6f6ae21e6dc5b2012357a883940dab6f22607be1d1f196"
+
+[[files]]
+file = "config/voicechat/voicechat-server.properties"
+hash = "b6fa506bf960e9974833e2617332aa60a61826c876407ec3271c0bfd2e010124"
+
+[[files]]
+file = "config/waystones-common.toml"
+hash = "3c3a2fca564353cf5639b1448490e8179167efff7241c8da808e58b8df7aca8e"
+
+[[files]]
+file = "config/witcher_rpg/effects_v0.json"
+hash = "7154a0a0d6a2a5bf2d4d9b66ad1341b07a3bf65d6a33c882eef4b73d148d7f44"
+
+[[files]]
+file = "config/witcher_rpg/elemental_weaknesses.json"
+hash = "dac235ceb1f833259b8a1a4de22b53f78172b969d94ec8f86295c78adb923a45"
+
+[[files]]
+file = "config/witcher_rpg/equipment_v4.json"
+hash = "248c1d4a373a608bc22f366222212fec12291fa5344dee8e21c3f9232a5d810c"
+
+[[files]]
+file = "config/witcher_rpg/loot_equipment_v1.json"
+hash = "92a695d96e358939b73d64df6e79349414b68f2d7de60fd6d56165d6100233a8"
+
+[[files]]
+file = "config/witcher_rpg/loot_injection.json"
+hash = "1d4958985bde8346af6f4a68813429f915fe74a7966dbd42c345aa6cc4e910c4"
+
+[[files]]
+file = "config/witcher_rpg/trinkets_v0.json"
+hash = "5ef24419004e53b4b743a4ed1242ba7f0edc13fb7500824c1de36ee72e4035d8"
+
+[[files]]
+file = "config/witcher_rpg/tweaks.json"
+hash = "c3cc7a87271e3ba1299bd87a369dffee241a130ee5f353ce849c8b06607abf09"
+
+[[files]]
+file = "config/wizards/effects.json"
+hash = "44947251f981edcb51684f348b65678d485d313cfc6c3d01bd7e82a6e1de0b4a"
+
+[[files]]
+file = "config/wizards/equipment_v2.json"
+hash = "4e0ba5976f1fd6741fd745855282b05202d588de4cf19f7ef6535ff0eed1864f"
+
+[[files]]
+file = "config/wizards/summoned_entities.json"
+hash = "177d6e60c92f76f62806a5bbde167f2ac6a0eb752cbee91adecbca6fb97489c2"
+
+[[files]]
+file = "config/wizards/tweaks.json"
+hash = "4568418cb62da85fa6a4a88a5c332d7c786ba3f4b872d7dfc05b09619b85c9ea"
+
+[[files]]
+file = "config/wizards/villages.json"
+hash = "4f7d44cb2b2588446db0886af941fb2c4194d15bfba7d303de1ca0d2879cff31"
+
+[[files]]
+file = "config/xaero/lib/client.cfg"
+hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+
+[[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+
+[[files]]
+file = "config/xaero/lib/profiles/default.cfg"
+hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+
+[[files]]
+file = "config/xaero/lib/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/minimap/client.cfg"
+hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
+
+[[files]]
+file = "config/xaero/minimap/common.cfg"
+hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_client.json"
+hash = "3c888b22cba252e8f0a974f8c1604bc05109affbf4354ad3b16e71778c4b9774"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_server.json"
+hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "f1ff62b22cfc97486d00e8bd3367a3207f0a8da235e7b365c5aa2a54e3f8dc25"
+
+[[files]]
+file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/world-map/client.cfg"
+hash = "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
+
+[[files]]
+file = "config/xaero/world-map/common.cfg"
+hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
+
+[[files]]
+file = "config/xaero/world-map/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaerohud.txt"
+hash = "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
+
+[[files]]
+file = "config/xaeropatreon.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/yacl.json5"
+hash = "d26a63d3cdf326412ba86dcc2781060bc53ed6c74ac7808e65325452e264e820"
+
+[[files]]
+file = "kubejs/README.txt"
+hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
+
+[[files]]
+file = "kubejs/assets/alloy_forgery/lang/es_mx.json"
+hash = "611b04471d952508334ee8eb5ce284d86cb084e1f1b7fcf42e14c0d156521698"
+
+[[files]]
+file = "kubejs/assets/archers/lang/es_mx.json"
+hash = "cf2676a7f2a9932a0fdf7297cf8e75c5349c8029095cc8f287f800bce23784af"
+
+[[files]]
+file = "kubejs/assets/armory_rpgs/lang/es_mx.json"
+hash = "176a2be51e1c2bdb9bdcb1e340052f343a95c668e037b0c07007e64ec35b361f"
+
+[[files]]
+file = "kubejs/assets/bards_rpg/lang/es_es.json"
+hash = "0c37d01981bc5e28ac4b8ba258eb5d504d1dee29f3d6016765ac64c5e0078e6d"
+
+[[files]]
+file = "kubejs/assets/bards_rpg/lang/es_mx.json"
+hash = "0c37d01981bc5e28ac4b8ba258eb5d504d1dee29f3d6016765ac64c5e0078e6d"
+
+[[files]]
+file = "kubejs/assets/berserker_rpg/lang/es_es.json"
+hash = "776c815c803ed2b2699c2d7101942ae7af3976b2393cb53bd7230c670c35296d"
+
+[[files]]
+file = "kubejs/assets/berserker_rpg/lang/es_mx.json"
+hash = "776c815c803ed2b2699c2d7101942ae7af3976b2393cb53bd7230c670c35296d"
+
+[[files]]
+file = "kubejs/assets/betterdungeons/lang/es_mx.json"
+hash = "e47558ddef0c71fdabcc4da1f8e4a37a8f65423ad62522e26dc7911badb4ab2a"
+
+[[files]]
+file = "kubejs/assets/combatroll/lang/es_mx.json"
+hash = "71e7d50ba58e022d6f4af3bc819385e977a8783ebfc82cfde242b28420e2c95d"
+
+[[files]]
+file = "kubejs/assets/elemental_wizards_rpg/lang/es_es.json"
+hash = "396bc023a14168a38de08dab8f7e12297e8a2698961299f09c4e4ec3a05f9c50"
+
+[[files]]
+file = "kubejs/assets/elemental_wizards_rpg/lang/es_mx.json"
+hash = "396bc023a14168a38de08dab8f7e12297e8a2698961299f09c4e4ec3a05f9c50"
+
+[[files]]
+file = "kubejs/assets/forcemaster_rpg/lang/es_es.json"
+hash = "d10a0b274592342db72fcc79101f9db33c38ff1a02fc2cee356728809eaedce3"
+
+[[files]]
+file = "kubejs/assets/forcemaster_rpg/lang/es_mx.json"
+hash = "d10a0b274592342db72fcc79101f9db33c38ff1a02fc2cee356728809eaedce3"
+
+[[files]]
+file = "kubejs/assets/iris/lang/es_mx.json"
+hash = "6c6706a79927f2d3766f65f0ca44d953a80f70c101a1753eaca678bdd9af687a"
+
+[[files]]
+file = "kubejs/assets/jewelry/lang/es_mx.json"
+hash = "043267bb55756fde1cc9e84f6cb7735c54ae9a632b9bd16b201b3bf7deafc066"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "6c9439d4ba86bbe6ce395a193b2d6cd30f80a451f8a8b99075d3a3c490245952"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/es_ar.json"
+hash = "259544c8c3809e9e21d4b8156d3ac9a513a73751979ee1a40fb089db090c823f"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/es_co.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/es_es.json"
+hash = "259544c8c3809e9e21d4b8156d3ac9a513a73751979ee1a40fb089db090c823f"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/es_mx.json"
+hash = "259544c8c3809e9e21d4b8156d3ac9a513a73751979ee1a40fb089db090c823f"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/diario_cazador_3d.json"
+hash = "071340bfbad77f403ad9659a3f0eb30095da91abcd7b4c46f3b330d1f863d2aa"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/diario.png"
+hash = "18a108ba1d2b7c06bc3849d1b4579214853cdaa736eea1c2bb6915359d7de929"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/arquero_rota_chest.png"
+hash = "ff7208e7a3d53a7c129fe47115bd8610c3e6eda6066e3bc6d6f49ae59be195df"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/arquero_rota_feet.png"
+hash = "02e651ecb7a925e8a8e6bc11f9165ae1ea90d59ed554023e212aaf9a91829409"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/arquero_rota_head.png"
+hash = "bd918e598d6aa724535b53a01681680f59309c8d87e3ff2b2950363a7e5f602b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/arquero_rota_legs.png"
+hash = "e4f2f39f44de98c6bc20e0f788e0328ade0cfa775b413c85caf3aa06c310f614"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/bardo_rota_chest.png"
+hash = "a4704509f34439f4ad837b46ddbea6897de24273fa175b0571dabfd1472a20f1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/bardo_rota_feet.png"
+hash = "fe27cfcbcb8851c471ed95a9d3fe2c2615666722f1a1102abde7ae0a8d47a290"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/bardo_rota_head.png"
+hash = "539d4ca2815752ce2a53979191fe6e669c2dbc771cdf40771572ca1183a642b6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/bardo_rota_legs.png"
+hash = "365d62e4fa26481504f62ccf55d272ab7a957b3676b97e294de4b8ba6d2290f4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/berserker_rota_chest.png"
+hash = "41d5400bbb6e54ab3f2303277cb98a9d825ab5203001462c5a897d48154eb56a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/berserker_rota_feet.png"
+hash = "4c19ba4848758ed31448c1a407acd121ca1aae48a54532aba89e1b438a63e61d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/berserker_rota_head.png"
+hash = "54c03209a25c5dd77bb4a32cf87248a0ffc53f6478d89c6ee94e7ce71324283f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/berserker_rota_legs.png"
+hash = "4a95a4e30944eb596893147114352074104118f243a49b51d4a40af0e8ffbfe5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/corazon_helado.png"
+hash = "ae1377c64009a78cf0c0188c72586b001c2e978af4857e0f32e1a53096a4f7e6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_pulido_ascetic.png"
+hash = "a149bd562d33367fb427f964f581647a7f1b25afcb9d86241357bf161deddcf7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_pulido_champion.png"
+hash = "b21f9c5e614f2969a98002289f95c02c72734d614d30a6c9d6b0ed88e7c128c5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_pulido_champion_olvidado.png"
+hash = "18cce193f8dc99a531b8a5a8f2580da3b4ecc205377f487ae27389cbb8389708"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_pulido_conqueror.png"
+hash = "c1ad9a6a50d58e5d774a196b93e15ddf65b5136a33c27e6a5e5ff9b2afaaf80f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_pulido_conqueror_olvidado.png"
+hash = "cb8fc6becdfbd58976d5dbccc66488d04781fd5fdc5e68a0f5d435f20ebc5824"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_pulido_ravager.png"
+hash = "4496a228900cc1b04963ab4b4bb3dc344f64c5cfcb237e5e3993a83e97957e48"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_pulido_redeemer.png"
+hash = "ae09977fa4272886bb1b125b20364dc172e28d7335515956ac87e6eb9d92a3b0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_pulido_redeemer_olvidado.png"
+hash = "7a3c5744c74e307e705f6c995ffeb5ba258497bc9e1396cf7add18d26537d439"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_pulido_vanquisher.png"
+hash = "4cde23500899bda6852fe49f10170af9edb7b7699d6f9f1526eb774204edc417"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_pulido_vanquisher_olvidado.png"
+hash = "605819ef0e0851b770286beb1e5004ecf69ed7dc8a841d9e88891001fa57bcf8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_pulido_virtuoso.png"
+hash = "8a8c785ac3fea71c18af508b74b7ee381f76f778fda03d85d3de5d4cdb2778b7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cristal_pulido_warden.png"
+hash = "b542e86b3d3429085bc341c24d7b84043e1148adf81857e5d3d548311894251c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/diario_3d.png"
+hash = "a302df4a720dab0419f9fa1c8f65849fa0a959f12f0c9be003d0c4ea469c389c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/diario_icono.png"
+hash = "e2256aa16c913b2435337d9baf2154c08c2f52fa60d997fb303825c479134956"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/elemental_rota_chest.png"
+hash = "0f2c604a13de4032acabf69cf619218aa0f163f5b7bfdfeb848adcb1155cdd92"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/elemental_rota_feet.png"
+hash = "5a96ad66fe5312958a6eb22c308a6c11cd4575216bdd4b1004c5518a555c3a61"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/elemental_rota_head.png"
+hash = "c47c860053b203ee9ec43878bb97e7e6c3115c84525a382f18faea2a8b42c59d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/elemental_rota_legs.png"
+hash = "d9631b46ec76168cc9e2a1630297a6eb2d24ef5b1fdf1f9220722a04f2a27dea"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/emblema_aprendiz.png"
+hash = "1646be59d56dc7f5da9963d8e0618083b3d3141fd40de0c442d6623f19611412"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/esencia_mazmorra.png"
+hash = "678631bdf1f5c0ff60bf0f50ed381a0d42e82be48a6b5cbff57cc6425d9ae0b4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/forcemaster_rota_chest.png"
+hash = "0cc943c43921be04d27a7486d9242f8ae23d0054e1e6a69e2506138e229c949d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/forcemaster_rota_feet.png"
+hash = "dd8dd13fd00faf2632a876b0c304fe0396fe0c6a5548e68982092df722e111ac"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/forcemaster_rota_head.png"
+hash = "092f8d030fb42e3b13deb0796e2c02c6cf9e7f34a1723e3958bed74c745b0b77"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/forcemaster_rota_legs.png"
+hash = "e6320ef0084fbd6e1da482f402454d534b60b255b909348da46f65b19ccdbf55"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/guerrero_rota_chest.png"
+hash = "3534c4dfbfcfe5660025985aa4464b42fbaecb89ee4a812239a128db9776125d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/guerrero_rota_feet.png"
+hash = "fd62deeb6be111b32335093b9ddc216a3652e9d51303b9f5655f81b9c1121509"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/guerrero_rota_head.png"
+hash = "35534020f062906330213c03279f0de3314b491b8c6a20fd7c0b72c7142740e9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/guerrero_rota_legs.png"
+hash = "aaa322db9b5b82feef503dcf6bf9d8e9e89d80c2f851a9e786cba9304b72aaa8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/hoja_diario.png"
+hash = "0872e87f60f87f9b113f33a188e659f0e4ece3a0235ab00eb463d16aa7ae6fa7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/mago_rota_chest.png"
+hash = "2807751ed568a45ff6ee9b0ccb2a7e31c7d6259df65e4bfddfa79880f4a104e9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/mago_rota_feet.png"
+hash = "67562d271d2d96764e723b5d28d7f98a2b0cd38e3c2c81d6a8cb591fdd1fc45b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/mago_rota_head.png"
+hash = "07250f4ecdf1fb3ce6158c8d1396e4c8abbcedddf133f7e6e7c40d26c789de03"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/mago_rota_legs.png"
+hash = "b1c4f38dd27c13630fc9e7d9cc524cc4646131e9bf8692f6699b8f1e0e7db59c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/paladin_rota_chest.png"
+hash = "f79663094a99193263f01535ea92395fb779607eb632cd934790d34d2c1cd9ad"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/paladin_rota_feet.png"
+hash = "0d6f699fc96113d37d57a4546116479a430821282815685cb0ff1a785a5b9a2b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/paladin_rota_head.png"
+hash = "6312a9f68d42f247830a819de4e4f409c3b4d1baca6182517111bb754209a140"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/paladin_rota_legs.png"
+hash = "77e0a60611e42c52dbbab93effc57307cf3e286c8f117f856bf652f656d19e21"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/picaro_rota_chest.png"
+hash = "d510a698e5223693a9e876f5afd6d00956b28ca26ba45598f0f86ea6ce90bd05"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/picaro_rota_feet.png"
+hash = "0bb216c98b2ef5ba703fb1d43d498dfffa24d64d2d336b85950e335511703165"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/picaro_rota_head.png"
+hash = "98d20e4253a27d450b7a025d1c28e6f85b86dcf4ae09367dee60630ce4a89188"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/picaro_rota_legs.png"
+hash = "c0aa84f4f8f816bf9f9f2dfd0e65d6b7a6015f7d65fc4416e8350083ae93b251"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/placa_celestial.png"
+hash = "eb93c25b6c1555633158a14fb5f51c855e7500bd40f13d748a7ed44b133e1e12"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/placa_epica.png"
+hash = "ea42cb56ced70593c50e2c8199e7fb4690121aa2689d02d780e2b26c582467b5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/placa_netherite.png"
+hash = "ba785578ffd7484c69c12d83be0f5ede4f00386745e0c8a09f833a7337e59c0e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/placa_reforzada.png"
+hash = "85141db5ae18bf8ee66b4a6febbda6c582621adf5efbf7f4023f66c4873b6c08"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_01.png"
+hash = "32cff60f2eece3dbc4709ce2b7700687847fec9c86f2c57bcef761ccd297840c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_02.png"
+hash = "8c21f50b726aee2529b0c4343ea0b55136263c217a70ecfa6725be4b010aab28"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_03.png"
+hash = "29fb0c11a62808339bcb032e24728a1f0f8e504f4fc7083f6926d938178ebfbe"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_04.png"
+hash = "059d8e481b3a220c0e2172f34c3b00b260fbccbdf91dc71adeae1e461648dc23"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_05.png"
+hash = "7d68f8ec1e6a198e16d998192ad55399007b119e53c378be806b3dcf9fc54bdb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_06.png"
+hash = "681a478ef9bce749e703488a09c9628f38c041d4b9dc1a49f4c841e7f7d31216"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_07.png"
+hash = "87eb3126f1a75045f1b1448263c4efa31cb1b6778cfeddb94d59821e39a6782a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_08.png"
+hash = "1ee04d36d3692be3aa88df9709ad8eba45656133a0c4b467667f1f0325b1f951"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_09.png"
+hash = "96623e97488280e63e620ddeb80dd122c9de7921996f68e6443b2494029edd8a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_10.png"
+hash = "a4770d9c8b7def21b90e2189c451898753d479bc01d4a6512ca111ccb4c7526e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_11.png"
+hash = "cb04bbd8bc83aed323d7039872a892abf4f5dd63d6b1766705ca9e750b944568"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_12.png"
+hash = "b25fe314def22d712a20f3206f3a98f791064feafd8e5a47de1b0c44c11b98dd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_13.png"
+hash = "9668e53451d3e600ffb432fc9a23b9ea82ad8225210a556c861a7610ca65fefd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_14.png"
+hash = "b107295875672afe7706e44695f06ab1610d25efe02fcdbabe9f059f975e19a9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_15.png"
+hash = "83eb9fd2456a002782c5c7a542e6bac52d74f918952ba788f3baddab8db511d8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_16.png"
+hash = "41f3d453bc4b1363c7832b1556e34fab1425896ba3330930f8b910a2b2efd704"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_17.png"
+hash = "dbe60af06a89260aabc2a84259b2ce4b703b804eeec7ea51f6806fa18b430c25"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_18.png"
+hash = "f60625c5005e64c7ddeb0b722bb401db13ff480d13392c10924f721d4ba43ce9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_19.png"
+hash = "2a100b5fe2b76f5ddb6b658017353882be51adc93f330708fb15eec51f75a63a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_jefe_20.png"
+hash = "da68beed3a7225239611cf2241005cc7e28c790a083a95e45a6a044abdbca02c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/retrato_oculto.png"
+hash = "cb305dd42d0258d3e4922156ff1cba5b188e5ee7963eca9965e932ed7ba182c7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/sacerdote_rota_chest.png"
+hash = "d50daef3ad5c184739e9f5214683fb51f6dbb55398b11e1f41b27d795a90cf16"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/sacerdote_rota_feet.png"
+hash = "893cdaca5f7800b4d8e38a7a22ad0ff4a60c7884048917ea42bae9182dc11f58"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/sacerdote_rota_head.png"
+hash = "7801a09c7a0a61eb29187e4c188b1053ca9cbde5f4f6db721f8d6a0471a6ff86"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/sacerdote_rota_legs.png"
+hash = "e8cfc7fb5ec4e577bb9ae1d73a9cc06fbc415e18830c37f524c01c4b6c75dfbb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/witcher_rota_chest.png"
+hash = "5ccf16e531fe96ac5b438012ebe252b6543225f4ebe17a17e63728ac58657007"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/witcher_rota_feet.png"
+hash = "32c936024b68946e0fd4b07f478d2017baaa8118dc33c6b58dd959b6e1d6de66"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/witcher_rota_head.png"
+hash = "c76222247a931c34789a1d8a13b0b3129959fec50ee52b8e076f3ca337d7875d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/witcher_rota_legs.png"
+hash = "89ff3334993f082a97b337d2ad403e44d651694d5f8321f93190f47df3838e99"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_arquero_layer_1.png"
+hash = "7ae572e28e7640a64602d37956c4b5ec15ffca5b821f0b96add4e489a68d85a2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_arquero_layer_2.png"
+hash = "1a4a0faa3c4a3ebed1f72b118f3b6ac987c0bc061e58ee8dcb7fe8bd0bf9a97b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_bardo_layer_1.png"
+hash = "386df19e36d01eb16cb3cf11926f4d1bdad3db03037f0cd679a4a52e83c4b700"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_bardo_layer_2.png"
+hash = "2028da40c0afa7674eec45b8ef1da8bd8cd0797aeb513eb8db86ebbd21fd2fbf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_berserker_layer_1.png"
+hash = "df1af8b8ec4b89bbab387a3211f69be5bc31972a4415a2b3b4392ca66c65e60d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_berserker_layer_2.png"
+hash = "2b447d0e03b2e3fdeb79a002cba565d25d9e2e7dd992825efeb8c56d27821571"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_elemental_layer_1.png"
+hash = "708d32852d42b014bfa2b55aae46dd89e89c2a0eaddccf9adb71045b49496483"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_elemental_layer_2.png"
+hash = "33b7ef97aa43afa808cdc9075f9c8f48350af45e47354b74ec660a31496e8643"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_forcemaster_layer_1.png"
+hash = "af59bed1e3ee139d4830be576e5bc4fa6244e5af79e26828877d57038922d31a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_forcemaster_layer_2.png"
+hash = "53de75193c18a6c6544aa5bc163891dc3e7264e089405029218584dd0661feb5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_guerrero_layer_1.png"
+hash = "fda0b7965fb6ba44157a1a729a0de851656cb08dd4789f74ffb302e14326c834"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_guerrero_layer_2.png"
+hash = "2bf8899654744f7f8da5e784870332c86b9397b88ff326449d3aef901886e3bc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_mago_layer_1.png"
+hash = "bbe2b65d81a0008b12cd1a1b7258e9b10496541e77542bba509e04ea93818f80"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_mago_layer_2.png"
+hash = "2c094115406e3873fd529b582e23d7e1a9fb2285329eb3a19a65ca44201775b5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_paladin_layer_1.png"
+hash = "00784939f9b59029da3b38a0e0f44269dfd7f6d7f97d3b74224f60f727a1e59d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_paladin_layer_2.png"
+hash = "00689f72fa40508e517e251c071efa54ddb4d25b94ae6bd8621da7cb888f8676"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_picaro_layer_1.png"
+hash = "633ed00dcf813a509ad8cf5bc5599bafbcdc522f15261ecb77b88df4bd557d74"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_picaro_layer_2.png"
+hash = "5eca67c390d82a8d631ccaa69f56102423589d7bb06cdb2c36cb8c68065d909a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_sacerdote_layer_1.png"
+hash = "728d22e339680b8f3b22a574d062c001c328c54a6be4aad97c1a7dbb81e4c66c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_sacerdote_layer_2.png"
+hash = "046142c9924d3c938289ddb34f83b092e34ad22c9c13922ddb51784b928d1f81"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_witcher_layer_1.png"
+hash = "6023a0b5987e968cff63f1d4809ea1e82ff2c3383debeead690ebca0cd2c46ea"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/models/armor/rota_witcher_layer_2.png"
+hash = "7b4161260b4a96ec1f3ff9e3bc695bacbe74c66bfde75ef79884c07b3d11eb24"
+
+[[files]]
+file = "kubejs/assets/mcdw/models/item/gauntlet_gauntlet.json"
+hash = "e662b60b2031f6622ae44ae7520032e63ac060646038f6df9dd465d7ba58272f"
+
+[[files]]
+file = "kubejs/assets/mcdw/models/item/gauntlet_maulers.json"
+hash = "c348e9f33e8a883e63793cf5287848e73f2a547538c474e877d49a193f60c568"
+
+[[files]]
+file = "kubejs/assets/mcdw/models/item/gauntlet_soul_fists.json"
+hash = "04e0b3ed63d1625d3d383d6000cf2c391e8b99a7578f69df9979e133740df501"
+
+[[files]]
+file = "kubejs/assets/mcdw/textures/item/gauntlets/kp_gauntlet_gauntlet.png"
+hash = "1a52d6b0beaeef6c5e7abc6de37f4a1b32d7d9a10c6788f15f93ece7e88443a3"
+
+[[files]]
+file = "kubejs/assets/mcdw/textures/item/gauntlets/kp_gauntlet_maulers.png"
+hash = "507f55677e635a484bfffd9ea210f0714b8ae97bdc14f3070dbbb0aac504a07d"
+
+[[files]]
+file = "kubejs/assets/mcdw/textures/item/gauntlets/kp_gauntlet_soul_fists.png"
+hash = "67cb0a450f87f37330958b52b302ccff01c621402e7e02b89bcd03e5ba83e496"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_arquero_layer_1.png"
+hash = "7ae572e28e7640a64602d37956c4b5ec15ffca5b821f0b96add4e489a68d85a2"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_arquero_layer_2.png"
+hash = "1a4a0faa3c4a3ebed1f72b118f3b6ac987c0bc061e58ee8dcb7fe8bd0bf9a97b"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_bardo_layer_1.png"
+hash = "386df19e36d01eb16cb3cf11926f4d1bdad3db03037f0cd679a4a52e83c4b700"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_bardo_layer_2.png"
+hash = "2028da40c0afa7674eec45b8ef1da8bd8cd0797aeb513eb8db86ebbd21fd2fbf"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_berserker_layer_1.png"
+hash = "df1af8b8ec4b89bbab387a3211f69be5bc31972a4415a2b3b4392ca66c65e60d"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_berserker_layer_2.png"
+hash = "2b447d0e03b2e3fdeb79a002cba565d25d9e2e7dd992825efeb8c56d27821571"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_elemental_layer_1.png"
+hash = "708d32852d42b014bfa2b55aae46dd89e89c2a0eaddccf9adb71045b49496483"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_elemental_layer_2.png"
+hash = "33b7ef97aa43afa808cdc9075f9c8f48350af45e47354b74ec660a31496e8643"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_forcemaster_layer_1.png"
+hash = "af59bed1e3ee139d4830be576e5bc4fa6244e5af79e26828877d57038922d31a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_forcemaster_layer_2.png"
+hash = "53de75193c18a6c6544aa5bc163891dc3e7264e089405029218584dd0661feb5"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_guerrero_layer_1.png"
+hash = "fda0b7965fb6ba44157a1a729a0de851656cb08dd4789f74ffb302e14326c834"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_guerrero_layer_2.png"
+hash = "2bf8899654744f7f8da5e784870332c86b9397b88ff326449d3aef901886e3bc"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_mago_layer_1.png"
+hash = "bbe2b65d81a0008b12cd1a1b7258e9b10496541e77542bba509e04ea93818f80"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_mago_layer_2.png"
+hash = "2c094115406e3873fd529b582e23d7e1a9fb2285329eb3a19a65ca44201775b5"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_paladin_layer_1.png"
+hash = "00784939f9b59029da3b38a0e0f44269dfd7f6d7f97d3b74224f60f727a1e59d"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_paladin_layer_2.png"
+hash = "00689f72fa40508e517e251c071efa54ddb4d25b94ae6bd8621da7cb888f8676"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_picaro_layer_1.png"
+hash = "633ed00dcf813a509ad8cf5bc5599bafbcdc522f15261ecb77b88df4bd557d74"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_picaro_layer_2.png"
+hash = "5eca67c390d82a8d631ccaa69f56102423589d7bb06cdb2c36cb8c68065d909a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_sacerdote_layer_1.png"
+hash = "728d22e339680b8f3b22a574d062c001c328c54a6be4aad97c1a7dbb81e4c66c"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_sacerdote_layer_2.png"
+hash = "046142c9924d3c938289ddb34f83b092e34ad22c9c13922ddb51784b928d1f81"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_witcher_layer_1.png"
+hash = "6023a0b5987e968cff63f1d4809ea1e82ff2c3383debeead690ebca0cd2c46ea"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/models/armor/rota_witcher_layer_2.png"
+hash = "7b4161260b4a96ec1f3ff9e3bc695bacbe74c66bfde75ef79884c07b3d11eb24"
+
+[[files]]
+file = "kubejs/assets/more_rpg_classes/lang/es_es.json"
+hash = "425eda1a28b21ddd6dd2888d93c1f0e092bd09a4cade3ea16663522f805b5876"
+
+[[files]]
+file = "kubejs/assets/more_rpg_classes/lang/es_mx.json"
+hash = "425eda1a28b21ddd6dd2888d93c1f0e092bd09a4cade3ea16663522f805b5876"
+
+[[files]]
+file = "kubejs/assets/mrpgc_skill_tree/lang/es_es.json"
+hash = "ac6ffc004dc55daf19dae8f70bd5b444cbd32fefe1bfdcb59727457499a643f6"
+
+[[files]]
+file = "kubejs/assets/mrpgc_skill_tree/lang/es_mx.json"
+hash = "ac6ffc004dc55daf19dae8f70bd5b444cbd32fefe1bfdcb59727457499a643f6"
+
+[[files]]
+file = "kubejs/assets/paladins/lang/es_mx.json"
+hash = "48a4c6b130e785c5d2d420071df971c1ba3e4d8d39d670febd9501758ab9723d"
+
+[[files]]
+file = "kubejs/assets/ranged_weapon/lang/es_mx.json"
+hash = "c00f72cc0ad1c1b3b88ac187c48d36f1935bbcc2de96ab80e482b6ba1bf5ac1d"
+
+[[files]]
+file = "kubejs/assets/rogues/lang/es_mx.json"
+hash = "7afc5ad7c50ac93fa13eea1c529146cd0adec3b768664a16f1d55a7d38af31c7"
+
+[[files]]
+file = "kubejs/assets/rpg_series/lang/es_mx.json"
+hash = "7a304a9474b2848e7081b9e96f6f6499d0c589d0b8bbbc91c487cd85a37eea01"
+
+[[files]]
+file = "kubejs/assets/runes/lang/es_mx.json"
+hash = "caff971451ccd995e63f7978dbbbf02ad1f190f92ca076cdfdb52d3b61b61e2a"
+
+[[files]]
+file = "kubejs/assets/skill_tree_rpgs/lang/es_es.json"
+hash = "bf330a39b5c915b6d36616ec65d9a851fc2c9310225266b46f5459f93245c967"
+
+[[files]]
+file = "kubejs/assets/skill_tree_rpgs/lang/es_mx.json"
+hash = "343cbac9e770e8d5505cb43061b2bdfedb39098473f2e30eaccdfad9cd5ce2dc"
+
+[[files]]
+file = "kubejs/assets/spell_engine/lang/es_mx.json"
+hash = "7eb7352083a144e712722cafd93fc738f616f9e0d1fe47f548c775d337f60723"
+
+[[files]]
+file = "kubejs/assets/tide/lang/es_mx.json"
+hash = "4c0b2cfb2cb88c4bec0ce6246f8341d2397a3ca30da49a3dcc9b57302f61a786"
+
+[[files]]
+file = "kubejs/assets/tiered/lang/en_us.json"
+hash = "7b0d7ba0f6d85df5d16df101629154393206996e12593a4f60529fa1365a83d8"
+
+[[files]]
+file = "kubejs/assets/tiered/lang/es_es.json"
+hash = "d8eadbbfba73edcc48f6bda210f32f69c763ed7194f0160f451a0ce796fd153e"
+
+[[files]]
+file = "kubejs/assets/tiered/lang/es_mx.json"
+hash = "d8eadbbfba73edcc48f6bda210f32f69c763ed7194f0160f451a0ce796fd153e"
+
+[[files]]
+file = "kubejs/assets/trinkets/lang/es_mx.json"
+hash = "75a6e397bf8e8b7342126eb5fdd8c5578888e754c5c2ed8ce4da6aebd5e1a551"
+
+[[files]]
+file = "kubejs/assets/witcher_rpg/lang/es_es.json"
+hash = "60ab415ea9f2a2def8fa2456a6897cccadd1f826fc4536c70e2bbf65576fcc23"
+
+[[files]]
+file = "kubejs/assets/witcher_rpg/lang/es_mx.json"
+hash = "60ab415ea9f2a2def8fa2456a6897cccadd1f826fc4536c70e2bbf65576fcc23"
+
+[[files]]
+file = "kubejs/assets/wizards/lang/es_mx.json"
+hash = "1ba3a0a8d814935da476a118c092e8c8311e07a4fada1cdead19bca9ab3eb6fe"
+
+[[files]]
+file = "kubejs/client_scripts/kp_armadura_info.js"
+hash = "6176ec594b3fb89be8e4067bf1a83b7332ab626e12dd18aed808e61c2e1d3ae8"
+
+[[files]]
+file = "kubejs/client_scripts/kp_cine_cliente.js"
+hash = "f8472f5327a263d5d24c2425c41380e37fc1b96953b965bae15b845ee0b908aa"
+
+[[files]]
+file = "kubejs/client_scripts/kp_conjuntos_cliente.js"
+hash = "125159be88c95cd37ae087e9646797c699d4f21e8450b06224d2e40d674e2b22"
+
+[[files]]
+file = "kubejs/client_scripts/kp_diario_cliente.js"
+hash = "4a9068610dfd6bf7bc8be8f3b13b5cfba6f0418f20fdf995d166dc2d35c16558"
+
+[[files]]
+file = "kubejs/client_scripts/kp_equilibrio_cliente.js"
+hash = "0f250d0889959f21087486f3d4f6ce7eebc12d11e6d71f8e03a613ad51e06a54"
+
+[[files]]
+file = "kubejs/client_scripts/kp_hada_cliente.js"
+hash = "ce8db120fa4d1f09a885094f65757938c4106220dc6fe022fa72af1a7333354c"
+
+[[files]]
+file = "kubejs/client_scripts/kp_hoja_cliente.js"
+hash = "0289f2334968338fef7d3582bbaa92880867c82d0dbe8c8375823a2099bae507"
+
+[[files]]
+file = "kubejs/client_scripts/kp_sin_aviso.js"
+hash = "dccf1a0565a9bc446b127ea49a7c5e428a5ec4b32df0a0f03e8e01d6de285979"
+
+[[files]]
+file = "kubejs/client_scripts/kp_tooltips.js"
+hash = "3e4141bd59ed67bf133a0e0af5fdc2353be7a0bb55e41afcc4deea836408fd62"
+
+[[files]]
+file = "kubejs/config/client.properties"
+hash = "bf0657e1b5958722092917ac2ba2676e27d3e71c363e6f97594f212643a87797"
+
+[[files]]
+file = "kubejs/config/common.properties"
+hash = "4263a2c532cb362e1bf7ae27862986c964580f2c3264e17adec2d0b3611b421e"
+
+[[files]]
+file = "kubejs/data/forcemaster_rpg/spell_assignments/elder_guardian_knuckle.json"
+hash = "34d7153b0e0519ea089bf2af313c625c5c0ff58400d561614da2cb6a3e034535"
+
+[[files]]
+file = "kubejs/data/forcemaster_rpg/spell_assignments/ender_dragon_knuckle.json"
+hash = "ab684a2745efafd60c0c977d6ea395082d36350b39814c330583b68984f12814"
+
+[[files]]
+file = "kubejs/data/forcemaster_rpg/spell_assignments/glacial_knuckle.json"
+hash = "9960f2f9c599f42ba275ff8a5f9125d7150a4e65059f0dc69e5d3128d4a492c7"
+
+[[files]]
+file = "kubejs/data/forcemaster_rpg/spell_assignments/wither_knuckle.json"
+hash = "d29b882db0fce00909b1b7c6d67c5f1c61bb8be22c14778348384337013d0ef7"
+
+[[files]]
+file = "kubejs/data/gauntlets/spell_assignments/diamond_gauntlet.json"
+hash = "265f7864acdb51daef4a401b2d2a3e4bce6b18277b5f92169f941bd6aab0bba9"
+
+[[files]]
+file = "kubejs/data/gauntlets/spell_assignments/gold_gauntlet.json"
+hash = "265f7864acdb51daef4a401b2d2a3e4bce6b18277b5f92169f941bd6aab0bba9"
+
+[[files]]
+file = "kubejs/data/gauntlets/spell_assignments/iron_gauntlet.json"
+hash = "265f7864acdb51daef4a401b2d2a3e4bce6b18277b5f92169f941bd6aab0bba9"
+
+[[files]]
+file = "kubejs/data/gauntlets/spell_assignments/netherite_gauntlet.json"
+hash = "265f7864acdb51daef4a401b2d2a3e4bce6b18277b5f92169f941bd6aab0bba9"
+
+[[files]]
+file = "kubejs/data/gauntlets/weapon_attributes/diamond_gauntlet.json"
+hash = "acbfe7f90f38660465c4b85f903776a1280f1ac4f0027421d927435ed3514caa"
+
+[[files]]
+file = "kubejs/data/gauntlets/weapon_attributes/gold_gauntlet.json"
+hash = "acbfe7f90f38660465c4b85f903776a1280f1ac4f0027421d927435ed3514caa"
+
+[[files]]
+file = "kubejs/data/gauntlets/weapon_attributes/iron_gauntlet.json"
+hash = "acbfe7f90f38660465c4b85f903776a1280f1ac4f0027421d927435ed3514caa"
+
+[[files]]
+file = "kubejs/data/gauntlets/weapon_attributes/netherite_gauntlet.json"
+hash = "acbfe7f90f38660465c4b85f903776a1280f1ac4f0027421d927435ed3514caa"
+
+[[files]]
+file = "kubejs/data/graveyard/worldgen/structure_set/large_graveyard_structure.json"
+hash = "ec5d0d027da60bf001ee8cec68a9c91e2becd5a9cb6cd968a4f04400638d992b"
+
+[[files]]
+file = "kubejs/data/graveyard/worldgen/structure_set/lich_prison_structure.json"
+hash = "019c133dea0a965cc687428b461fab09bbe5d4b741557cd58c3df42178f0ce19"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_1.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_10.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_11.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_12.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_13.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_14.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_15.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_16.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_17.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_18.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_19.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_2.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_20.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_21.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_22.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_23.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_24.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_3.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_4.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_5.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_6.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_7.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_8.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/derrotado_9.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/etapa_1.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/etapa_2.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/etapa_3.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/etapa_4.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/etapa_5.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/rotas_1.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/rotas_2.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/rotas_3.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/kubejs/advancements/diario/rotas_4.json"
+hash = "82fb498113da6bbd2433fe4e18b152c78f6d5ad163308f30238df97d3625991d"
+
+[[files]]
+file = "kubejs/data/mcdw/spell_assignments/gauntlet_gauntlet.json"
+hash = "265f7864acdb51daef4a401b2d2a3e4bce6b18277b5f92169f941bd6aab0bba9"
+
+[[files]]
+file = "kubejs/data/mcdw/spell_assignments/gauntlet_maulers.json"
+hash = "265f7864acdb51daef4a401b2d2a3e4bce6b18277b5f92169f941bd6aab0bba9"
+
+[[files]]
+file = "kubejs/data/mcdw/spell_assignments/gauntlet_soul_fists.json"
+hash = "265f7864acdb51daef4a401b2d2a3e4bce6b18277b5f92169f941bd6aab0bba9"
+
+[[files]]
+file = "kubejs/data/mcdw/weapon_attributes/gauntlet_gauntlet.json"
+hash = "acbfe7f90f38660465c4b85f903776a1280f1ac4f0027421d927435ed3514caa"
+
+[[files]]
+file = "kubejs/data/mcdw/weapon_attributes/gauntlet_maulers.json"
+hash = "acbfe7f90f38660465c4b85f903776a1280f1ac4f0027421d927435ed3514caa"
+
+[[files]]
+file = "kubejs/data/mcdw/weapon_attributes/gauntlet_soul_fists.json"
+hash = "acbfe7f90f38660465c4b85f903776a1280f1ac4f0027421d927435ed3514caa"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/configured_feature/ore_diamond_large.json"
+hash = "66977513b84a37ca65ae54e73edaaa86311ca91a7fd46a9a5154c26a355ce455"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/configured_feature/ore_diamond_small.json"
+hash = "dd0ff7387e2843d326720536fd37d122d7a997d13a58e8945202f005ca761482"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/noise_settings/overworld.json"
+hash = "6087d493732fe5fc4df2a5ef5d227047df1c6d66e82e275528316905ac306704"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_coal_lower.json"
+hash = "8bd5729bc433060a08a279fdcda53728febf5a7e885d91a3652fe7032d8b8beb"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_coal_upper.json"
+hash = "7510364d21afe9fc7a793640b4f3697522e1b2db9b140cd9ce913cce2b0a0f03"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_copper.json"
+hash = "6debc7c1d43e63cebd6a2f8504f40d2cf62f014c4a41fb58941e629fd23baab3"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_diamond.json"
+hash = "c52968ff93bdde0a6897a0eb5a75fc3472933a3a143cf2654f2c4dd1d91e7255"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_diamond_buried.json"
+hash = "cccf757132cf7c5481086f631fc6074b1c0afe2b15d264a3c199da1fbeb38b2b"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_diamond_large.json"
+hash = "66ca781d40030a7e46e0561e86873e095cfd5b789064255ed888f0a752f50b7d"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_iron_middle.json"
+hash = "e9840c02fdd39d834fe3be279dda04ed407e35bd3c4f109878aa04b6f4ad26ca"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_iron_small.json"
+hash = "c739e23b914f7aabc18a5db8b92f5398125cf1b5cf6ecd8372dd7d4dc5285119"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_iron_upper.json"
+hash = "8fa0e0cc3eafe8fe917a72cf72dacee2775647cca7b65e4896bb3bd7af0aa7dd"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_redstone.json"
+hash = "70b3a38c7fcbc2296e634f40f0d28b7265916ce9ca46a907af9e4103d082daba"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/placed_feature/ore_redstone_lower.json"
+hash = "d90d3cd1e5406b151476d288e906839828023ab066baa4c894e5ec12b9b3c573"
+
+[[files]]
+file = "kubejs/data/mythicmetals/worldgen/placed_feature/ore_carmot.json"
+hash = "b3824cdb8b3c8838613ba6718b377bc78fe4eb4efb310e1bd57140b0f11b3ece"
+
+[[files]]
+file = "kubejs/data/mythicmetals/worldgen/placed_feature/ore_kyber.json"
+hash = "d5b13ef8911ef159e359fae69fa038c9bc50196d92701a4f780e0b596bfd6aa4"
+
+[[files]]
+file = "kubejs/data/mythicmetals/worldgen/placed_feature/ore_mythril.json"
+hash = "20f35cf58613f225717cacf904523bfc771459f79bd3c203a49bac60ecff9f51"
+
+[[files]]
+file = "kubejs/data/mythicmetals/worldgen/placed_feature/ore_orichalcum.json"
+hash = "f67cc5ab1ef43c6fa4fb0cae9d2c6c3e003ba9d8f4daadc53d1a02cd915f57a7"
+
+[[files]]
+file = "kubejs/data/mythicmetals/worldgen/placed_feature/ore_prometheum.json"
+hash = "704687978de3d67c192bf8656ed1f1ff3264759af3147f2b8157b5f78a569dfc"
+
+[[files]]
+file = "kubejs/data/skill_tree_rpgs/puffish_skills/categories/class_skills/category.json"
+hash = "09611368300f39c0cbce3806e7337c399f41ecbd263d77b57606decab7bcc76a"
+
+[[files]]
+file = "kubejs/data/skill_tree_rpgs/puffish_skills/categories/class_skills/experience.json"
+hash = "d2e7a4cc99c558db3988ceb5b5e55024f3fd12c91dfd3f05b2cf4b814d81a2a3"
+
+[[files]]
+file = "kubejs/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/category.json"
+hash = "2c510f5f6ec5284cbe549d70b1f57e6166fad3c4496da7bf6fe053ae62177875"
+
+[[files]]
+file = "kubejs/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/connections.json"
+hash = "88c5af5d1606039249876b9e1f24acb1c92bf82dbebdcfa91088aef1d6b06ca2"
+
+[[files]]
+file = "kubejs/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/definitions.json"
+hash = "f55af8f0208bb62f56e643d4884ae716b0cbcfe14c5f7b7a4ba045dea3ad360c"
+
+[[files]]
+file = "kubejs/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/skills.json"
+hash = "8fca10975688113bbb826c35b83a93bdf99b61a6ffe0b14e959dbf24de7953c8"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/common_armor_1.json"
+hash = "9403db937e949a600527e0f26d7a36d2c6098bec7cd8ae4ec7a43b40671965ad"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/common_armor_2.json"
+hash = "a231b7ab0815e9298a5d9b6798aa14c1ba76413df39b3987ceb7a137f36a7a6a"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/common_armor_3.json"
+hash = "c2360a322ac6e6da401820e48f6023dd448992ddffe9d68829b236675710781c"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/common_armor_4.json"
+hash = "0fe956b31fc0ed10484f8304f7bce1da930406363b879e0f658e91b395435de4"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/epic_armor_1.json"
+hash = "e66adedbace2be89930e708e7e314e21063bf53ce6ca63808fe1a40ad56106e8"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/epic_armor_2.json"
+hash = "f96ec5d0eab723d869863c8f67d8635e2e618ffa7138fb56dd185859b8e5c250"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/epic_armor_3.json"
+hash = "7a9bc8d89921cd6ba897ee1644033b4495dc85554781944eef230cb826e4f6a0"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/epic_armor_4.json"
+hash = "089fb3c25066e23a11837d9f947304d631c69738709142966055ae95f153f536"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/legendary_armor_1.json"
+hash = "7cbd10c75ac8a57367d8e9140998b33be9246dac423864bdeb5b0b4273c3909a"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/legendary_armor_2.json"
+hash = "8aa689d62ec302130cdadbe1d1e8c46c9d2cd05d8fcd8fd99267b43df63c1316"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/legendary_armor_3.json"
+hash = "b09f05f3b0680f2f3207a9fe33737ed6f19a5f54a448ab553a3101b861343b33"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/legendary_armor_4.json"
+hash = "34bf36bfa28091ca33e258d71fbd608680ea8492b55b1a83743d5af5bb124caa"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/rare_armor_1.json"
+hash = "c713be52ce794b2f38203070ad36342fd9be610df9298baa43690b4b89d375fb"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/rare_armor_2.json"
+hash = "933fc38331ca4882e22252432b446e6bda8ebdb52d688bf43117117b3d3d8161"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/rare_armor_3.json"
+hash = "0004e90741193ae352e55b3a04edb7433f37109d7c2e18d4c42737c16656a59b"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/rare_armor_4.json"
+hash = "7a8f1d564247be7f175353db4441c41fbf343ab4e1f57480ce426f23e68a582c"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/uncommon_armor_1.json"
+hash = "fa1ecb888c2351dfdf3d717d4c582415f9346cb0be3e7f83ca06aa4bef267905"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/uncommon_armor_2.json"
+hash = "678bfe29eea99236015c2a7efa20c54203b3fadf0630debed0927f80debb7d19"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/uncommon_armor_3.json"
+hash = "4c6999f6477df0545a2795c699583c5f1a57b079560b738e529eaa044316e7c1"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/uncommon_armor_4.json"
+hash = "54f94b4e38bb65cefa1893c5362a16f24e621f2a697ac079ae4f8d11660569ba"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/common_tool_1.json"
+hash = "1995fef59f9f34cafb986495efb878141db3de0090c732cbfad332c97ca62f87"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/common_tool_2.json"
+hash = "32796650b7c66fb1e20f077a86619d020526b1e98d2213c287f7b6a60a4390fb"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/common_tool_3.json"
+hash = "8bcd7f13b51232ee5ecc4a9f376904e9be679a0e22d82a556e58e1fb3b763703"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/common_tool_4.json"
+hash = "4794599cbe4f6ecdf30c934598a6edfb084f1dacfec80ba835b691c2efbc79ef"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/epic_tool_1.json"
+hash = "20821d8c90285905d79a2f40466ca02174e25ed8be5cb9741998ac9729c0edf9"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/epic_tool_2.json"
+hash = "aa5aa8922d34c79efea406e6f8f02530956db2ddc07c1354075b904f29ade509"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/epic_tool_3.json"
+hash = "8b19bb95de0224bf2108c63697933d91a0a75b7187d014ada92e7e0543d31a8b"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/epic_tool_4.json"
+hash = "1da8c0479a41bfa6426d2c3ee4dc12e8f177861e6add6750daf27b35b77e7c88"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/legendary_tool_1.json"
+hash = "9b6f059ef7e4b83e640ea2f8d7817ac319312772b2056669161eec737a6ae1a2"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/legendary_tool_2.json"
+hash = "f12469f8c04f7350db091f0c7a02b84861413d461b889b01d0580e7d45f0a43f"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/legendary_tool_3.json"
+hash = "95ed58c5d550c2d5d84e0aa42f55e9f22d129aa941cd4da6bfb7fde7a9d0d16a"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/legendary_tool_4.json"
+hash = "a11669eb5e9d94cb33c7fa36382c8e7d22f3dbe93b6ee5211240ee817dd03201"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/rare_tool_1.json"
+hash = "0e58ee5099514919d8178075b089c00487d5adb5b44c05abe2b119853c200ca4"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/rare_tool_2.json"
+hash = "c4799989e64156dab9d05a827ee793a9fd66961efef0713c613a59fb1c83073b"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/rare_tool_3.json"
+hash = "26a9360183446ce4f404928c4a5e3d2d0ddf98222008aa0bd075f7f4095b9e57"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/rare_tool_4.json"
+hash = "663d07b699e6681e0668cde4c7e7843f6d4dee15d008652381092220150d29ef"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/uncommon_tool_1.json"
+hash = "8fb220039751d8155281e614d3e05e466fd12dbf751afad504645741d2e5208a"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/uncommon_tool_2.json"
+hash = "985ca7258b6a0e89133b66f67b728604ec800caf5d80f144b4d7b26771317b20"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/uncommon_tool_3.json"
+hash = "5cb115125bf80d3cc26ac52c7dc80db84ec82dbc9052efb2cf73ae2bb9d72a58"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/uncommon_tool_4.json"
+hash = "f037c70dbbeeffde74f54779161c5c78b47befd47fce35061ddade397e21f10d"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/elytra/common_elytra_1.json"
+hash = "bee75364912afba49117ccc2cfa0f8e8c98bb80a44e69d6618670349a635c1ff"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/elytra/common_elytra_2.json"
+hash = "cd5fab48143a510c80ecc4405deda18aadd2680b50e703631fcef03b520ed047"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/elytra/epic_elytra_1.json"
+hash = "38eac8fd45312f41760eba87933fc61aa2d87756d873b22d24a6f67f9e96d40c"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/elytra/epic_elytra_2.json"
+hash = "c2200cf89223cb5aeae1677135c2fb69ff922b1e33cd802a7224f7d9761ffa2d"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/elytra/legendary_elytra_1.json"
+hash = "f57b990ab8aaa50f1746668bd146b44f88d73d1e48fa80ce0eb0cd0067e2c905"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/elytra/legendary_elytra_2.json"
+hash = "1e067208b05cee68331675f064e080e2f232c662b06624ac329ddaf3010ed1ea"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/elytra/rare_elytra_1.json"
+hash = "73f1d33e6ec92aed27a461a4471908f9b633b3da7ef20b94d30c6d656953fd59"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/elytra/rare_elytra_2.json"
+hash = "2081a1196eed71300f33c29be0c62bb8d39f1c7c6e5cc7c08351012f1e1d22dd"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/elytra/uncommon_elytra_1.json"
+hash = "b82ff12a9ebc6bbceadf9b40ce5a5034e6ffaa1d374ab334a7d6c2a10b21f58d"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/elytra/uncommon_elytra_2.json"
+hash = "398508630954fb363f8d3c5b2d7fcd0d28e34435f9380d927d186eb5e07ad6f5"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/fishing_rod/common_fishing_1.json"
+hash = "66310ddf00aca85828bf7de8dbfd9be3dbea7eb4f4ac5b7eb53fe2f50c555cc4"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/fishing_rod/common_fishing_2.json"
+hash = "ad87b3abc704df7cb615287a1de4322e4af1ec2baf9afe3cee27cdbb1cc82b5a"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/fishing_rod/epic_fishing_1.json"
+hash = "78c2d0c0b60cda3ae5f4b0b832818ceca459486470fabea2ab7fd380a80507f6"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/fishing_rod/epic_fishing_2.json"
+hash = "3a8c79f403a05c224b986b2cb634b6d01595300a5c02b388b2718728496f7ece"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/fishing_rod/legendary_fishing_1.json"
+hash = "44d2a57ac42a647445648da3858117ee596556707a34950c7324082e8b239d3b"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/fishing_rod/legendary_fishing_2.json"
+hash = "8b04d0eb3614686384b90e6e5d18010fa5204ae0ddf9883ca3e04c4d66474f70"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/fishing_rod/rare_fishing_1.json"
+hash = "d3ecf0ba322ef0914184d578e53eab2a88339787f3af66766c92b924fa8eeb55"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/fishing_rod/rare_fishing_2.json"
+hash = "be1997eaaf95f65588fd4940cb03e8f1a7857ce111d6eddc7bfeda07c7e389b3"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/fishing_rod/uncommon_fishing_1.json"
+hash = "e77d85ece14eac793ff1812b29e814b598fddd5175e3a37498c86be9d4eebaf3"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/fishing_rod/uncommon_fishing_2.json"
+hash = "0834516398d8cbcd53cb9a5ba250861e88fcdcbbb338e192f09d40acb60f20b2"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/common_melee_1.json"
+hash = "4b655c9abfb0bdf8811e2b9a4ad12e813baef96df1945805fb44bc0f579bed6a"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/common_melee_2.json"
+hash = "c09f3fe85ec4f463647ca5a7cbe40d67db3cd6a6346cc1769e072cfc5cd6cb61"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/common_melee_3.json"
+hash = "e244b6f0a04ffd9b86fda50039c4fcc5c10395a7e048443106c7a3705ec3221a"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/common_melee_4.json"
+hash = "c5235986423a8f20e8323b40b0abc14651ed01ad9aa31d8072ff792090c5fcbb"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/epic_melee_1.json"
+hash = "dbb3cafe8ab8ba4aa4723d63935252b875a4fa6316626ecc77a6d4f91764976f"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/epic_melee_2.json"
+hash = "e4bee8b023085e10b0f636af10d09817dd45837d5f641992d07ed2d8abc19a26"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/epic_melee_3.json"
+hash = "24b8c7c8b395844bde564e3a4be44700280f8346a1e38b128b0b334ea5fa1a80"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/epic_melee_4.json"
+hash = "b6fdcadbb48e9d4d4cd07ea0888e00cae0cd59c7ea87c519598a71e09bf0c3dd"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/legendary_melee_1.json"
+hash = "c5274bafe27b24d1d3ffecfeba7fd4f0c181e378c19d340a79b0dbfe4d781cbc"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/legendary_melee_2.json"
+hash = "bec067e0226fbee4a6a6c4534c57fcf0f29a9d91942c7c066daac1fa4a595c3f"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/legendary_melee_3.json"
+hash = "a85802efe31073ef3beb1d296839b647321df921db85f97458fc7d8878067de6"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/legendary_melee_4.json"
+hash = "8b1d6147b01adf6a6dbdc7c1d271c34f77bc0db90a583c0fac33b1e7736acc32"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/rare_melee_1.json"
+hash = "42ea679351087bc0aa82399ea9ae492e8c15dc64b8b00a33520836654fb7d069"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/rare_melee_2.json"
+hash = "eae882cbdab5bb543a9363c53987bcbd1a2ce5354eabd6064f38b6791ed3cafd"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/rare_melee_3.json"
+hash = "716c9af57a6cc3c3c6d7e1f8ce2f4b2ede8f4e747646618a11bb642a034ae4d5"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/rare_melee_4.json"
+hash = "2dbdcdf022d2fab0c2f247822628cd8628e51a0f39c0a5f27a74f596289dad2a"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/uncommon_melee_1.json"
+hash = "6a3ffeb2169cb7b9f3cea64c51cb0183c0f5a8599dab266e7c76454948dd28f9"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/uncommon_melee_2.json"
+hash = "02f6a7c716c5584fc349a29e5a5d64bb25a76f1e2e4dbdfeaff7f274660b4d98"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/uncommon_melee_3.json"
+hash = "00ba44574a4a340527b02f7fc08bd14e7f8dabd48d006ffb759e66e811a18f55"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/uncommon_melee_4.json"
+hash = "1fb7aaa9b2f0a9225d32f0a7ef22a3ee596a712ed210d6daf833f736770f57a8"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/common_ranged_1.json"
+hash = "6fa323412808d6b300655ada0cb6c1ded32645f41d00e24ccb9943efb1c4284b"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/common_ranged_2.json"
+hash = "1b4613ee31c677b768440fd15183da1ea5718f579fa07236b54b65de79c5baba"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/common_ranged_3.json"
+hash = "2c76dc67d31b4ba4a4fbda01620c4bcea447641fa5cbe0c12842114da2bb65bf"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/common_ranged_4.json"
+hash = "20dab18c061b9b15af622a9b5f69bca4e96d0554f0a66eea25b8eb33c8d71a72"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/epic_ranged_1.json"
+hash = "a19dcfe09c4b883388babd528d43ae259c47903b7ba2572a23b84653f53d973c"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/epic_ranged_2.json"
+hash = "2de612f7c3f461076722b707b8606c7808bdc1a9400d8508ca9e0b5554066e46"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/epic_ranged_3.json"
+hash = "2d3483aeaa4dcd4721c1b4cc01e41720c34ef3638afcd06d61e66360d662f4ee"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/epic_ranged_4.json"
+hash = "e58ca74bd1a3a42138e557146a3a137b4652f3f0f851e81a7054745829e7d4ab"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/legendary_ranged_1.json"
+hash = "a4ae9c4ed38a3054aa40e53f51f5d8ce4fd74bada8813a62a647873488eacfb7"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/legendary_ranged_2.json"
+hash = "6bfbd4c47188b3c247d10d0d24bf090bb20109623f97d7fcb7287cd9e60ea889"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/legendary_ranged_3.json"
+hash = "6a1b008980d8a1498e7d49f369f3bc3f309691c6aca802e5172fb066cb2c3130"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/legendary_ranged_4.json"
+hash = "457f63cbc078cbf7782fbd1ab0b99da953a4943a8e21691da9c73579e864ed4f"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/rare_ranged_1.json"
+hash = "24c0177378a5f43d355aed6b71e517f7b692c418c2844791e602fba97018ad2a"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/rare_ranged_2.json"
+hash = "35e12451d0de8e57bbd08d070d261d218760cf845d9a25dac963e5c508eee13d"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/rare_ranged_3.json"
+hash = "e42b774c6ee02ff49388adaf5e5b914faac9fc20146fdfae7cfc2fa2818fe4cb"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/rare_ranged_4.json"
+hash = "46c25d364348a512e5910e4df9693d2a56a66d36d70d0acdb8a692f64e579c05"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/uncommon_ranged_1.json"
+hash = "794040aa8595fb5ca9e2e11ac6821d627a38dfbc6780b9a5b3eb6f035eec77d3"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/uncommon_ranged_2.json"
+hash = "1455d6a79334bed426f17a3cb79086e5914c694f397c422bf21f32ae09e1e9c8"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/uncommon_ranged_3.json"
+hash = "c36dc43da603404e0c4a112f73360804b0c658d18fb4e99889bcc0b81248d4b5"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/uncommon_ranged_4.json"
+hash = "51a733cc674c7ba256e7039cc3f931771ef0856cc441013985daee2210c22f98"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/common_shield_1.json"
+hash = "afa203e402c12e74f988aa1f11878eeb68545fd1ceed06820673db3bc29fcc58"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/common_shield_2.json"
+hash = "684dd7b0207030e0b9889e8d0b63ebc002469dd1e95afeab4e16b1674d19d921"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/common_shield_3.json"
+hash = "04e34345a52a8e32665dc5d388e734f87fb0b1a6507cd29e8b34cbaef9de2f65"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/common_shield_4.json"
+hash = "6e1451a3029b87dc2952099620f1b8170461ffa469bf94d8e5cebbe73963f50e"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/epic_shield_1.json"
+hash = "7db5397571c07bfd93cbf6979564367fedde17bc0647c025977fa39a48e8c08b"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/epic_shield_2.json"
+hash = "55e76ba227bf5068184e2a08c7a2f3de6d73ded2ed0c30fad0f1cc5255563aa0"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/epic_shield_3.json"
+hash = "5f0952ec441684fbce6f7c989800861a23d36550fe4031370a94350f1e2f18e4"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/epic_shield_4.json"
+hash = "f4a3f1d36c9354b99af986b8250d1e4266618f812f58c8c17e6d523409c641a9"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/legendary_shield_1.json"
+hash = "a49e955a49e1138626c3fab5a5bd0c15bc5c7915f7267afd16c00acc70ea818a"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/legendary_shield_2.json"
+hash = "048909b933dab4bacdf18a92245e1e49e99c0422dd2a5ccda862f89b944be716"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/legendary_shield_3.json"
+hash = "8eb168de4cdbd3325bedbe5fe1b5af13327c78753f2081728ec40b93d69186dc"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/legendary_shield_4.json"
+hash = "241fc82c7f6f3519b8d08add0b067b28ef764ef563c703499b7d6d070fc113dd"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/rare_shield_1.json"
+hash = "3a1411f07428d9a9e93710205da70f5efc7a9680190926faa543212f2d8aa96a"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/rare_shield_2.json"
+hash = "3546fff90387e2f4ea26953ddb3beef994dc2804474b711b8c3a44d49f5fcefe"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/rare_shield_3.json"
+hash = "f500c9316a07f69b32010f7611accffaa6c7ee0b809e14a1fdf65f332ed8820a"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/rare_shield_4.json"
+hash = "afcd947973cef7729bc54c38b040fe6e793d66bdc66b17dbcad9970eac7f352b"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/uncommon_shield_1.json"
+hash = "3aa795c39d70df15de5dba27fd3de9046aafd800e1c25dc6b3ae9e85c782821f"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/uncommon_shield_2.json"
+hash = "3ab1f99ef26129e97a9e916020c0b6ab7939a878aa2113f3d90020bb2a04a9e2"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/uncommon_shield_3.json"
+hash = "8007c630f4469057bf0def4e6277c28bf94a627f63945f642e44fe181da5a7c9"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/uncommon_shield_4.json"
+hash = "3cc3519ecf4ebb8ea51e0921ece7c9545fb9177cc2aa65bc8a88d8756e81ccf1"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/spell_weapons/common_spell.json"
+hash = "991697bbda8084470c4481709a853627acd6e8ad27ddced960670ea36da48316"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/spell_weapons/epic_spell.json"
+hash = "50d65c4bc224a0c4453cc4a0dbc2a3f0fe4d63957121d50eea83217487f1d0d6"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/spell_weapons/legendary_spell.json"
+hash = "3f7c5138618324210779dccd4ac3e4ebe4f7d9e94a47dc92d33b6a044f10384f"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/spell_weapons/rare_spell.json"
+hash = "7ba2efd3c7e6af5c8bda3f51b579321f327168310f7523470328b825c0dbd5f6"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/spell_weapons/uncommon_spell.json"
+hash = "4239801487fc1746e60111c9935f74dfd9dad33639d29464ce113ad38c4beebf"
+
+[[files]]
+file = "kubejs/data/witcher_rpg/worldgen/placed_feature/dark_iron_ore_buried_placed.json"
+hash = "450dcd1853de395e2f0cd088b56d0c47c4d09074a9b449a883cf51e16ed2cdc5"
+
+[[files]]
+file = "kubejs/data/witcher_rpg/worldgen/placed_feature/dark_iron_ore_large_placed.json"
+hash = "680c8ba211862ccf313cc3d91d0456cd587399e78b45856b81388344740c4de5"
+
+[[files]]
+file = "kubejs/data/witcher_rpg/worldgen/placed_feature/dark_iron_ore_small_placed.json"
+hash = "63202441100abc17f109a31472629e4f52620c56bf8644214843921f758531ce"
+
+[[files]]
+file = "kubejs/data/witcher_rpg/worldgen/placed_feature/meteorite_ore_buried_placed.json"
+hash = "09d82a462a61cd23cfa75ca3d1d086455613c8b8d6cce1f25daa715c55211a31"
+
+[[files]]
+file = "kubejs/data/witcher_rpg/worldgen/placed_feature/meteorite_ore_large_placed.json"
+hash = "40b3a8bc26dad97c8f85cb2bc2ac869a9a0754384c0869932ad0d7200980ffdf"
+
+[[files]]
+file = "kubejs/data/witcher_rpg/worldgen/placed_feature/meteorite_ore_small_placed.json"
+hash = "4b18e8c679ece8c6fcac18e2c0be010dd73fd62c40f218187b1daa18953f841c"
+
+[[files]]
+file = "kubejs/server_scripts/kp_admin.js"
+hash = "21e48d1d5ee942e7bbfeeb2dbaecf47bad898b29e878fa9d611b871d447c0d75"
+
+[[files]]
+file = "kubejs/server_scripts/kp_ajenas.js"
+hash = "abb0d0f77174eab1bbeb1a3f7dfac5659b4b5b55dd9b3c49efb2712df5b72c1c"
+
+[[files]]
+file = "kubejs/server_scripts/kp_aldea.js"
+hash = "4a77da7042ab279046f76b73f03453f326167b907bd24b965d9297482f28dacd"
+
+[[files]]
+file = "kubejs/server_scripts/kp_aldeanos.js"
+hash = "6adc82059db7c8d50d54ca9886e4519bbef6f5445aaf7510a3ee532889b3e7a7"
+
+[[files]]
+file = "kubejs/server_scripts/kp_armaduras.js"
+hash = "3b70da6b8a3000647eda1773435332bb544eb1ea825327db4bfdc323f36aeeec"
+
+[[files]]
+file = "kubejs/server_scripts/kp_armas.js"
+hash = "2eeaf79fc3b891438d8f77012063d27216509077a02031009d3dc0902a27a471"
+
+[[files]]
+file = "kubejs/server_scripts/kp_armas_olvidadas.js"
+hash = "8b793ec742afaf91e06f1f8aa296a3f5622b75d9de59e295f397c6dca7766efe"
+
+[[files]]
+file = "kubejs/server_scripts/kp_arsenal.js"
+hash = "102d1a3c9ab8b8d2a57ec9601355bb47d2df7c94511184d96220de1b6b4eae9e"
+
+[[files]]
+file = "kubejs/server_scripts/kp_baston_elemental.js"
+hash = "91a66a7b3b204fe9ddda2fabe7a0685923f82bd672d644f0741cd0ce9a34ef70"
+
+[[files]]
+file = "kubejs/server_scripts/kp_bastones.js"
+hash = "a2a10768f8b31fc4ffc8ba5068aea4135896caceb3cdb1f6144b72e15954c8c3"
+
+[[files]]
+file = "kubejs/server_scripts/kp_botin.js"
+hash = "712ea2ebb84a1d555e640a4e5cf0f6899058a8ef25428695f23b36319f779d01"
+
+[[files]]
+file = "kubejs/server_scripts/kp_calidad.js"
+hash = "6c1e99b73b5e48dae4d4bedcd7ec6f64b1f69313a18068d2e0ae19c19048cedb"
+
+[[files]]
+file = "kubejs/server_scripts/kp_chunky_auto.js"
+hash = "5cf1423e9bd9352d9a1f20b3ba0666d4c78c6927677a1dc820788a517061aecc"
+
+[[files]]
+file = "kubejs/server_scripts/kp_clases.js"
+hash = "288ccd94224774ff9cb1ef3634d8849f92d8cf3e9c3068277142c3b9fb7ce528"
+
+[[files]]
+file = "kubejs/server_scripts/kp_conjuntos.js"
+hash = "d2db1510309cabf2d63ac31d57e5dc65ae2e23d412e5ec7639e9e7b1fb592963"
+
+[[files]]
+file = "kubejs/server_scripts/kp_contador_muertes.js"
+hash = "b48ad4cad1b1a5684802b06feca99b1a9c01c5525c872f1f2aae5e3699ff319f"
+
+[[files]]
+file = "kubejs/server_scripts/kp_creepers.js"
+hash = "ae3c5fb8d5f54736ded42c80ea806c3e358decf0dfd76dc6793d61a16c2fa91d"
+
+[[files]]
+file = "kubejs/server_scripts/kp_cristales.js"
+hash = "82b087440364f1c40cfd30eb3d5ae9fb543f7850bc7545a7e7bf4a85321d472b"
+
+[[files]]
+file = "kubejs/server_scripts/kp_desafio.js"
+hash = "077026dd4208d740d96b62d1c988a9cd08c847e07acba998c3c14cd77cde4559"
+
+[[files]]
+file = "kubejs/server_scripts/kp_diario.js"
+hash = "30a9bfc40840d6a9bc3b2abd60c83ea79c10fc0c47bdd7842c43e5547fc3008f"
+
+[[files]]
+file = "kubejs/server_scripts/kp_equilibrio.js"
+hash = "540706b074a9c6a89b13215086e0d6edd0751e99c19f36d87835ea9f89b93c73"
+
+[[files]]
+file = "kubejs/server_scripts/kp_fauna.js"
+hash = "2f7d59a079e3c96c9a77acd500ae2bdd7fae93b7b324f9e03dee78f3647bfac9"
+
+[[files]]
+file = "kubejs/server_scripts/kp_grupo.js"
+hash = "948e8b5d1d105b7b6102fe91fec11b4cce0aaecc3bed65f9a90e0230847f1d50"
+
+[[files]]
+file = "kubejs/server_scripts/kp_guias.js"
+hash = "ece34563c8d78b627013cb1c9cde8b116361b4b257a8682c839e6e55ec5f9f31"
+
+[[files]]
+file = "kubejs/server_scripts/kp_hada_skins.js"
+hash = "c843f0c9db144f58c299d5f7ee2b37fcbcf6f8338671a53c9b235dc3f581b0b2"
+
+[[files]]
+file = "kubejs/server_scripts/kp_herreria.js"
+hash = "b2d142ecac62a40327d763438dc07d1fdf7c2eff2d489818d89910245af46319"
+
+[[files]]
+file = "kubejs/server_scripts/kp_historia.js"
+hash = "c271e61ab98c28db2502589bd684098c615aa09c38e7e6d6451e5bed3917350c"
+
+[[files]]
+file = "kubejs/server_scripts/kp_jefes.js"
+hash = "07d8304c8d31528728804fff79c6bbf52e169dd27ceec1dc21e03ba04b10732e"
+
+[[files]]
+file = "kubejs/server_scripts/kp_materiales.js"
+hash = "6997adad18692b461e13f41319d92b4f244c842ba9eed64b447ab313d31cd6b0"
+
+[[files]]
+file = "kubejs/server_scripts/kp_mochilas.js"
+hash = "a4dcca870e4ec6d9e1c849f7047119535b117eea1dcb7210346f2788acd8cc50"
+
+[[files]]
+file = "kubejs/server_scripts/kp_muerte.js"
+hash = "b3bd1e7d08b1739a7e6aa1765d4b814b5b248a7604493aa7dc14852fa6ef859a"
+
+[[files]]
+file = "kubejs/server_scripts/kp_olvidadas.js"
+hash = "1fd608362216202a61340be5119ba651abafe40f5cca0c35d7a39e58018308ab"
+
+[[files]]
+file = "kubejs/server_scripts/kp_picos.js"
+hash = "c53b3ec586ff69b92094bb09ff94625ea102f091af234ad2c8edeabca15b0e5a"
+
+[[files]]
+file = "kubejs/server_scripts/kp_punos.js"
+hash = "2112ae268b7908d9d87cd3b57f2ef4b9b1d1bf0c5d936d3f840a7d733eb253b5"
+
+[[files]]
+file = "kubejs/server_scripts/kp_reaparecer.js"
+hash = "f50c22ae9a4599a16b5a1e6d3a61b696d19c5e6f1ed03bbd1c609e099a75f526"
+
+[[files]]
+file = "kubejs/server_scripts/kp_recetas.js"
+hash = "0ec4e8e1b589c9b9f83671411abc6c31398619a59af2b2201c86f1b1d0ce398c"
+
+[[files]]
+file = "kubejs/server_scripts/kp_registro.js"
+hash = "11d7e05ef5c9f40496de2162758007e0c73b7b080d458d5eb033694f905aeb3a"
+
+[[files]]
+file = "kubejs/server_scripts/kp_rota.js"
+hash = "45fdd57fd6f362a6a7a72ecfbb767b19d9bfa9c1b3360af75f783912d3233680"
+
+[[files]]
+file = "kubejs/server_scripts/kp_santuario.js"
+hash = "e723c039636cb457cc893c51c0fb522d3ca00213dd0a8c079a4d9cc7b2b54d2b"
+
+[[files]]
+file = "kubejs/server_scripts/kp_trofeos.js"
+hash = "3cd0f90393b8a6db0c7fe52ece44992462825ea9ac893ab1e8759a41e3c14003"
+
+[[files]]
+file = "kubejs/server_scripts/kp_yunque.js"
+hash = "b653d1360aa55d0c775b0c6e56f1a464d28eb235db605ff7e740c65c4c4e334d"
+
+[[files]]
+file = "kubejs/startup_scripts/kp_ajenas.js"
+hash = "8343d876604d6845089130a51f9bc1ac861a663fb2756aa79b8936c4846f4786"
+
+[[files]]
+file = "kubejs/startup_scripts/kp_etapas.js"
+hash = "5fb63b5a6925edc22b50f8982cb594bbf098f57c38fb2e47c3f68fc13162425f"
+
+[[files]]
+file = "kubejs/startup_scripts/kp_hoja.js"
+hash = "5f7677750bda94461372276e3c8a2cc737375be4e03336a2f91a9116133b519f"
+
+[[files]]
+file = "kubejs/startup_scripts/kp_objetos.js"
+hash = "2b7b98f2437f205a6d17f24b1647d158085ef78a0205f42f45ac613e909babe2"
+
+[[files]]
+file = "kubejs/startup_scripts/kp_punos_ocultos.js"
+hash = "5fa3d6ef9ed76a20a908f313dced546f48645a858845606f5b3cf2597ed5a482"
+
+[[files]]
+file = "kubejs/startup_scripts/kp_retratos.js"
+hash = "bff0cad316dbae63c26338eaa75cf7508c3be7b5d0e67956f3c0c6d2a430520f"
+
+[[files]]
+file = "kubejs/startup_scripts/kp_rota.js"
+hash = "d5933461b96b2fb463541d2998d65dbfdef7d3200fc3bf17d7ffa27bea5b5557"
+
+[[files]]
+file = "mods/Aquamirae-6.jar.pw.toml"
+hash = "e4960dcc993b68958a74dcc1fb97387ecb3779ea2d5c83636d11c61d0a3125f9"
+metafile = true
+
+[[files]]
+file = "mods/AttributeFix-Fabric-1.20.1-21.0.5.jar.pw.toml"
+hash = "86af00874fbb66d6a325a6032e4be61b53f7871e04438a8137f2779c950588ce"
+metafile = true
+
+[[files]]
+file = "mods/BOMD-1.7.5-1.20.1.jar.pw.toml"
+hash = "7db63bcbb1183fb99832fceb6b1bef5ea6a64eb3e0808e2f0ac544bdc654d182"
+metafile = true
+
+[[files]]
+file = "mods/BadOptimizations-3.0.1-1.20.1.jar.pw.toml"
+hash = "a34b24a74e820568e9cf04fb2554e13632580c4f167520eaf52cfe338b3c820c"
+metafile = true
+
+[[files]]
+file = "mods/Chunky-1.3.146.jar.pw.toml"
+hash = "65b00bb08bf7709460c2ed156ac5b20b3d8fbb1a034f0e4eb19ae706ddf927d6"
+metafile = true
+
+[[files]]
+file = "mods/Clumps-fabric-1.20.1-12.0.0.4.jar.pw.toml"
+hash = "0cf32e8517f068e40c80e0f9c3eb8438518662e43a52f91e13b0a4e37381568b"
+metafile = true
+
+[[files]]
+file = "mods/Corgilib-Fabric-1.20.1-4.0.3.6.jar.pw.toml"
+hash = "9b0f5dcea2c254c07bc13d7fcbbe53973a9c39ee74b0f640641ce0365042415c"
+metafile = true
+
+[[files]]
+file = "mods/Data_Anchor-fabric-1.20.1-1.0.0.24.jar.pw.toml"
+hash = "ddace3916d5de7b0011e288f993f68d15de2c439d906389163fd0c3676d2a163"
+metafile = true
+
+[[files]]
+file = "mods/DungeonsArise-1.20.1-2.1.57-fabric-release.jar.pw.toml"
+hash = "0e7333e776c9becb08bc05bb5c705962b4ef8016887044df632a24cc2293a423"
+metafile = true
+
+[[files]]
+file = "mods/EnderZoology-v8.0.3-1.20.1-Fabric.jar.pw.toml"
+hash = "a4a34b0287df35325b5c8fcc12bbd41c35078237d6252b7bd9c9512721378ea9"
+metafile = true
+
+[[files]]
+file = "mods/Enhanced-Celestials-fabric-1.20.1-5.0.3.3.jar.pw.toml"
+hash = "24149c9a5350e16b6926f1e37b251f8f517f3c355a5da8ae29b9104eece0f21d"
+metafile = true
+
+[[files]]
+file = "mods/FarmersDelight-1.20.1-2.5.8+refabricated.jar.pw.toml"
+hash = "073d3d0b3ba74e10255d96eee76c46adb44761c6568ac4b29eda930b34ffe03f"
+metafile = true
+
+[[files]]
+file = "mods/ForgeConfigAPIPort-v8.0.3-1.20.1-Fabric.jar.pw.toml"
+hash = "dabe72e52f918c8d0001193f528a4358620721f27b244152ecef4dda9c79580c"
+metafile = true
+
+[[files]]
+file = "mods/Heracles-fabric-1.20.1-1.1.13.jar.pw.toml"
+hash = "8753d4007b1fdffdae4192a96638808d29bfb8893b2f96c6aa6393dc11ee1cfe"
+metafile = true
+
+[[files]]
+file = "mods/IllagerInvasion-v8.0.7-1.20.1-Fabric.jar.pw.toml"
+hash = "e3e330fc77d5ed03749f842ff4cd9e912f7445b3400fa10783e0618b4660e26f"
+metafile = true
+
+[[files]]
+file = "mods/ImmediatelyFast-Fabric-1.5.5+1.20.4.jar.pw.toml"
+hash = "9af13b469747b1fe19e14e13cdf6232ee7c67934328943b1d8189732411bd6af"
+metafile = true
+
+[[files]]
+file = "mods/Incendium_1.20.x_v5.3.5.jar.pw.toml"
+hash = "6df59fae5a98d45a8424140cc86d0d1313d6d6d90c0ab4b93a85be7927984596"
+metafile = true
+
+[[files]]
+file = "mods/Jade-1.20-Fabric-11.13.3.jar.pw.toml"
+hash = "98ae779202d7fdc8e5f606b34fcee2192c0ba7b5c1c0bbba760df1673da274ba"
+metafile = true
+
+[[files]]
+file = "mods/LISTA DE MODS.txt.pw.toml"
+hash = "bed812fc0456be8e065f3d4221c211dd6dbc63cc9ad35768dfb4ae4a415455ed"
+metafile = true
+
+[[files]]
+file = "mods/MutantMonsters-v8.0.8-1.20.1-Fabric.jar.pw.toml"
+hash = "08bc913ed326eda751e497f8b7d2455f43d9c59b53ff4d6ccffe97cd128cab79"
+metafile = true
+
+[[files]]
+file = "mods/Nullscape_1.20.x_v1.2.8.jar.pw.toml"
+hash = "4fb0e12a83e126f29e02be9595af06a86ca53daf6ff2181908b7a83d09ff9ac4"
+metafile = true
+
+[[files]]
+file = "mods/Obscure-API-16.jar.pw.toml"
+hash = "de8aa6e9a3411d8c39e3fbcaf8d2a7c0e526fbe45a7e41d434f85b9047f7a0f8"
+metafile = true
+
+[[files]]
+file = "mods/Patchouli-1.20.1-84.1-FABRIC.jar.pw.toml"
+hash = "271908dd8d5a2ed3a5928414c09e77c7f701dc50dc67171382edc9941ccc7e55"
+metafile = true
+
+[[files]]
+file = "mods/Platform-fabric-1.20.1-1.4.2.jar.pw.toml"
+hash = "f27509d4cf7b08d275fa6baefeb1ab4e9024c5693009bcfbc7ee25aca4dd9be3"
+metafile = true
+
+[[files]]
+file = "mods/PuzzlesLib-v8.1.36-1.20.1-Fabric.jar.pw.toml"
+hash = "55e53791ae55486e9238a60f65fa7d6043c23a1048a45b566ed32be5d732cd62"
+metafile = true
+
+[[files]]
+file = "mods/SimplyTooltips-fabric-0.1.5-1.20.1.jar.pw.toml"
+hash = "c3fcc63ec3a58e73b12bc7968e57ed72e008ed761cab251fc0f3634eba6c6b13"
+metafile = true
+
+[[files]]
+file = "mods/SmartBrainLib-fabric-1.20.1-1.15.jar.pw.toml"
+hash = "fda8f9fc1675ccc60985708810e216836da70fcb5b6d9a00f0e6f6f27486b8a3"
+metafile = true
+
+[[files]]
+file = "mods/Terralith_1.20.x_v2.5.4.jar.pw.toml"
+hash = "3b69c18ee453ef1e3a80134a0b3885056a0807cb307e0282023ba2f572c39868"
+metafile = true
+
+[[files]]
+file = "mods/The_Graveyard_3.1_(FABRIC)_for_1.20.1.jar.pw.toml"
+hash = "24f087f9534158b8cf6d85e564e4322150630ae14d8ccdffa89434440283e0a6"
+metafile = true
+
+[[files]]
+file = "mods/YungsApi-1.20-Fabric-4.0.6.jar.pw.toml"
+hash = "9f6631fb6b0784dc2157d9ab9bc994287bae29e2bcb006019cf7a90c5afe4d7a"
+metafile = true
+
+[[files]]
+file = "mods/YungsBetterDungeons-1.20-Fabric-4.0.4.jar.pw.toml"
+hash = "8815cb248bad0bc63a3e425039ccb78bb2b9eebe8897d3f9e7b80d7dc628ebc8"
+metafile = true
+
+[[files]]
+file = "mods/YungsBetterEndIsland-1.20-Fabric-2.0.6.jar.pw.toml"
+hash = "dcb541e31aadb861e923976af906e375cc96223a052213f24d9f7eabca458811"
+metafile = true
+
+[[files]]
+file = "mods/YungsBetterMineshafts-1.20-Fabric-4.0.4.jar.pw.toml"
+hash = "755aaafed19d8c46528c93c19125c8dee9cec289df734685c7d39f37ebccd6a9"
+metafile = true
+
+[[files]]
+file = "mods/YungsBetterNetherFortresses-1.20-Fabric-2.0.6.jar.pw.toml"
+hash = "816dbb0efe774a02db6b340a874abc6d2ab895b573fb059a66673658bccf9803"
+metafile = true
+
+[[files]]
+file = "mods/[fabric]ctov-3.4.14.jar.pw.toml"
+hash = "4ba04aba54988d2d3a0e99fe19034dbf9d2ef409f383840ece1e6bdcac65402d"
+metafile = true
+
+[[files]]
+file = "mods/alloy-forgery-2.1.2+1.20.jar.pw.toml"
+hash = "ca4e6b8109a5b305e54d87caedc85d97f6bfe08e5d87a68d44ab752589c99e36"
+metafile = true
+
+[[files]]
+file = "mods/almanac-fabric-1.20.1-1.26.11.1.jar.pw.toml"
+hash = "5ea932a6eb6db7d7a3f90e53da654c8cb62b2789ce5116a9c8309e15b3a9323e"
+metafile = true
+
+[[files]]
+file = "mods/archers-fabric-3.1.4+1.20.1.jar.pw.toml"
+hash = "3e3dddd517f757c81f281c3044158cdf18ad4910e6a887602926f746ed0c9f33"
+metafile = true
+
+[[files]]
+file = "mods/archers_expansion-fabric-3.0.0+1.20.1.jar.pw.toml"
+hash = "d139896150e5bbd7a371331c0391b447e016a75ed620c7f202f69e8166799049"
+metafile = true
+
+[[files]]
+file = "mods/architectury-9.2.14-fabric.jar.pw.toml"
+hash = "eb4162d66745b65c45d2614f5c5d8a47eec710fc7da0667d85409d093d0ffb0d"
+metafile = true
+
+[[files]]
+file = "mods/armor_model_api-fabric-1.0.0+1.20.1.jar.pw.toml"
+hash = "3ce81078f854bbe44f4cc47805838adf3ab3c3d88fc65aafcd311206127a5b64"
+metafile = true
+
+[[files]]
+file = "mods/armory-fabric-1.5.3+1.20.1.jar.pw.toml"
+hash = "1c2306ce9f5ade863bf425b39781eac0f23f35077449d8ef3e7543792eabd1fb"
+metafile = true
+
+[[files]]
+file = "mods/arsenal-fabric-1.5.1+1.20.1.jar.pw.toml"
+hash = "d161634fbc38d19a62023e6206d6fe4f4b688a536a1c2eb9dd91501abcab990f"
+metafile = true
+
+[[files]]
+file = "mods/autotag-2.0.2+1.20.jar.pw.toml"
+hash = "9469d24fd7703b1d930b043fe7e1b28e09754c0e6470faf6f656e2651be1f25e"
+metafile = true
+
+[[files]]
+file = "mods/azurelib-fabric-1.20.1-3.2.14.jar.pw.toml"
+hash = "d25d5225e69ecf04d1d9d781d11da3b83ea3b20032f202a67872d2c1cb16d7fb"
+metafile = true
+
+[[files]]
+file = "mods/azurelibarmor-fabric-1.20.1-2.0.14.jar.pw.toml"
+hash = "40949f13a9f01d1f9fc5afd785938b819654930fe4dd376ec98a5b3f1c004374"
+metafile = true
+
+[[files]]
+file = "mods/balm-fabric-1.20.1-7.3.44.jar.pw.toml"
+hash = "2fc738f00699bc4d8a2e85e89b8eb7c212847d97a70b010006ba4d8c006ceb2d"
+metafile = true
+
+[[files]]
+file = "mods/bards_rpg-fabric-3.0.2+1.20.1.jar.pw.toml"
+hash = "a7d69fb621a7d571b4c119c13ea6aa7c98d08350356d3ab63e7bfc65fc38a492"
+metafile = true
+
+[[files]]
+file = "mods/berserker_rpg-fabric-3.1.3+1.20.1.jar.pw.toml"
+hash = "d365c792303b78e424bd2941337ad54d3adf06935b02f992abb06f239ddd52d6"
+metafile = true
+
+[[files]]
+file = "mods/bettercombat-fabric-1.9.0+1.20.1.jar.pw.toml"
+hash = "6061e0da6ea96c49c355e85a3d2671285672a40a0919e62ca9c68f7220bafb40"
+metafile = true
+
+[[files]]
+file = "mods/bloodyparticles-fabric-1.20.1-4.0.0.jar.pw.toml"
+hash = "fb74f5210d6cff3b59f4deeaba71c36fe0bba66f6ca75d37570211af20245bb6"
+metafile = true
+
+[[files]]
+file = "mods/boss_checklist-fabric-5.2.0-1.20.1.jar.pw.toml"
+hash = "a036e5bdc771f630d3c6a02c0daad32ea4d1c63bc95e0d76f1fff08e193403f4"
+metafile = true
+
+[[files]]
+file = "mods/cardinal-components-api-5.2.3.jar.pw.toml"
+hash = "7281b4d67cdfb0889730b2363611ef4a70f52cf25e1e3f08767fda053d8e0577"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config-11.1.136-fabric.jar.pw.toml"
+hash = "4447a85910fdb507316bd1b713b326881fcfb747375257d1ee385039f94ba722"
+metafile = true
+
+[[files]]
+file = "mods/combatroll-fabric-1.3.3+1.20.1.jar.pw.toml"
+hash = "a46a3ca8afe8a86865bfd74a0737c2dabf3c922aca4ec07732936ff71b806c11"
+metafile = true
+
+[[files]]
+file = "mods/critical_strike-fabric-1.0.4.jar.pw.toml"
+hash = "604ee78541ef3f7a0f97b4f9e05e94407e8d5b45f2f6eca44fd7a4ec0c5dfda5"
+metafile = true
+
+[[files]]
+file = "mods/crittersandcompanions-fabric-1.20.1-2.7.2.jar.pw.toml"
+hash = "70c75ba88d97b5beb6611c9f60b710d73d870d77bed49e1f665200a8f576015a"
+metafile = true
+
+[[files]]
+file = "mods/deeperdarker-fabric-1.20-1.3.3-plus-b.jar.pw.toml"
+hash = "7a26a0e2a63554cca2ec6df10e2505d4fe8394ef81054676c7d7351ceeff82a6"
+metafile = true
+
+[[files]]
+file = "mods/dungeons-and-taverns-3.0.3.f.jar.pw.toml"
+hash = "42de2407d0a5b6158fd2bc74a1d588e40b63987dd055b07890173e9b91b87aa0"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps-3.11.4+minecraft-1.20.0-fabric.jar.pw.toml"
+hash = "44b14d4ed0fbc16a6edd38796243409417cc121f322ab6084d882092892c9ec4"
+metafile = true
+
+[[files]]
+file = "mods/edf-remastered-4.3.jar.pw.toml"
+hash = "def2cbd6a6aa884a9626c99a71677abdac06ea4e24549888120ed85f5d7f6979"
+metafile = true
+
+[[files]]
+file = "mods/elemental_wizards_rpg-fabric-3.1.1+1.20.1.jar.pw.toml"
+hash = "03b11e7e7957742066333814b2ff67be21bb2080ab079201df69163f80fb4158"
+metafile = true
+
+[[files]]
+file = "mods/emi-1.1.24+1.20.1+fabric.jar.pw.toml"
+hash = "57ea4ba8acce52e4331c1bd1737ad744719005ba486c720c9d60bbee1e17749d"
+metafile = true
+
+[[files]]
+file = "mods/enhancedblockentities-0.9+1.20.jar.pw.toml"
+hash = "c6f6ea1c75c8254d905a9ea179cb87138640a752fa4089bcac35774210780352"
+metafile = true
+
+[[files]]
+file = "mods/entity_model_features-3.3.15-1.20.1-fabric.jar.pw.toml"
+hash = "3c48f553d3d9899971fa95462af615dbb98d6445fec35942f4707da03bfdf3cd"
+metafile = true
+
+[[files]]
+file = "mods/entity_texture_features-7.2.8-1.20.1-fabric.jar.pw.toml"
+hash = "d556b1b6de1b9fe2f9deb8635ac4b14fdab65ec3dcb981ec3e3abb30303c5da2"
+metafile = true
+
+[[files]]
+file = "mods/entityculling-fabric-1.12.2-mc1.20.1.jar.pw.toml"
+hash = "6c2abff97804ff0028f84c04ebec1916dfc201e3e44758a64e5e9b8e2d0a3652"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api-0.92.13+1.20.1.jar.pw.toml"
+hash = "045eaa3e3c65d5ce8dd58cb6f01103600cf03925a6c148ef60314ffd839b593f"
+metafile = true
+
+[[files]]
+file = "mods/fabric-end-remastered-5.2.4.jar.pw.toml"
+hash = "72595abfd83ba35d1f0cb82d904e4a94840b430bc5ceda9c70f426b737b7331c"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar.pw.toml"
+hash = "a07f6959e3bb8b4c4279f7edd3a4db2748028978c6f63613144b372bea6497df"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore-6.0.1-fabric.jar.pw.toml"
+hash = "483d9725df5a878679f8d76d2e3be47438b064d263bbdf3dedbccd94108bd97a"
+metafile = true
+
+[[files]]
+file = "mods/forcemaster_rpg-fabric-3.1.2+1.20.1.jar.pw.toml"
+hash = "12a27a958290a00359a9f02b704749a7272e83275b4b5da847a40a708727f239"
+metafile = true
+
+[[files]]
+file = "mods/framework-fabric-1.20.1-0.8.0.jar.pw.toml"
+hash = "5fcd795fb7c0a46d7be4d5bb194acc7d51549a7c94873c11e0f75cb453ce6b8f"
+metafile = true
+
+[[files]]
+file = "mods/fzzy_config-0.7.7+1.20.1.jar.pw.toml"
+hash = "c30075274acff35bd3c5a5d361fc7b749c19dfe1114b6ba4bcd43edaaf7f60ec"
+metafile = true
+
+[[files]]
+file = "mods/gauntlets-1.0.0.jar.pw.toml"
+hash = "1d7e80217d60d8a475b84ab6e5ed0a072b2ff5dc9a05caa0f76fdc847e269a22"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-fabric-1.20.1-4.8.6.jar.pw.toml"
+hash = "099ea0d67b56fee79d75caa6aca846f2323b9cc640131a8e9ab33e620a4eba41"
+metafile = true
+
+[[files]]
+file = "mods/graves-3.0.3+1.20.1.jar.pw.toml"
+hash = "fa70f793f6a5e58e782fc52145220412caa8faf3fdc2c1b4a90b961424397fa2"
+metafile = true
+
+[[files]]
+file = "mods/guardvillagers-2.0.9-1.20.1.jar.pw.toml"
+hash = "545c412ae82b048a42aae3a0f8273514bf0438e615f372b5022fca0a0b5ce185"
+metafile = true
+
+[[files]]
+file = "mods/heraclesbutton-1.0.0.jar.pw.toml"
+hash = "a32a4237cbec6b2e1017acf1458f68972298609e9681514e547c5a9b71f89b83"
+metafile = true
+
+[[files]]
+file = "mods/illager_siege_weapons-1.0.0-fabric-1.20.1.jar.pw.toml"
+hash = "181fcf8167c7d5f8cf25a0a7377848052b67feb722619c3fc52eebe003afff1c"
+metafile = true
+
+[[files]]
+file = "mods/improvedmobs-1.20.1-1.13.7-fabric.jar.pw.toml"
+hash = "1921a835f603607bf9e3a90c16aea05d258866a15f3efea9a9d2ede809f0e483"
+metafile = true
+
+[[files]]
+file = "mods/indium-1.0.36+mc1.20.1.jar.pw.toml"
+hash = "0bd8638eca71ad480860121065cce8510fc8e144e136a3e94fe3add421f20ee7"
+metafile = true
+
+[[files]]
+file = "mods/iris-1.7.6+mc1.20.1.jar.pw.toml"
+hash = "1482fb88475969ec2e8ef4dc3d2090fedf81fa52c4c63fa4f07323eb68b091e6"
+metafile = true
+
+[[files]]
+file = "mods/jewelry-fabric-2.4.0+1.20.1.jar.pw.toml"
+hash = "e6ffd401ee60c4fb88abbbb9de6aef865cf2913d4ad0e035dee8fbd7523f14fc"
+metafile = true
+
+[[files]]
+file = "mods/kp-diario.jar.pw.toml"
+hash = "48630f43f82fe3bd0e76815d3aab629ecdfe22721fc6de813d8460f7144fc857"
+metafile = true
+
+[[files]]
+file = "mods/kp_ajustes.jar.pw.toml"
+hash = "4dfc5ba253e1023561805f55b2d164df1e1c4d1ea92ab964530960b38d88408e"
+metafile = true
+
+[[files]]
+file = "mods/kp_dano-1.0.0.jar.pw.toml"
+hash = "82fb20c53263ccec2777b659112fa9751ab9d2aa71c404557c4de94883d92a3c"
+metafile = true
+
+[[files]]
+file = "mods/kp_hada-1.0.0.jar.pw.toml"
+hash = "c642155c8d1eadcb375ee1534591bdb6f3f28ae1e06ecba1fb71c42c0c149577"
+metafile = true
+
+[[files]]
+file = "mods/kp_visual-1.0.0.jar.pw.toml"
+hash = "523512472410e2576196a078253fbb4599383151ff13135ae177df85c86090fd"
+metafile = true
+
+[[files]]
+file = "mods/krypton-0.2.3.jar.pw.toml"
+hash = "2d0be5e00d60e459efbb0b26b2a8f563afcfa79db49f936904ca4690ab387adb"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-fabric-2001.6.5-build.26.jar.pw.toml"
+hash = "b63a3c1d51c034b3c9feba1c6bd4b9e5473aadde3d2b65de65238b2873306021"
+metafile = true
+
+[[files]]
+file = "mods/letmedespawn-fabric-1.20.1-1.26.11.1.jar.pw.toml"
+hash = "06a4a2b6f3bdd997c3e78ea5bdabc05cfb545316670c4c320eeb866618e20893"
+metafile = true
+
+[[files]]
+file = "mods/libz-1.0.3.jar.pw.toml"
+hash = "12292b874bf296ecb68441222ed157243740834402d262618d6e8741a440b6da"
+metafile = true
+
+[[files]]
+file = "mods/lithium-fabric-mc1.20.1-0.11.4.jar.pw.toml"
+hash = "465014742650568c95f1d0cb62ec39c53eb64cb5e83e63b383961f19f2dc71ec"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched-fabric-1.20.1-1.4.12.jar.pw.toml"
+hash = "9c6fd989e965d4ac7c355760a9da42716e32f1086470ce0d6275e9d2c47fa3ca"
+metafile = true
+
+[[files]]
+file = "mods/lootjs-fabric-1.20.1-2.13.1.jar.pw.toml"
+hash = "0be8f128f6ea052e6ed069f1bf431d66909375ca4a205d809238ab5d22edbde2"
+metafile = true
+
+[[files]]
+file = "mods/mcdw-9.1.0.jar.pw.toml"
+hash = "a877c9f563a02f1181b492bf45cc98b15a319df72286673fa53954014e1d1d16"
+metafile = true
+
+[[files]]
+file = "mods/mebahel-creatures-draugr-3.0.27-fabric-1.20.1.jar.pw.toml"
+hash = "af8c5bdfa5061cf7abf895462f7daad6bce14f128dab771b9a1ac2220ad4de0a"
+metafile = true
+
+[[files]]
+file = "mods/mebahel-elder-scrolls-core-1.4.6-fabric-1.20.1.jar.pw.toml"
+hash = "7a7fd585670cfd410c2af4f6e48b4cf2a8ec2a5392a3a52bfd4e80629442d92c"
+metafile = true
+
+[[files]]
+file = "mods/mebahels-api-1.2.2-fabric-1.20.1.jar.pw.toml"
+hash = "644314cd13bffdfe812b4333fb3c38c1702851e5e978315196bcad2638f30b3b"
+metafile = true
+
+[[files]]
+file = "mods/memoryleakfix-fabric-1.17+-1.1.5.jar.pw.toml"
+hash = "12eb5ec7d323824fa69458ea86568063fa2585d91c2b46dc063655025a384d9d"
+metafile = true
+
+[[files]]
+file = "mods/mobs_of_mythology-fabric-3.0.0.jar.pw.toml"
+hash = "f72fd75cb3e554dcfb07f7e112336252770010645a020b2d63ae17566ae7727b"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-fabric-5.25.2+mc1.20.1.jar.pw.toml"
+hash = "5f06704474d0a9935cd068cc72ff9edbc064aab59198e93a987f87241c7735f7"
+metafile = true
+
+[[files]]
+file = "mods/more_rpg_library-fabric-2.7.3+1.20.1.jar.pw.toml"
+hash = "a2b1f84dd02952317047d4d68c0441605025a6aca7fb0d2e8dfd415f0f0b2d96"
+metafile = true
+
+[[files]]
+file = "mods/moreculling-1.20.1-0.24.6.jar.pw.toml"
+hash = "67ee597f8b8cb2ee8b1fa86f362279573cf6d6c0be4b12d17fe39e9b72782082"
+metafile = true
+
+[[files]]
+file = "mods/morejs-fabric-1.20.1-0.10.1.jar.pw.toml"
+hash = "7d36005492aca9955eabf2baa7c2e6a37c73948f17e4e40d22d1ad9c53cc8654"
+metafile = true
+
+[[files]]
+file = "mods/mrpgc_skill_tree-fabric-1.3.0+1.20.1.jar.pw.toml"
+hash = "efe498bacc7cae4907855c082373b3a4738843a4ccd92dc354506845de8478d1"
+metafile = true
+
+[[files]]
+file = "mods/mythicmetals-0.19.12+1.20.1.jar.pw.toml"
+hash = "32e12ad0e9ded4be231714bb878acc1a0385714de918552326435fa238afed15"
+metafile = true
+
+[[files]]
+file = "mods/naturalist-2.0.9-fabric-1.20.1.jar.pw.toml"
+hash = "b5a37a5e9f43e68eb4168e4a97fd6c7d87e7045eef095ec1984e8615f992570c"
+metafile = true
+
+[[files]]
+file = "mods/noisium-fabric-2.3.0+mc1.20-1.20.1.jar.pw.toml"
+hash = "680bb2352ea0c8b570dc83fa138aa56b6b71fe51b5cec1aea595db53ff6717fd"
+metafile = true
+
+[[files]]
+file = "mods/owo-lib-0.11.2+1.20.jar.pw.toml"
+hash = "fc942fa02a32bff44c1339e743c059b1e8d4b698937a571b1346bb7924389f32"
+metafile = true
+
+[[files]]
+file = "mods/paladins-fabric-3.1.3+1.20.1.jar.pw.toml"
+hash = "90a79eb66cbbc39aca56f1f32e75f34b001ff0a45e098a931dce7c13457008fd"
+metafile = true
+
+[[files]]
+file = "mods/particle_core-0.3.3+1.20.1.jar.pw.toml"
+hash = "5fcf3d87c933d68f3fcb75191715ee73067b14461fb8f371b45e7895d848246b"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-lib-fabric-1.0.2-rc1+1.20.jar.pw.toml"
+hash = "fa439d8b0095fd8210fcddac8813cb7129ae024ffd7f5468ba3dee092a7bef1d"
+metafile = true
+
+[[files]]
+file = "mods/puffish_skills-0.19.2-1.20-fabric.jar.pw.toml"
+hash = "1fc620500b85d8b56c8cd257e5f48e816a2b1be2277e9dd2493d021b6d71141c"
+metafile = true
+
+[[files]]
+file = "mods/punchy-3.2c-fabric-1.20.1.jar.pw.toml"
+hash = "3b7af8a9b7ce9d57e57f933e41d5aa28bee8aa5803e405b887784741016345f7"
+metafile = true
+
+[[files]]
+file = "mods/punchy-moves-1.1-fabric-1.20.1.jar.pw.toml"
+hash = "7e5285d0668c4e3181ca5541351b7ff9b88cdd197cc17711cd39587612ed910d"
+metafile = true
+
+[[files]]
+file = "mods/ranged_weapon_api-fabric-2.3.4+1.20.1.jar.pw.toml"
+hash = "f8c692b630dffb38f8baff4a34b56318c45e09dfc2ca9bacf1806aac9633e2cc"
+metafile = true
+
+[[files]]
+file = "mods/reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar.pw.toml"
+hash = "4bbbd07ba87ffb9fe4a995b06bf9da432f27072d260faada4d9a4d3a1d203398"
+metafile = true
+
+[[files]]
+file = "mods/refurbished_furniture-fabric-1.20.1-1.0.20.jar.pw.toml"
+hash = "cff26e5cfda9c646221622178a7a6789526d71e0ba84c4e15873bae1a70e4c69"
+metafile = true
+
+[[files]]
+file = "mods/relics-fabric-1.4.0+1.20.1.jar.pw.toml"
+hash = "3d3a0f5bf82cfe4e5847272b73c5971fcb1cbbbdf6e8d8070fbfb6a6fac204a5"
+metafile = true
+
+[[files]]
+file = "mods/resourcefulconfig-fabric-1.20.1-2.1.3.jar.pw.toml"
+hash = "20daa0550f0310404c085ca43b30d1e9cd27895beed05e9f38ed5ec001ccc4bf"
+metafile = true
+
+[[files]]
+file = "mods/resourcefullib-fabric-1.20.1-2.1.29.jar.pw.toml"
+hash = "e1233b09b43b722fccbab007409e268c4cd2d430669bb14901b370c2807e7b3b"
+metafile = true
+
+[[files]]
+file = "mods/rhino-fabric-2001.2.3-build.10.jar.pw.toml"
+hash = "083ec424d851a16fe68271605ff6be59a30f2796474f3f600025a47f762b3994"
+metafile = true
+
+[[files]]
+file = "mods/rogues-fabric-3.1.3+1.20.1.jar.pw.toml"
+hash = "da06c795c97c9524f84888d39058fcd762af8145483c1d128d32fb29630b7729"
+metafile = true
+
+[[files]]
+file = "mods/rottencreatures-fabric-1.20.1-1.1.0.jar.pw.toml"
+hash = "035c9e627c5316b68dce363751a7105353dda88678b293928c5b7ca079fa565a"
+metafile = true
+
+[[files]]
+file = "mods/rpgdifficulty-1.3.16.jar.pw.toml"
+hash = "19dad04a4badb0f8cf63a5499fbbd1d55fbcf8dda1ebc1f930ea02ee66ef841b"
+metafile = true
+
+[[files]]
+file = "mods/runes-fabric-1.3.2+1.20.1.jar.pw.toml"
+hash = "3bbdc278d0e4ee6baf28bbdbb977dbc43f44317353711fb4f6bd3c7e5147dcb7"
+metafile = true
+
+[[files]]
+file = "mods/shield_api-fabric-2.2.0+1.20.1.jar.pw.toml"
+hash = "7238bfe192b4e3f76e68b33fd6c6f5e8e5897c80f7737698353fb1dab684d780"
+metafile = true
+
+[[files]]
+file = "mods/simplyswords-fabric-1.70.2-1.20.1.jar.pw.toml"
+hash = "527090ca475c8d87d811a486ed2e017d61e5ad1711e5eaee420e48fd30e09c2e"
+metafile = true
+
+[[files]]
+file = "mods/skill_tree-fabric-1.6.2+1.20.1.jar.pw.toml"
+hash = "dedec6db0ede59379518401d3e8bf3088b65b754ce05825b3a047bbb4b3dfcf3"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra-0.5.9+mc1.20.1.jar.pw.toml"
+hash = "5f8b11947d164149fc4340efb0f99eb859572ad5ec8758e6cc45e6f9ce88aafc"
+metafile = true
+
+[[files]]
+file = "mods/sodium-fabric-0.5.13+mc1.20.1.jar.pw.toml"
+hash = "b7ed6096e881d7be977356effa3ed6a6666499a183424ccfd8f7012c6a5a9436"
+metafile = true
+
+[[files]]
+file = "mods/soulslike-weaponry-1.4.10-1.20.1-fabric.jar.pw.toml"
+hash = "09e9cfe0865164d1a90dfdf73af9114bf33fa636d44a1b539b12f264cf937026"
+metafile = true
+
+[[files]]
+file = "mods/spark-1.10.53-fabric.jar.pw.toml"
+hash = "57591a53756243b09b0ed7d3f81a0ef523db6125885b7ff306615b8b163ea83c"
+metafile = true
+
+[[files]]
+file = "mods/spell_engine-fabric-1.10.10+1.20.1.jar.pw.toml"
+hash = "3d24421dc7f6c8bc973545308b857237be5aac03388fdae3e962f97b7da6963c"
+metafile = true
+
+[[files]]
+file = "mods/spell_power-fabric-1.6.1+1.20.1.jar.pw.toml"
+hash = "6299d13d2d69371b97f5c3933937c75e6c2f4a7a287dedbbfe656e36e1e23646"
+metafile = true
+
+[[files]]
+file = "mods/starlight-1.1.2+fabric.dbc156f.jar.pw.toml"
+hash = "6a5ccae6ea1b3bb44dcd94b1bee938a450e9d02f814f5434fe87529bcfaeedd2"
+metafile = true
+
+[[files]]
+file = "mods/structure_layout_optimizer-fabric-1.0.12.jar.pw.toml"
+hash = "799095f5bbdd5d04448ee590ce5ec96107cbf0bd3a42e049d240ea9e3a17c605"
+metafile = true
+
+[[files]]
+file = "mods/structure_pool_api-fabric-1.2.1+1.20.1.jar.pw.toml"
+hash = "9ee4dcb3bd99d8b38de9dadf963ed78f62cd50a5683fa2ea2fc3e78e45024639"
+metafile = true
+
+[[files]]
+file = "mods/takesapillage-1.1.0-1.20.1-fabric.jar.pw.toml"
+hash = "750c5b5cf2f3a88584295f6d896021f310f308280aa8f4d3e39608eb9f6752ee"
+metafile = true
+
+[[files]]
+file = "mods/tenshilib-1.20.1-1.7.6-fabric.jar.pw.toml"
+hash = "43aeabe7c220e2cd35f5f1c875ec5e7408e7bb760ab3ad0c5401c2f2b2d171fe"
+metafile = true
+
+[[files]]
+file = "mods/tide-fabric-1.20.1-2.1.1.jar.pw.toml"
+hash = "9958535a0e6049eb1584446b971ddd111d1683cb9445e09280d3b75de6fe88a8"
+metafile = true
+
+[[files]]
+file = "mods/tiered-1.3.3.jar.pw.toml"
+hash = "92c34c924dc3c5ee4b13fbf8895704b29a8dea6cee319745d5d68eba48548830"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack-fabric-1.20.1-9.1.56.jar.pw.toml"
+hash = "964c4883138263bc56b51a146320229042c80065a9f1b814ab63fd712efd5d47"
+metafile = true
+
+[[files]]
+file = "mods/trinkets-3.7.2.jar.pw.toml"
+hash = "bb5679e814ad5908b10213107a354fe533e03d54270993b2503555218f19e785"
+metafile = true
+
+[[files]]
+file = "mods/voicechat-fabric-1.20.1-2.6.22.jar.pw.toml"
+hash = "5da7cda996b702bbcb6240c717d201e9084e8a9abcede95ae706c0532eaeb741"
+metafile = true
+
+[[files]]
+file = "mods/waystones-fabric-1.20.1-14.1.21.jar.pw.toml"
+hash = "9ae74fcefbb15a83fee19b9e70c99d7fd178c99dc366f24fd54805c656596d74"
+metafile = true
+
+[[files]]
+file = "mods/witcher-class-mod-fabric-3.1.5+1.20.1.jar.pw.toml"
+hash = "46b98f9857b579f1da61736ab35eb0bf17791ed0a6bf069a10edb0a75c9f6e7b"
+metafile = true
+
+[[files]]
+file = "mods/wizards-fabric-3.1.3+1.20.1.jar.pw.toml"
+hash = "e89de429e58039151d2b867e574120fb52c7177306826aa0d15ee4a851fcb0b7"
+metafile = true
+
+[[files]]
+file = "mods/xaerominimap-fabric-1.20.1-26.6.0.jar.pw.toml"
+hash = "b963096cc7eab555f332b66c0513bc50cca9ee0682dfd01d19e07565e79d386d"
+metafile = true
+
+[[files]]
+file = "mods/xaeroworldmap-fabric-1.20.1-1.47.0.jar.pw.toml"
+hash = "a52490f92f82c3d19af01fe93bf00ed43a385d83cc85142462268af4b76737d1"
+metafile = true
+
+[[files]]
+file = "mods/yet_another_config_lib_v3-3.6.6+1.20.1-fabric.jar.pw.toml"
+hash = "5013204463d8c29cc0219669ba8d9f9e5fbff583c5266d2b11af2acd920fdc52"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Ashen_16x.zip.pw.toml"
+hash = "309f73444320606a1599869678554aefdc6c9476ee78f6056585cea2fb37dab9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Ashen_Vivo.zip.pw.toml"
+hash = "47bc5bef2acf3571080c99c86d9f2645885e6da09afea9b2aff4cc80fe84acaa"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Better-colors_1.20.zip.pw.toml"
+hash = "57f5e7ef68fca723934836976cca9214cd7e132c8822c75a0b61589294969492"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Drodis_Villagers_2.8.zip.pw.toml"
+hash = "9eb93a844ea9b43e99b455a18a80330a7ee1b1412823280a5c10e5a3497c1632"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Fluid & Foolish 1.0.1.zip.pw.toml"
+hash = "b11218252dd14f4763d37f8c198ae29802dad36a78ccc27e89fd488af002b21d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip.pw.toml"
+hash = "b643c0a8866829cf4f4f5fe6c41c9af2a5fe7656d407a32881b6cf64d1386ec9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Hafen_2.24.zip.pw.toml"
+hash = "75676805dd424e07312d7c81411b10e6a1fb4ec8e12d2bf8b936012d756a6238"
+metafile = true
+
+[[files]]
+file = "resourcepacks/HyperPunchy-v2.8.zip.pw.toml"
+hash = "796dd60981dbd1b63bd7066206a3f95580339afe979d0ccc5404d4d113e26988"
+metafile = true
+
+[[files]]
+file = "resourcepacks/SumiiRings_Vibrant_Atmosphere_1.20.x.zip.pw.toml"
+hash = "4cb3d8f4a37342b0cf7587b5354a3962a9777ff78d67495fdca317229f96ffdd"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Vividity_1.20.zip.pw.toml"
+hash = "f5f279536a926c1f7e692654c354248c5f51411a582331687ce2c8713d2c3107"
+metafile = true
+
+[[files]]
+file = "shaderpacks/BSL_v10.1.8.zip.pw.toml"
+hash = "1d706d99996fc0cbfea540ece8a0d28e45f28b05c90d7f808362f299caf046ed"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.pw.toml"
+hash = "b231d241c9f3a891e059b199c3262d1050ef6610b000eadc4a9861462b804fe1"
+metafile = true
+
+[[files]]
+file = "shaderpacks/MakeUp-UltraFast-9.6b.zip.pw.toml"
+hash = "964e2cd2f271b84d2ca67d89fbf2c2e5dab0121539a75f1bd68542b169574f50"
+metafile = true
+
+[[files]]
+file = "shaderpacks/Sildur's Vibrant Shaders v2.03 Lite.zip.pw.toml"
+hash = "fccf40a82ca58b5d6bc39785eea796557cd5fa66775bfe7bc78b61afdd66d237"
+metafile = true
+
+[[files]]
+file = "shaderpacks/Sildur's Vibrant Shaders v2.03 Medium.zip.pw.toml"
+hash = "a24c181ffbf303460f6641c660d314e73fe435512ce3b8f9d304e283ffbda03f"
+metafile = true
+
+[[files]]
+file = "shaderpacks/Solas-Shader-V3.9.zip.pw.toml"
+hash = "e4a8dbac5beeefd58ca0b94d6a3156f9f81d68d538abbeee1e251dcc00e87f6b"
+metafile = true
+
+[[files]]
+file = "shaderpacks/miniature-shader-2.19.zip.pw.toml"
+hash = "c7f97628a8133e3d6a39c3c3c13b35c2a0d42e9708cfcc518faf0942fa3c366f"
+metafile = true
+
+[[files]]
+file = "shaderpacks/superDuperVanilla.zip.pw.toml"
+hash = "0a9ed23b1ff06cc5aefdf3444a7f9d3701c24e15222ddb365eb91c670381543f"
+metafile = true

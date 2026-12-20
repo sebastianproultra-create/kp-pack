@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "runes:crafting_altar"
+    },
+    "title": "El altar de runas",
+    "subtitle": "Magos, sacerdotes y paladines",
+    "description": [
+      "Fabrica el Altar de Runas para tener munición de hechizos."
+    ],
+    "groups": {
+      "Etapa 1 · Supervivencia": {
+        "position": [
+          100,
+          45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e1_hierro"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "runes:crafting_altar",
+      "amount": 1,
+      "title": ""
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "runes:fire_stone",
+        "count": 16
+      }
+    },
+    "r1": {
+      "type": "heracles:item",
+      "item": {
+        "id": "runes:frost_stone",
+        "count": 16
+      }
+    }
+  }
+}

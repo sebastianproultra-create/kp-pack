@@ -1,0 +1,15 @@
+{
+  "spell.skill_tree_rpgs.weapon_claymore_root.description": "Dominas el mandoble: +5%% de daño mientras lo empuñas. Desbloquea sus mejoras.",
+  "spell.skill_tree_rpgs.weapon_sword_root.description": "Dominas la espada: +5%% de daño mientras la empuñas. Desbloquea sus mejoras.",
+  "spell.skill_tree_rpgs.weapon_axe_root.description": "Dominas el hacha: +4%% de probabilidad de crítico mientras la empuñas. Desbloquea sus mejoras.",
+  "spell.skill_tree_rpgs.weapon_double_axe_root.description": "Dominas el hacha doble: +4%% de probabilidad de crítico mientras la empuñas. Desbloquea sus mejoras.",
+  "spell.skill_tree_rpgs.weapon_dagger_root.description": "Dominas la daga: +5%% de daño mientras la empuñas. Desbloquea sus mejoras.",
+  "spell.skill_tree_rpgs.weapon_sickle_root.description": "Dominas la hoz: +4%% de probabilidad de crítico mientras la empuñas. Desbloquea sus mejoras.",
+  "spell.skill_tree_rpgs.weapon_glaive_root.description": "Dominas la alabarda: +8%% de daño crítico mientras la empuñas. Desbloquea sus mejoras.",
+  "spell.skill_tree_rpgs.weapon_hammer_root.description": "Dominas el martillo: +8%% de daño crítico mientras lo empuñas. Desbloquea sus mejoras.",
+  "spell.skill_tree_rpgs.weapon_mace_root.description": "Dominas la maza: +8%% de daño crítico mientras la empuñas. Desbloquea sus mejoras.",
+  "spell.skill_tree_rpgs.weapon_spear_root.description": "Dominas la lanza: +5%% de daño mientras la empuñas. Desbloquea sus mejoras.",
+  "spell.skill_tree_rpgs.weapon_bow_root.description": "Dominas el arco: +5%% de daño a distancia con él. Desbloquea sus mejoras.",
+  "spell.skill_tree_rpgs.weapon_crossbow_root.description": "Dominas la ballesta: +5%% de velocidad de recarga con ella. Desbloquea sus mejoras.",
+  "kp.maestria.condicion": "Con el arma de la maestría en la mano:"
+}

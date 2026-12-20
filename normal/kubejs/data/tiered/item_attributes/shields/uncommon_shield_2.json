@@ -1,0 +1,26 @@
+{
+ "id": "tiered:uncommon_shield_2",
+ "verifiers": [
+  {
+   "tag": "c:shields"
+  }
+ ],
+ "weight": 140,
+ "style": {
+  "color": "dark_green"
+ },
+ "attributes": [
+  {
+   "type": "generic.max_health",
+   "modifier": {
+    "name": "tiered:uncommon_shield_2",
+    "operation": "ADDITION",
+    "amount": 1
+   },
+   "optional_equipment_slots": [
+    "MAINHAND",
+    "OFFHAND"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+name = "Ashen_Vivo.zip"
+filename = "Ashen_Vivo.zip"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sebastianproultra-create/kp-pack/main/archivos/resourcepacks/Ashen_Vivo.zip"
+hash-format = "sha1"
+hash = "6bbbe607b9ef89f484834250b72e8affd7923561"

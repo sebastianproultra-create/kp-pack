@@ -1,0 +1,8 @@
+name = "morejs-fabric-1.20.1-0.10.1.jar"
+filename = "morejs-fabric-1.20.1-0.10.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mo64mR1W/versions/Pjwc6NB2/morejs-fabric-1.20.1-0.10.1.jar"
+hash-format = "sha1"
+hash = "40bc270199071f6176bd4d3fb5b5553638070332"

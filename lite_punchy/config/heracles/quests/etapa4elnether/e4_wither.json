@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "title": "Wither",
+    "subtitle": "Cierra el Nether",
+    "description": [
+      "Su estrella abre el camino al End."
+    ],
+    "groups": {
+      "Etapa 4 · El Nether": {
+        "position": [
+          300,
+          45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e4_monarca"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "minecraft:nether_star",
+      "amount": 1,
+      "title": "Consigue una estrella del Nether"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 25
+    }
+  }
+}

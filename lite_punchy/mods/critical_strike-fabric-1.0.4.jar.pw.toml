@@ -1,0 +1,8 @@
+name = "critical_strike-fabric-1.0.4.jar"
+filename = "critical_strike-fabric-1.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ilvNBzFn/versions/OX3HzpAd/critical_strike-fabric-1.0.4.jar"
+hash-format = "sha1"
+hash = "504b3b2da864fb5037ffae2d751bbf38d3dd2bdb"

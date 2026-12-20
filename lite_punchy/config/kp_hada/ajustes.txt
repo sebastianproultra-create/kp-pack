@@ -1,0 +1,17 @@
+# Se relee solo, con el juego abierto.
+tam_hada=1
+brillo=0.72
+luz_minima=8
+halo_radio=0.22
+halo_alfa=45
+cubo_mago=0.0135
+vuelo_delante=1
+vuelo_lado=1
+vuelo_alto=0
+holo_lado=1.3
+holo_mini=0.68
+holo_material=0.26
+holo_separacion=0.34
+holo_junto=0.36
+holo_apagado=9
+holo_segundos=6

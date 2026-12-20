@@ -1,0 +1,8 @@
+name = "Better-colors_1.20.zip"
+filename = "Better-colors_1.20.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6W5SMmHM/versions/lmfKb8wa/Better-colors_1.20.zip"
+hash-format = "sha1"
+hash = "d31879fe53ff984eae7607ffc8f882907fe3326e"

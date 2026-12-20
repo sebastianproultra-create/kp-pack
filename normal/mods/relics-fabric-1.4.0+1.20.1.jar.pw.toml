@@ -1,0 +1,8 @@
+name = "relics-fabric-1.4.0+1.20.1.jar"
+filename = "relics-fabric-1.4.0+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BDQucwF0/versions/9GdjgaQd/relics-fabric-1.4.0%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "e6aa23bf7d0faa84abab7f7e55a482aaf7d9e0a6"

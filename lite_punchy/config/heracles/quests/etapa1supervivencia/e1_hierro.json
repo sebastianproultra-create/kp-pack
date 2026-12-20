@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:iron_ingot"
+    },
+    "title": "La edad del hierro",
+    "subtitle": "Lo básico",
+    "description": [
+      "Con hierro haces tu primera arma y armadura de clase.",
+      "Busca tu clase en el EMI (pulsa E)."
+    ],
+    "groups": {
+      "Etapa 1 · Supervivencia": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "kp_inicio"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "minecraft:iron_ingot",
+      "amount": 16,
+      "title": ""
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 3
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "soulsweapons:lord_soul_red"
+    },
+    "title": "Old Champion's Remains",
+    "subtitle": "Primer jefe",
+    "description": [
+      "Un campeón caído que se levanta en las ruinas.",
+      "Buen primer jefe para probar el rodar y el árbol.",
+      "",
+      "Márcala cuando lo venzan en grupo."
+    ],
+    "groups": {
+      "Etapa 1 · Supervivencia": {
+        "position": [
+          200,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e1_forja",
+    "e1_runas"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Derrotamos al Old Champion"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 8
+    },
+    "r1": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:golden_apple",
+        "count": 2
+      }
+    }
+  }
+}

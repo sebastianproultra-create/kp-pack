@@ -1,0 +1,8 @@
+name = "kp-diario.jar"
+filename = "kp-diario.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sebastianproultra-create/kp-pack/main/archivos/mods/kp-diario.jar"
+hash-format = "sha1"
+hash = "2c1851d408c9ab2dc387f66428a82ca248e9882f"

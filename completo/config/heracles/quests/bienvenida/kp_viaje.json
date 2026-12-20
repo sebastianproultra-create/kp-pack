@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:ender_pearl"
+    },
+    "title": "Viajar y no perderte",
+    "subtitle": "Waystones, mapa y tumbas",
+    "description": [
+      "Las Waystones de las aldeas te teletransportan entre ellas.",
+      "El minimapa y el mapa grande (M) marcan dónde estuviste.",
+      "Si mueres, tus cosas quedan en una tumba en ese lugar."
+    ],
+    "groups": {
+      "Bienvenida": {
+        "position": [
+          300,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "kp_armas",
+    "kp_combate"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Entendido"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ender_pearl",
+        "count": 4
+      }
+    }
+  }
+}

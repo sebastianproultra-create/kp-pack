@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:shield"
+    },
+    "title": "Combate",
+    "subtitle": "Esquivar es vida",
+    "description": [
+      "Los ataques tienen alcance y combos reales (Better Combat).",
+      "Tienes un rodar para esquivar (Combat Roll): úsalo contra los jefes,",
+      "sus golpes avisan antes de caer."
+    ],
+    "groups": {
+      "Bienvenida": {
+        "position": [
+          200,
+          45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "kp_inicio"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Entendido"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 2
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "kp:common_spell",
+ "verifiers": [
+  {
+   "tag": "kp:armas_hechizo"
+  }
+ ],
+ "weight": 200,
+ "style": {
+  "color": "gray"
+ },
+ "attributes": []
+}

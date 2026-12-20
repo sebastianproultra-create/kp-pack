@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "soulsweapons:lord_soul_white"
+    },
+    "title": "Fallen Icon",
+    "subtitle": "Jefe de Marium's",
+    "description": [
+      "Un guerrero de luz de luna. Golpea fuerte y en área."
+    ],
+    "groups": {
+      "Etapa 3 · El Frío": {
+        "position": [
+          100,
+          45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e3_torre"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Derrotamos al Fallen Icon"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 15
+    },
+    "r1": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:golden_apple",
+        "count": 3
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+name = "MutantMonsters-v8.0.8-1.20.1-Fabric.jar"
+filename = "MutantMonsters-v8.0.8-1.20.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/derP0ten/versions/W1xZlM32/MutantMonsters-v8.0.8-1.20.1-Fabric.jar"
+hash-format = "sha1"
+hash = "c697d776ff761b98fa4da289502a173feda06cba"

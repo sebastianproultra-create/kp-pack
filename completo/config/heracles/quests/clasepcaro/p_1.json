@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "rogues:rogue_armor_chest"
+    },
+    "title": "Etapa 1: el ladrón",
+    "subtitle": "Defensa 8",
+    "description": [
+      "Daga u hoz de hierro + armadura Rogue."
+    ],
+    "groups": {
+      "Clase · Pícaro": {
+        "position": [
+          100,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "p_inicio"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "#rpg_series:weapon_type/dagger",
+      "amount": 1,
+      "title": "Una daga o sai"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "rogues:rogue_armor_chest",
+      "amount": 1,
+      "title": "Pechera Rogue"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 5
+    }
+  }
+}

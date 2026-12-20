@@ -1,0 +1,8 @@
+name = "boss_checklist-fabric-5.2.0-1.20.1.jar"
+filename = "boss_checklist-fabric-5.2.0-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z1Dv56jq/versions/dgD2ZHzq/boss_checklist-fabric-5.2.0-1.20.1.jar"
+hash-format = "sha1"
+hash = "c7ad466afd14d3000f2c7f00795b42f4b3129e4d"

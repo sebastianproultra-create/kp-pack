@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "mythicmetals:hallowed_ingot"
+    },
+    "title": "Hallowed",
+    "subtitle": "Lo mejor del Nether",
+    "description": [
+      "Aleación de Adamantita + Mythril + Oricalco + chatarra de netherite."
+    ],
+    "groups": {
+      "Etapa 4 · El Nether": {
+        "position": [
+          300,
+          -45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e4_rey"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "mythicmetals:hallowed_ingot",
+      "amount": 1,
+      "title": ""
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 15
+    }
+  }
+}

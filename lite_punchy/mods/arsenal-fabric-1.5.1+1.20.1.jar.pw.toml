@@ -1,0 +1,8 @@
+name = "arsenal-fabric-1.5.1+1.20.1.jar"
+filename = "arsenal-fabric-1.5.1+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LiP9Q3KV/versions/YQI0AMxf/arsenal-fabric-1.5.1%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "c0dbf4c07e466caa3312aa75c0d3b9b8d48c99e0"

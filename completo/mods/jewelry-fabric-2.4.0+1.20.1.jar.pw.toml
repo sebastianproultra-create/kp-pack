@@ -1,0 +1,8 @@
+name = "jewelry-fabric-2.4.0+1.20.1.jar"
+filename = "jewelry-fabric-2.4.0+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sNJAIjUm/versions/njOxC7Or/jewelry-fabric-2.4.0%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "c97d5e196f1b2376a2ce1e680f133fe85fa7f393"

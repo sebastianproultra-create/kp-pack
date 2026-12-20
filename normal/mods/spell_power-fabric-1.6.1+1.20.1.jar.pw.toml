@@ -1,0 +1,8 @@
+name = "spell_power-fabric-1.6.1+1.20.1.jar"
+filename = "spell_power-fabric-1.6.1+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8ooWzSQP/versions/7FbHvvWA/spell_power-fabric-1.6.1%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "f4d9c6504b87ab7fb376a6e21f744edd01e685c9"

@@ -1,0 +1,8 @@
+name = "takesapillage-1.1.0-1.20.1-fabric.jar"
+filename = "takesapillage-1.1.0-1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pe7FN3d6/versions/es9yrvkj/takesapillage-1.1.0-1.20.1-fabric.jar"
+hash-format = "sha1"
+hash = "c8e9d951d02eda412e2b1a0364bc7f51f8e7c4f3"

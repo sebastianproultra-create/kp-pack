@@ -1,0 +1,8 @@
+name = "SumiiRings_Vibrant_Atmosphere_1.20.x.zip"
+filename = "SumiiRings_Vibrant_Atmosphere_1.20.x.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2EnNcLEN/versions/zNvO43ke/SumiiRings_Vibrant_Atmosphere_1.20.x.zip"
+hash-format = "sha1"
+hash = "87e2153f815ed096e25ff296f7aa3c93fb4bcaba"

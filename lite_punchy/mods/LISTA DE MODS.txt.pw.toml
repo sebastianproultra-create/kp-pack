@@ -1,0 +1,8 @@
+name = "LISTA DE MODS.txt"
+filename = "LISTA DE MODS.txt"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sebastianproultra-create/kp-pack/main/archivos/mods/LISTA%20DE%20MODS.txt"
+hash-format = "sha1"
+hash = "75d28932b638009921b74abb780dbfad85ba07d7"

@@ -1,0 +1,8 @@
+name = "simplyswords-fabric-1.70.2-1.20.1.jar"
+filename = "simplyswords-fabric-1.70.2-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sebastianproultra-create/kp-pack/main/archivos/mods/simplyswords-fabric-1.70.2-1.20.1.jar"
+hash-format = "sha1"
+hash = "6f0d0cbab0bca248181b76021a2a8546d53f96c6"

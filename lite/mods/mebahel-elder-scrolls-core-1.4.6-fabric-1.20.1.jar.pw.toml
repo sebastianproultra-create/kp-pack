@@ -1,0 +1,8 @@
+name = "mebahel-elder-scrolls-core-1.4.6-fabric-1.20.1.jar"
+filename = "mebahel-elder-scrolls-core-1.4.6-fabric-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HZwC68Ys/versions/z2GxEe8J/mebahel-elder-scrolls-core-1.4.6-fabric-1.20.1.jar"
+hash-format = "sha1"
+hash = "c7cc7cbba6f0fd22e55b1cadefe828b169a84c17"

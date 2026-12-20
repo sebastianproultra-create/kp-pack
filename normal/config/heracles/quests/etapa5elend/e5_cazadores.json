@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "soulsweapons:lord_soul_day_stalker"
+    },
+    "title": "Day Stalker y Night Prowler",
+    "subtitle": "Jefes ocultos",
+    "description": [
+      "Los jefes más duros de Marium's. Sus almas dan las mejores legendarias."
+    ],
+    "groups": {
+      "Etapa 5 · El End": {
+        "position": [
+          200,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e5_dragon",
+    "e5_obsidilith"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Derrotamos al Day Stalker"
+    },
+    "t1": {
+      "type": "heracles:check",
+      "title": "Derrotamos al Night Prowler"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 40
+    }
+  }
+}

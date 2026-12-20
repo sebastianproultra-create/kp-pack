@@ -1,0 +1,8 @@
+name = "Enhanced-Celestials-fabric-1.20.1-5.0.3.3.jar"
+filename = "Enhanced-Celestials-fabric-1.20.1-5.0.3.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2rL16t1O/versions/XVlIRb4H/Enhanced-Celestials-fabric-1.20.1-5.0.3.3.jar"
+hash-format = "sha1"
+hash = "4be82588549b7001700dc3e329acaedcf72aeb2a"

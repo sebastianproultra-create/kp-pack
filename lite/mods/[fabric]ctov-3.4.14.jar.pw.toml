@@ -1,0 +1,8 @@
+name = "[fabric]ctov-3.4.14.jar"
+filename = "[fabric]ctov-3.4.14.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fgmhI8kH/versions/xaqkr8Ey/%5Bfabric%5Dctov-3.4.14.jar"
+hash-format = "sha1"
+hash = "398954d32ba01fe63e2ae8a49c5921089f7e3eb7"

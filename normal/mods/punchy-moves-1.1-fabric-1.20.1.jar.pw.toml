@@ -1,0 +1,8 @@
+name = "punchy-moves-1.1-fabric-1.20.1.jar"
+filename = "punchy-moves-1.1-fabric-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mzgtK8pY/versions/sXHgnm3R/punchy-moves-1.1-fabric-1.20.1.jar"
+hash-format = "sha1"
+hash = "461230a9fc457491aed0955cc3bc34221e79ed7e"

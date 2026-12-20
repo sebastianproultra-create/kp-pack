@@ -1,0 +1,8 @@
+name = "PuzzlesLib-v8.1.36-1.20.1-Fabric.jar"
+filename = "PuzzlesLib-v8.1.36-1.20.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QAGBst4M/versions/QSW0oJPl/PuzzlesLib-v8.1.36-1.20.1-Fabric.jar"
+hash-format = "sha1"
+hash = "0a256fa6230f6cc22b7291e6b224769628095f5f"

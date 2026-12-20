@@ -1,0 +1,26 @@
+// Armaduras de otros mods: por debajo de los sets de clase (botín de jefe ≈ E3 media; fabricables ≈ E2).
+(function () {
+  // id: [protección, dureza] por pieza
+  var JEFE = { helmet: [2, 1], chestplate: [6, 1], leggings: [4, 1], boots: [2, 1] }
+  var MESA = { helmet: [2, 0], chestplate: [5, 0], leggings: [3, 0], boots: [2, 0] }
+  var piezas = {}
+  var set = (base, tabla, solo) => (solo || Object.keys(tabla)).forEach(p => { piezas[base + '_' + p] = tabla[p] })
+  set('mebahelcreaturesdraugr:armor/ebony/ebony', JEFE)
+  set('soulsweapons:forlorn', JEFE)
+  set('soulsweapons:soul_ingot', JEFE)
+  set('deeperdarker:warden', JEFE)
+  set('aquamirae:terrible', MESA)
+  set('deeperdarker:resonarium', MESA)
+  set('aquamirae:three_bolt', JEFE, ['leggings', 'boots'])
+  set('aquamirae:abyssal', JEFE, ['leggings', 'boots'])
+  piezas['soulsweapons:chaos_helmet'] = [2, 1]
+  piezas['soulsweapons:withered_chest'] = [6, 1]
+  piezas['soulsweapons:enhanced_withered_chest'] = [6, 1]
+  piezas['tide:dragonfin_boots'] = [2, 1]
+  ItemEvents.modification(event => {
+    Object.keys(piezas).forEach(id => event.modify(id, item => {
+      item.armorProtection = piezas[id][0]
+      item.armorToughness = piezas[id][1]
+    }))
+  })
+})()

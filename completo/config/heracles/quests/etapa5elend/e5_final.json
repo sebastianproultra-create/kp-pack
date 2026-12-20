@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "mythicmetals:metallurgium_ingot"
+    },
+    "title": "Leyenda del KP",
+    "subtitle": "El final",
+    "description": [
+      "El Metallurgium es el metal más fuerte del pack.",
+      "Si llegaste aquí, terminaste la aventura."
+    ],
+    "groups": {
+      "Etapa 5 · El End": {
+        "position": [
+          400,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e5_cazadores",
+    "e5_celestium"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "mythicmetals:metallurgium_ingot",
+      "amount": 1,
+      "title": ""
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 50
+    },
+    "r1": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:elytra",
+        "count": 1
+      }
+    }
+  }
+}

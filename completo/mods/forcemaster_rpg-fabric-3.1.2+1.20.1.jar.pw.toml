@@ -1,0 +1,8 @@
+name = "forcemaster_rpg-fabric-3.1.2+1.20.1.jar"
+filename = "forcemaster_rpg-fabric-3.1.2+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/K3yHebFL/versions/SWxqPwyk/forcemaster_rpg-fabric-3.1.2%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "d7b90c15893a6b48830c9c513ee7a7878f7bd9aa"

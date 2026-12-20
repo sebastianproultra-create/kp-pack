@@ -1,0 +1,8 @@
+name = "letmedespawn-fabric-1.20.1-1.26.11.1.jar"
+filename = "letmedespawn-fabric-1.20.1-1.26.11.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vE2FN5qn/versions/hJ3xr3m1/letmedespawn-fabric-1.20.1-1.26.11.1.jar"
+hash-format = "sha1"
+hash = "7a58605a4d3400496cb841f7eb46150109b02aba"

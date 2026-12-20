@@ -1,0 +1,10 @@
+{
+  "spell_container": {
+    "access": "MAGIC",
+    "spell_ids": [
+      "more_rpg_classes:burstcrack",
+      "forcemaster_rpg:knuckle_arcane_overflow",
+      "more_rpg_classes:dragonclaw_melee"
+    ]
+  }
+}

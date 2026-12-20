@@ -1,0 +1,13 @@
+{
+ "id": "tiered:common_fishing_1",
+ "verifiers": [
+  {
+   "id": "minecraft:fishing_rod"
+  }
+ ],
+ "weight": 200,
+ "style": {
+  "color": "gray"
+ },
+ "attributes": []
+}

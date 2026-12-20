@@ -1,0 +1,8 @@
+name = "mebahel-creatures-draugr-3.0.27-fabric-1.20.1.jar"
+filename = "mebahel-creatures-draugr-3.0.27-fabric-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JGgAstX9/versions/lUB8tkAA/mebahel-creatures-draugr-3.0.27-fabric-1.20.1.jar"
+hash-format = "sha1"
+hash = "9b350ea3990300d8a8fdda83194cd1d19fd8bb71"

@@ -1,0 +1,8 @@
+name = "puffish_skills-0.19.2-1.20-fabric.jar"
+filename = "puffish_skills-0.19.2-1.20-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hqQqvaa4/versions/g3pzFlwX/puffish_skills-0.19.2-1.20-fabric.jar"
+hash-format = "sha1"
+hash = "b4acbdf0f688953649a54c82d43490fef09eba3f"

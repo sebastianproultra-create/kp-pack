@@ -1,0 +1,8 @@
+name = "Data_Anchor-fabric-1.20.1-1.0.0.24.jar"
+filename = "Data_Anchor-fabric-1.20.1-1.0.0.24.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z2XEADmE/versions/HCEAdHqr/Data_Anchor-fabric-1.20.1-1.0.0.24.jar"
+hash-format = "sha1"
+hash = "07ee94067de807104ccf92909d2874292304854b"

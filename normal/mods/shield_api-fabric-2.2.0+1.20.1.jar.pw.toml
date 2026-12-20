@@ -1,0 +1,8 @@
+name = "shield_api-fabric-2.2.0+1.20.1.jar"
+filename = "shield_api-fabric-2.2.0+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/y9clIFY4/versions/olD4crvG/shield_api-fabric-2.2.0%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "2c44cd4b0ea645995a5afe102e57e2d475d4f2de"

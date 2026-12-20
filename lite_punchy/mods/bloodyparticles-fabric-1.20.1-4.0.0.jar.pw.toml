@@ -1,0 +1,8 @@
+name = "bloodyparticles-fabric-1.20.1-4.0.0.jar"
+filename = "bloodyparticles-fabric-1.20.1-4.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PFeSWIUn/versions/rOOYX0Y4/bloodyparticles-fabric-1.20.1-4.0.0.jar"
+hash-format = "sha1"
+hash = "398c9a00aa8a450e30beaaea4f211ad08b62276f"

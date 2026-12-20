@@ -1,0 +1,25 @@
+{
+ "id": "tiered:uncommon_melee_4",
+ "verifiers": [
+  {
+   "tag": "c:swords"
+  }
+ ],
+ "weight": 140,
+ "style": {
+  "color": "dark_green"
+ },
+ "attributes": [
+  {
+   "type": "generic.luck",
+   "modifier": {
+    "name": "tiered:uncommon_melee_4",
+    "operation": "ADDITION",
+    "amount": 1
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  }
+ ]
+}

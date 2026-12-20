@@ -1,0 +1,8 @@
+name = "Platform-fabric-1.20.1-1.4.2.jar"
+filename = "Platform-fabric-1.20.1-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/i6fiqm5y/versions/vghFfekW/Platform-fabric-1.20.1-1.4.2.jar"
+hash-format = "sha1"
+hash = "511cb49eb2fa292d1b517f44217dd70e582d3203"

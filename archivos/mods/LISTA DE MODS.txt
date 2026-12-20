@@ -1,0 +1,307 @@
+MODS DE KP - de donde sale cada uno
+
+144 de 152 son EXACTAMENTE el archivo publicado en Modrinth (se comprobo por su huella sha1).
+Puedes descargarlos tu mismo del enlace y comparar.
+
+== De Modrinth ==
+Aquamirae-6.jar
+    https://modrinth.com/mod/aquamirae  (sha1 13feb2c346d372b3bec57f1ad2e151d87f65e5d6)
+AttributeFix-Fabric-1.20.1-21.0.5.jar
+    https://modrinth.com/mod/attributefix  (sha1 181c94abb434890b4d1422544b8e400b73b6f8c6)
+BOMD-1.7.5-1.20.1.jar
+    https://modrinth.com/mod/bosses-of-mass-destruction  (sha1 6312dfbbc64f5621a3f5169ff6c53f567baee56b)
+BadOptimizations-3.0.1-1.20.1.jar
+    https://modrinth.com/mod/badoptimizations  (sha1 959ca433a73c221422109a0dd02fd0a6ec75fd3a)
+Chunky-1.3.146.jar
+    https://modrinth.com/mod/chunky  (sha1 b5672d69dc2b210ab2165a27afc03a424fa2b46a)
+Clumps-fabric-1.20.1-12.0.0.4.jar
+    https://modrinth.com/mod/clumps  (sha1 a20cfe0b0ee0b897887f81c4919af9d220ba22e7)
+Corgilib-Fabric-1.20.1-4.0.3.6.jar
+    https://modrinth.com/mod/corgilib  (sha1 1f03910c63924db2e6df9d295d42c0f919a6a990)
+Data_Anchor-fabric-1.20.1-1.0.0.24.jar
+    https://modrinth.com/mod/data-anchor  (sha1 07ee94067de807104ccf92909d2874292304854b)
+DungeonsArise-1.20.1-2.1.57-fabric-release.jar
+    https://modrinth.com/mod/when-dungeons-arise  (sha1 d0af8c6c8c79ac2e14bcd8527725dd2004c65fe9)
+EnderZoology-v8.0.3-1.20.1-Fabric.jar
+    https://modrinth.com/mod/ender-zoology  (sha1 729e5c8c61c434b3f476a779c97889777b9b1402)
+Enhanced-Celestials-fabric-1.20.1-5.0.3.3.jar
+    https://modrinth.com/mod/enhanced-celestials  (sha1 4be82588549b7001700dc3e329acaedcf72aeb2a)
+FarmersDelight-1.20.1-2.5.8+refabricated.jar
+    https://modrinth.com/mod/farmers-delight-refabricated  (sha1 8538876a5a7628579e350dc06a371bcbf1f2b3fd)
+ForgeConfigAPIPort-v8.0.3-1.20.1-Fabric.jar
+    https://modrinth.com/mod/forge-config-api-port  (sha1 41f146d16a37f62e84e60cab226058d1a87f9cec)
+Heracles-fabric-1.20.1-1.1.13.jar
+    https://modrinth.com/mod/odyssey-quests  (sha1 9a9213acbbe2d10ed12087978653253f0a4754c6)
+IllagerInvasion-v8.0.7-1.20.1-Fabric.jar
+    https://modrinth.com/mod/illager-invasion  (sha1 e1df7999cd75bb05141b86c7c97e6a69ae84e8ae)
+ImmediatelyFast-Fabric-1.5.5+1.20.4.jar
+    https://modrinth.com/mod/immediatelyfast  (sha1 9f0110b60dc752ca093f2fc10a72d221b6dc8ac3)
+Incendium_1.20.x_v5.3.5.jar
+    https://modrinth.com/mod/incendium  (sha1 484556937b1b2dde2682144e7953e79bff717104)
+Jade-1.20-Fabric-11.13.3.jar
+    https://modrinth.com/mod/jade  (sha1 cf46f3ddc2a5b9751750671da26b48b20e93836b)
+MutantMonsters-v8.0.8-1.20.1-Fabric.jar
+    https://modrinth.com/mod/mutant-monsters  (sha1 c697d776ff761b98fa4da289502a173feda06cba)
+Nullscape_1.20.x_v1.2.8.jar
+    https://modrinth.com/mod/nullscape  (sha1 e4afd980e788f1861d8a8263bc700312667df977)
+Obscure-API-16.jar
+    https://modrinth.com/mod/obscure-api  (sha1 0272d0e5ddddd63a57b27130f3e317efb60ef509)
+Patchouli-1.20.1-84.1-FABRIC.jar
+    https://modrinth.com/mod/patchouli  (sha1 ac0b6b19b150fcb97dc037df26a298ab93f2cd90)
+Platform-fabric-1.20.1-1.4.2.jar
+    https://modrinth.com/mod/platform  (sha1 511cb49eb2fa292d1b517f44217dd70e582d3203)
+PuzzlesLib-v8.1.36-1.20.1-Fabric.jar
+    https://modrinth.com/mod/puzzles-lib  (sha1 0a256fa6230f6cc22b7291e6b224769628095f5f)
+SimplyTooltips-fabric-0.1.5-1.20.1.jar
+    https://modrinth.com/mod/simply-tooltips  (sha1 754b2989e11389f99a032b9031e28b90d8f63205)
+SmartBrainLib-fabric-1.20.1-1.15.jar
+    https://modrinth.com/mod/smartbrainlib  (sha1 8426b6718d52d69fb66a268de63c6e886f0d6d4c)
+Terralith_1.20.x_v2.5.4.jar
+    https://modrinth.com/mod/terralith  (sha1 79e1409b8db4ce86df9d6d6730f09c4bd8860a30)
+The_Graveyard_3.1_(FABRIC)_for_1.20.1.jar
+    https://modrinth.com/mod/the-graveyard-fabric  (sha1 a5cb5de7f0cb9931cae5526eb310e4c3017b7cfe)
+YungsApi-1.20-Fabric-4.0.6.jar
+    https://modrinth.com/mod/yungs-api  (sha1 8d39c739b534e7351e9fdabf045f171a4e45c98a)
+YungsBetterDungeons-1.20-Fabric-4.0.4.jar
+    https://modrinth.com/mod/yungs-better-dungeons  (sha1 cb4ea32fe75c9dbcd62f6f3d3f912c1b79ac697a)
+YungsBetterEndIsland-1.20-Fabric-2.0.6.jar
+    https://modrinth.com/mod/yungs-better-end-island  (sha1 169bc72b247240b79cad00751e2d5a2b7493a389)
+YungsBetterMineshafts-1.20-Fabric-4.0.4.jar
+    https://modrinth.com/mod/yungs-better-mineshafts  (sha1 dda3af404d6958f6fed882b8b4ae7827ac78944b)
+YungsBetterNetherFortresses-1.20-Fabric-2.0.6.jar
+    https://modrinth.com/mod/yungs-better-nether-fortresses  (sha1 837560db615bad870809e09436e943c4324301d1)
+[fabric]ctov-3.4.14.jar
+    https://modrinth.com/mod/ct-overhaul-village  (sha1 398954d32ba01fe63e2ae8a49c5921089f7e3eb7)
+alloy-forgery-2.1.2+1.20.jar
+    https://modrinth.com/mod/alloy-forgery  (sha1 2a5b1cdd7dacaba4012c0a3d116d726302f62dca)
+almanac-fabric-1.20.1-1.26.11.1.jar
+    https://modrinth.com/mod/almanac  (sha1 bec2ff989d20f48fb343f7096e038fd21183e22c)
+archers-fabric-3.1.4+1.20.1.jar
+    https://modrinth.com/mod/archers  (sha1 c060c15998e0348d30fb1f991d6ac8b8b70674eb)
+archers_expansion-fabric-3.0.0+1.20.1.jar
+    https://modrinth.com/mod/archers-expansion  (sha1 803ce2af290dac6addf4ffa51d65b58f91cdb59f)
+architectury-9.2.14-fabric.jar
+    https://modrinth.com/mod/architectury-api  (sha1 4fa65e32dbf63a871a30fe8ec6fbff9a4b8d007d)
+armor_model_api-fabric-1.0.0+1.20.1.jar
+    https://modrinth.com/mod/armor-model-api  (sha1 29b81076f83852e7a162845cbbad0250f27ffffc)
+armory-fabric-1.5.3+1.20.1.jar
+    https://modrinth.com/mod/armory-rpg-series  (sha1 e83ca3a9d463400ef25dc625ff99378e1686644e)
+arsenal-fabric-1.5.1+1.20.1.jar
+    https://modrinth.com/mod/arsenal-rpg-series  (sha1 c0dbf4c07e466caa3312aa75c0d3b9b8d48c99e0)
+autotag-2.0.2+1.20.jar
+    https://modrinth.com/mod/autotag  (sha1 78183b1e5513c6b6d8bf5477b0cda9d8f86268c4)
+azurelib-fabric-1.20.1-3.2.14.jar
+    https://modrinth.com/mod/azurelib  (sha1 36ce1d41232f5f8731dc677d45e511c8497dcbe6)
+azurelibarmor-fabric-1.20.1-2.0.14.jar
+    https://modrinth.com/mod/azurelib-armor  (sha1 df49117310e310999c5508a36acbf15e7d1319bf)
+balm-fabric-1.20.1-7.3.44.jar
+    https://modrinth.com/mod/balm  (sha1 a35c3b59dd0fe3251fb2d9d618e85e6aa3787bc5)
+bards_rpg-fabric-3.0.2+1.20.1.jar
+    https://modrinth.com/mod/bard-more-rpg-classes  (sha1 3bbeb3327ba63ffc7dc00bc9f7f00af92bc7c768)
+berserker_rpg-fabric-3.1.3+1.20.1.jar
+    https://modrinth.com/mod/berserker-rpg-class  (sha1 e0e91a24e21a9309b3cac3f50e6559fdd5c239fb)
+bettercombat-fabric-1.9.0+1.20.1.jar
+    https://modrinth.com/mod/better-combat  (sha1 5a86bc3e543c764411bd20c56d1a33d7d73de26d)
+bloodyparticles-fabric-1.20.1-4.0.0.jar
+    https://modrinth.com/mod/bloodyparticlesmod  (sha1 398c9a00aa8a450e30beaaea4f211ad08b62276f)
+boss_checklist-fabric-5.2.0-1.20.1.jar
+    https://modrinth.com/mod/boss-checklist  (sha1 c7ad466afd14d3000f2c7f00795b42f4b3129e4d)
+cardinal-components-api-5.2.3.jar
+    https://modrinth.com/mod/cardinal-components-api  (sha1 d0d687d8fc3f367bf696fa0059bccdf0591c51f4)
+cloth-config-11.1.136-fabric.jar
+    https://modrinth.com/mod/cloth-config  (sha1 d5fe84a0cc9ed5c7290a76ba570e1f8716afecab)
+combatroll-fabric-1.3.3+1.20.1.jar
+    https://modrinth.com/mod/combat-roll  (sha1 7711c08770aa5d15f215093b6884c473350e2e1f)
+critical_strike-fabric-1.0.4.jar
+    https://modrinth.com/mod/critical-strike  (sha1 504b3b2da864fb5037ffae2d751bbf38d3dd2bdb)
+crittersandcompanions-fabric-1.20.1-2.7.2.jar
+    https://modrinth.com/mod/critters-and-companions  (sha1 59d67212e8fa8dae7631ac49325747bcd4ee7eec)
+deeperdarker-fabric-1.20-1.3.3-plus-b.jar
+    https://modrinth.com/mod/deeperdarker  (sha1 3d98e4434b357edb898967ab6f0b6f1a47c26671)
+dungeons-and-taverns-3.0.3.f.jar
+    https://modrinth.com/mod/dungeons-and-taverns  (sha1 b1b86b4615d078fb592e9f067c94f9f97c6e2f25)
+dynamic-fps-3.11.4+minecraft-1.20.0-fabric.jar
+    https://modrinth.com/mod/dynamic-fps  (sha1 38196ee5bcfb3605f9bb9e52a45916b250216313)
+edf-remastered-4.3.jar
+    https://modrinth.com/mod/edf-remastered  (sha1 80d348c609b4ee11092f15a3208903bded47c56b)
+elemental_wizards_rpg-fabric-3.1.1+1.20.1.jar
+    https://modrinth.com/mod/elemental-wizards-rpg  (sha1 5fc307b785a1a4d7ba8ad2537a9c16fadec684f1)
+emi-1.1.24+1.20.1+fabric.jar
+    https://modrinth.com/mod/emi  (sha1 fe02a2fa876cf7a651db39af12d3d2c02d0ae397)
+enhancedblockentities-0.9+1.20.jar
+    https://modrinth.com/mod/ebe  (sha1 61cfe50f69f8ef9e3640c0269ef158870f5b0410)
+entity_model_features-3.3.15-1.20.1-fabric.jar
+    https://modrinth.com/mod/entity-model-features  (sha1 0533d429e4ac447903e636f20835843b0caadbfa)
+entity_texture_features-7.2.8-1.20.1-fabric.jar
+    https://modrinth.com/mod/entitytexturefeatures  (sha1 83449793856bfd3dd4f656418c046af51fcea2b5)
+entityculling-fabric-1.12.2-mc1.20.1.jar
+    https://modrinth.com/mod/entityculling  (sha1 6c8f57ac4666f8fca5ee332ef7ca7a6e530ff7f0)
+fabric-api-0.92.13+1.20.1.jar
+    https://modrinth.com/mod/fabric-api  (sha1 075a98bb7ad393f2965f10a129302074e1d61074)
+fabric-end-remastered-5.2.4.jar
+    https://modrinth.com/mod/endrem  (sha1 815834a73e893f6520ea2d12e6b1e3397a1b65b2)
+fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar
+    https://modrinth.com/mod/fabric-language-kotlin  (sha1 0f6486d270a42d8004139b593fee2367756a3b2b)
+ferritecore-6.0.1-fabric.jar
+    https://modrinth.com/mod/ferrite-core  (sha1 8fa3b84fc5860dbc30fdf8cced02af68dffcf3fa)
+forcemaster_rpg-fabric-3.1.2+1.20.1.jar
+    https://modrinth.com/mod/forcemaster-rpg-class  (sha1 d7b90c15893a6b48830c9c513ee7a7878f7bd9aa)
+fzzy_config-0.7.7+1.20.1.jar
+    https://modrinth.com/mod/fzzy-config  (sha1 1e2aa73a64385b5696b177f846ba26abb5b1f2e7)
+gauntlets-1.0.0.jar
+    https://modrinth.com/mod/gauntlets  (sha1 697a7b5761052b8e5fd92c644fe44f1a2c5fbf18)
+geckolib-fabric-1.20.1-4.8.6.jar
+    https://modrinth.com/mod/geckolib  (sha1 71a2e848724d8445d60cced5439e40155ce6d23b)
+graves-3.0.3+1.20.1.jar
+    https://modrinth.com/mod/universal-graves  (sha1 d0bb93a9ad7a3c41ce3bc46e5f2eed8741b7b598)
+guardvillagers-2.0.9-1.20.1.jar
+    https://modrinth.com/mod/guard-villagers-fabricquilt  (sha1 f9088c020f2f4bd928080f73dde981086bfdae1c)
+heraclesbutton-1.0.0.jar
+    https://modrinth.com/mod/heracles-button  (sha1 cd73cbdb3cc9ec34165665002fed90293d79a71e)
+illager_siege_weapons-1.0.0-fabric-1.20.1.jar
+    https://modrinth.com/mod/illager-siege-weapons  (sha1 707696b5863b8f980c84c822f39d619911b0eae4)
+improvedmobs-1.20.1-1.13.7-fabric.jar
+    https://modrinth.com/mod/improved-mobs  (sha1 82c17bc9950755cc948ef5d3bbbbaa35c37c6915)
+indium-1.0.36+mc1.20.1.jar
+    https://modrinth.com/mod/indium  (sha1 d824614e7a173d273167969f427702f51846aca7)
+iris-1.7.6+mc1.20.1.jar
+    https://modrinth.com/mod/iris  (sha1 880c0b9ce38bb4997645793407c1801df83f4233)
+jewelry-fabric-2.4.0+1.20.1.jar
+    https://modrinth.com/mod/jewelry  (sha1 c97d5e196f1b2376a2ce1e680f133fe85fa7f393)
+krypton-0.2.3.jar
+    https://modrinth.com/mod/krypton  (sha1 4d499819effd8afe811e5d93952fcc46765a00df)
+kubejs-fabric-2001.6.5-build.26.jar
+    https://modrinth.com/mod/kubejs  (sha1 08d70c86bb9501eeaf936722784c09de18f0e32f)
+letmedespawn-fabric-1.20.1-1.26.11.1.jar
+    https://modrinth.com/mod/lmd  (sha1 7a58605a4d3400496cb841f7eb46150109b02aba)
+libz-1.0.3.jar
+    https://modrinth.com/mod/libz  (sha1 bdd66120c88a66de9c1ec997404ad5121b3f2f7f)
+lithium-fabric-mc1.20.1-0.11.4.jar
+    https://modrinth.com/mod/lithium  (sha1 048227ed60a3005cf9fa55880dfe0cf20b0ba680)
+lithostitched-fabric-1.20.1-1.4.12.jar
+    https://modrinth.com/mod/lithostitched  (sha1 ed928326ea68db000a191d57e1e177044362aaac)
+lootjs-fabric-1.20.1-2.13.1.jar
+    https://modrinth.com/mod/lootjs  (sha1 d917c89ddeccaec8b5b2e0046524917bbdc324d9)
+mcdw-9.1.0.jar
+    https://modrinth.com/mod/mcdw  (sha1 31d7bebe2c7e76b66919ef84267493c4bb1f66b4)
+mebahel-creatures-draugr-3.0.27-fabric-1.20.1.jar
+    https://modrinth.com/mod/mebahels-creatures-draugr  (sha1 9b350ea3990300d8a8fdda83194cd1d19fd8bb71)
+mebahel-elder-scrolls-core-1.4.6-fabric-1.20.1.jar
+    https://modrinth.com/mod/mebahels-elder-scrolls-core  (sha1 c7cc7cbba6f0fd22e55b1cadefe828b169a84c17)
+mebahels-api-1.2.2-fabric-1.20.1.jar
+    https://modrinth.com/mod/mebahels-api  (sha1 8a32283d331a796d2e4b43300eb94b3d1baa06b4)
+memoryleakfix-fabric-1.17+-1.1.5.jar
+    https://modrinth.com/mod/memoryleakfix  (sha1 784bbbe9c64ac9d3d4ad19786c02291e607fcf4e)
+mobs_of_mythology-fabric-3.0.0.jar
+    https://modrinth.com/mod/mobs-of-mythology  (sha1 40a350dc9704fa93423186df9d6a98b793eeeeb9)
+modernfix-fabric-5.25.2+mc1.20.1.jar
+    https://modrinth.com/mod/modernfix  (sha1 be03b9eb570c1e9df7593e68623f0fecbd039460)
+more_rpg_library-fabric-2.7.3+1.20.1.jar
+    https://modrinth.com/mod/more-rpg-library  (sha1 6ce3ac4831a36e5f07d97577af764f899727179e)
+moreculling-1.20.1-0.24.6.jar
+    https://modrinth.com/mod/moreculling  (sha1 c99e1ede1b0a6b90467078a8abdd6259c83d77f4)
+morejs-fabric-1.20.1-0.10.1.jar
+    https://modrinth.com/mod/morejs  (sha1 40bc270199071f6176bd4d3fb5b5553638070332)
+mrpgc_skill_tree-fabric-1.3.0+1.20.1.jar
+    https://modrinth.com/mod/more-rpg-classes-skill-tree  (sha1 5b9eb536c96bb71d1ae29b88ca8f791f0339bca2)
+mythicmetals-0.19.12+1.20.1.jar
+    https://modrinth.com/mod/mythicmetals  (sha1 b363e67089da9ebd7cc611a1d2a805e716656f32)
+naturalist-2.0.9-fabric-1.20.1.jar
+    https://modrinth.com/mod/naturalist  (sha1 a8f0286c04c3f68246b3deadc47e9be214c5bbd1)
+noisium-fabric-2.3.0+mc1.20-1.20.1.jar
+    https://modrinth.com/mod/noisium  (sha1 be85535cf1efe82bd8c41bcf851becaad498a598)
+owo-lib-0.11.2+1.20.jar
+    https://modrinth.com/mod/owo-lib  (sha1 be88938ca5df78271e64bc9f85c3575754f33e2a)
+paladins-fabric-3.1.3+1.20.1.jar
+    https://modrinth.com/mod/paladins-and-priests  (sha1 09c6db2e578252474ef99fd94b7e28271af32042)
+particle_core-0.3.3+1.20.1.jar
+    https://modrinth.com/mod/particle-core  (sha1 d4ae5e3b9583106782e2bb009ff3d426f381f493)
+player-animation-lib-fabric-1.0.2-rc1+1.20.jar
+    https://modrinth.com/mod/playeranimator  (sha1 9182c38bcf614d0ed7091b15f7e099a7f2fb3617)
+puffish_skills-0.19.2-1.20-fabric.jar
+    https://modrinth.com/mod/skills  (sha1 b4acbdf0f688953649a54c82d43490fef09eba3f)
+punchy-3.2c-fabric-1.20.1.jar
+    https://modrinth.com/mod/punchy-fpa  (sha1 01de14f06ca533ce6c5ba32c337d04ef0b2704e8)
+punchy-moves-1.1-fabric-1.20.1.jar
+    https://modrinth.com/mod/punchymoves  (sha1 461230a9fc457491aed0955cc3bc34221e79ed7e)
+ranged_weapon_api-fabric-2.3.4+1.20.1.jar
+    https://modrinth.com/mod/ranged-weapon-api  (sha1 4d746baec038cc9bd445877232e16136678e3a1f)
+reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar
+    https://modrinth.com/mod/reeses-sodium-options  (sha1 206f1b01b99ac3df99ddd84ed96b466a8700412d)
+relics-fabric-1.4.0+1.20.1.jar
+    https://modrinth.com/mod/relics-rpg  (sha1 e6aa23bf7d0faa84abab7f7e55a482aaf7d9e0a6)
+resourcefulconfig-fabric-1.20.1-2.1.3.jar
+    https://modrinth.com/mod/resourceful-config  (sha1 d351fd7247c8adc0fe41d6b3a04bf869fdf4ddbc)
+resourcefullib-fabric-1.20.1-2.1.29.jar
+    https://modrinth.com/mod/resourceful-lib  (sha1 e1d85a3100c2f3683a65dca20518e3914d82b0f0)
+rhino-fabric-2001.2.3-build.10.jar
+    https://modrinth.com/mod/rhino  (sha1 a1fd74cf31c0bf959803870c1ac3d918ae66fc1e)
+rogues-fabric-3.1.3+1.20.1.jar
+    https://modrinth.com/mod/rogues-and-warriors  (sha1 4d6ae1502ec3ce9cf8488f4440f08fdd1ab32915)
+rottencreatures-fabric-1.20.1-1.1.0.jar
+    https://modrinth.com/mod/rottencreatures  (sha1 9b56ba6a17b25fe57244bf4d8728486703e33b6a)
+rpgdifficulty-1.3.16.jar
+    https://modrinth.com/mod/rpgdifficulty  (sha1 553f65b2633c133a8a91053809d9b0caf28123fd)
+runes-fabric-1.3.2+1.20.1.jar
+    https://modrinth.com/mod/runes  (sha1 272e257c7aca5d7854567a839d7020fddadbd566)
+shield_api-fabric-2.2.0+1.20.1.jar
+    https://modrinth.com/mod/shield-api  (sha1 2c44cd4b0ea645995a5afe102e57e2d475d4f2de)
+skill_tree-fabric-1.6.2+1.20.1.jar
+    https://modrinth.com/mod/skill-tree  (sha1 c4fad1a82321eda4f8e5aa70c1dcb9fb839fcce7)
+sodium-extra-0.5.9+mc1.20.1.jar
+    https://modrinth.com/mod/sodium-extra  (sha1 0f97ec3f395b223848a63573b1a46cbecf97f19f)
+sodium-fabric-0.5.13+mc1.20.1.jar
+    https://modrinth.com/mod/sodium  (sha1 bcdbf37d9494e405cba210d7a80ed58e756297b5)
+soulslike-weaponry-1.4.10-1.20.1-fabric.jar
+    https://modrinth.com/mod/mariums-soulslike-weaponry  (sha1 b5ade1d1183d031872fcb0954667841ec0e1bdf7)
+spark-1.10.53-fabric.jar
+    https://modrinth.com/mod/spark  (sha1 252de323db10d2b49ef74f8e7a6a5c72929be140)
+spell_engine-fabric-1.10.10+1.20.1.jar
+    https://modrinth.com/mod/spell-engine  (sha1 87d409f6e3ce8b44fd55b07b78e1833c4345f616)
+spell_power-fabric-1.6.1+1.20.1.jar
+    https://modrinth.com/mod/spell-power  (sha1 f4d9c6504b87ab7fb376a6e21f744edd01e685c9)
+starlight-1.1.2+fabric.dbc156f.jar
+    https://modrinth.com/mod/starlight  (sha1 a03102cab439cbab5a1d7d72cd7c2b4976ddd421)
+structure_layout_optimizer-fabric-1.0.12.jar
+    https://modrinth.com/mod/structure-layout-optimizer  (sha1 dfea8dc548316a9cf61bbf87401c8ff01e1d629a)
+structure_pool_api-fabric-1.2.1+1.20.1.jar
+    https://modrinth.com/mod/structure-pool-api  (sha1 9f778bd3dec18cdb62e4041d2cadf3bc515e8d96)
+takesapillage-1.1.0-1.20.1-fabric.jar
+    https://modrinth.com/mod/it-takes-a-pillage  (sha1 c8e9d951d02eda412e2b1a0364bc7f51f8e7c4f3)
+tenshilib-1.20.1-1.7.6-fabric.jar
+    https://modrinth.com/mod/tenshilib  (sha1 e8d7b01169ac6fe9b1c87152aeb5bb17505725a1)
+tide-fabric-1.20.1-2.1.1.jar
+    https://modrinth.com/mod/tide  (sha1 9d61e4ca6be7f9e2d192d6d65134d521ec6430e4)
+tiered-1.3.3.jar
+    https://modrinth.com/mod/tieredz  (sha1 57bd2de3b230c501ca6538832f9ca1ce5d2f5375)
+travelersbackpack-fabric-1.20.1-9.1.56.jar
+    https://modrinth.com/mod/travelersbackpack  (sha1 df14cc4a7ef920478c286f4e9fa6c270aa75b71f)
+trinkets-3.7.2.jar
+    https://modrinth.com/mod/trinkets  (sha1 d58cc8759587f03f320f188972ca66baa788d008)
+voicechat-fabric-1.20.1-2.6.22.jar
+    https://modrinth.com/mod/simple-voice-chat  (sha1 389d1b23340cb3ef547b021cfd6378b1bb1bd22a)
+waystones-fabric-1.20.1-14.1.21.jar
+    https://modrinth.com/mod/waystones  (sha1 67c5264f0d728185099ace963a08a25bbc946097)
+witcher-class-mod-fabric-3.1.5+1.20.1.jar
+    https://modrinth.com/mod/witcher-rpg-class  (sha1 fd782ac6d283748a11f6ba745e886de7a0267716)
+wizards-fabric-3.1.3+1.20.1.jar
+    https://modrinth.com/mod/wizards  (sha1 65566705989ccd8055d12a71ade7cba857b11668)
+xaerominimap-fabric-1.20.1-26.6.0.jar
+    https://modrinth.com/mod/xaeros-minimap  (sha1 6f51d266bac01f03d8d3a36d3a68c68cb6313ce8)
+xaeroworldmap-fabric-1.20.1-1.47.0.jar
+    https://modrinth.com/mod/xaeros-world-map  (sha1 eab3fd66485e245c824de40657877c41df5d247d)
+yet_another_config_lib_v3-3.6.6+1.20.1-fabric.jar
+    https://modrinth.com/mod/yacl  (sha1 dc5ac6c6c4d1e48e8e520b9a41b41e704e82cf55)
+
+== No estan en Modrinth ==
+framework, refurbished_furniture y simplyswords: versiones de CurseForge.
+kp-diario, kp_ajustes, kp_dano, kp_hada y kp_visual: hechos para KP (el codigo fuente se puede pedir).
+
+framework-fabric-1.20.1-0.8.0.jar  (sha1 e7e5ef024c2e8f9cdbae960a31de972f405d47e7)
+kp-diario.jar  (sha1 2c1851d408c9ab2dc387f66428a82ca248e9882f)
+kp_ajustes.jar  (sha1 ae8bc736d55426b899a187b981feacc59cad3a53)
+kp_dano-1.0.0.jar  (sha1 983e02b8b96d81bc89bda3cc14e59edf7f6f1c31)
+kp_hada-1.0.0.jar  (sha1 5eb32f462e6112209bf6acdc02aa298c28a50a1f)
+kp_visual-1.0.0.jar  (sha1 3aa5946d45d3af74f1e3b53d2cbb5285f2bece57)
+refurbished_furniture-fabric-1.20.1-1.0.20.jar  (sha1 b16d2dbca7e831051ed15d5e510d310f11ce31e1)
+simplyswords-fabric-1.70.2-1.20.1.jar  (sha1 6f0d0cbab0bca248181b76021a2a8546d53f96c6)

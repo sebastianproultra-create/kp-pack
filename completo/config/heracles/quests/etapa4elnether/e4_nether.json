@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:obsidian"
+    },
+    "title": "Al Nether",
+    "subtitle": "Empieza lo serio",
+    "description": [
+      "En el Nether está el netherite y los metales más fuertes:",
+      "Oricalco, Adamantita y Star Platinum se forjan sobre equipo de diamante",
+      "con una plantilla de mejora de netherite."
+    ],
+    "groups": {
+      "Etapa 4 · El Nether": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e3_warden"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:changed_dimension",
+      "to": "minecraft:the_nether",
+      "title": "Entra al Nether"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 5
+    }
+  }
+}

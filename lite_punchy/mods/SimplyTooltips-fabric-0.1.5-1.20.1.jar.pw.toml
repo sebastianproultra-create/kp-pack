@@ -1,0 +1,8 @@
+name = "SimplyTooltips-fabric-0.1.5-1.20.1.jar"
+filename = "SimplyTooltips-fabric-0.1.5-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6avVoBVB/versions/MAwQRftH/SimplyTooltips-fabric-0.1.5-1.20.1.jar"
+hash-format = "sha1"
+hash = "754b2989e11389f99a032b9031e28b90d8f63205"

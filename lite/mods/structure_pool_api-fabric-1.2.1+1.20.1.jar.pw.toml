@@ -1,0 +1,8 @@
+name = "structure_pool_api-fabric-1.2.1+1.20.1.jar"
+filename = "structure_pool_api-fabric-1.2.1+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LrYZi08Q/versions/y5a2WAp4/structure_pool_api-fabric-1.2.1%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "9f778bd3dec18cdb62e4041d2cadf3bc515e8d96"

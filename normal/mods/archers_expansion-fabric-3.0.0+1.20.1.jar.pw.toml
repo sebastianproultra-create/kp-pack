@@ -1,0 +1,8 @@
+name = "archers_expansion-fabric-3.0.0+1.20.1.jar"
+filename = "archers_expansion-fabric-3.0.0+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1BHIIm4m/versions/cOu9IDem/archers_expansion-fabric-3.0.0%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "803ce2af290dac6addf4ffa51d65b58f91cdb59f"

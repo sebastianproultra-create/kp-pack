@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:mossy_cobblestone"
+    },
+    "title": "Mazmorras",
+    "subtitle": "YUNG y When Dungeons Arise",
+    "description": [
+      "Las mazmorras tienen cofres con botín propio para cada jugador (Lootr):",
+      "nadie te roba el cofre."
+    ],
+    "groups": {
+      "Etapa 2 · Profundidades": {
+        "position": [
+          100,
+          -45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e2_diamante"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Exploramos una mazmorra"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 5
+    }
+  }
+}

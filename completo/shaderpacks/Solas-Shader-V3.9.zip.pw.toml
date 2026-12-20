@@ -1,0 +1,8 @@
+name = "Solas-Shader-V3.9.zip"
+filename = "Solas-Shader-V3.9.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EpQFjzrQ/versions/IsqhVpb8/Solas%20Shader%20V3.9.zip"
+hash-format = "sha1"
+hash = "7130b2ef691aa90f117231ba9ab01e7f6fca6fab"

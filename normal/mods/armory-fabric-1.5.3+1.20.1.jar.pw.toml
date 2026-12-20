@@ -1,0 +1,8 @@
+name = "armory-fabric-1.5.3+1.20.1.jar"
+filename = "armory-fabric-1.5.3+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PJvJUdGw/versions/FZPu9JBM/armory-fabric-1.5.3%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "e83ca3a9d463400ef25dc625ff99378e1686644e"

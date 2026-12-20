@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "soulsweapons:lord_soul_rose"
+    },
+    "title": "Returning Knight",
+    "subtitle": "Jefe de Marium's",
+    "description": [
+      "Un caballero que vuelve una y otra vez. Suelta un Alma de Señor:",
+      "con ella se fabrican armas legendarias."
+    ],
+    "groups": {
+      "Etapa 2 · Profundidades": {
+        "position": [
+          200,
+          45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e2_mythril"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Derrotamos al Returning Knight"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 10
+    },
+    "r1": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:golden_apple",
+        "count": 2
+      }
+    }
+  }
+}

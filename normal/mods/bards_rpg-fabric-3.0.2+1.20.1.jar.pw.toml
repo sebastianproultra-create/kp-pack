@@ -1,0 +1,8 @@
+name = "bards_rpg-fabric-3.0.2+1.20.1.jar"
+filename = "bards_rpg-fabric-3.0.2+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kL7Bjgmw/versions/vGL7d4eM/bards_rpg-fabric-3.0.2%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "3bbeb3327ba63ffc7dc00bc9f7f00af92bc7c768"

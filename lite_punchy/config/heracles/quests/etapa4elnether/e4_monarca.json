@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "soulsweapons:lord_soul_purple"
+    },
+    "title": "Monarch of Chaos",
+    "subtitle": "Jefe de Marium's",
+    "description": [
+      "Magia del caos y cráneos explosivos. Separaos para no caer todos juntos."
+    ],
+    "groups": {
+      "Etapa 4 · El Nether": {
+        "position": [
+          200,
+          45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e4_guantelete"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Derrotamos al Monarch of Chaos"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 20
+    }
+  }
+}

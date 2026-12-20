@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "soulsweapons:lord_soul_dark"
+    },
+    "title": "Decaying King",
+    "subtitle": "Jefe de Marium's",
+    "description": [
+      "Un rey corrompido. Su alma da armas legendarias de nivel 1."
+    ],
+    "groups": {
+      "Etapa 4 · El Nether": {
+        "position": [
+          200,
+          -45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e4_netherite"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Derrotamos al Decaying King"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 20
+    }
+  }
+}

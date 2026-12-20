@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "bosses_of_mass_destruction:blazing_eye"
+    },
+    "title": "Nether Gauntlet",
+    "subtitle": "Jefe del Nether",
+    "description": [
+      "Un puño gigante con láser y escudos, en su arena del Nether."
+    ],
+    "groups": {
+      "Etapa 4 · El Nether": {
+        "position": [
+          100,
+          45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e4_nether"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:structure",
+      "structures": "bosses_of_mass_destruction:gauntlet_arena",
+      "title": "Encuentra la arena"
+    },
+    "t1": {
+      "type": "heracles:check",
+      "title": "Derrotamos al Gauntlet"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 20
+    },
+    "r1": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:netherite_scrap",
+        "count": 2
+      }
+    }
+  }
+}

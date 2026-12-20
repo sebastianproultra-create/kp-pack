@@ -1,0 +1,190 @@
+{
+  "effects": {
+    "bards_rpg:ballad": {
+      "attributes": [
+        {
+          "attribute": "spell_power:generic",
+          "value": 0.025,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.025,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "ranged_weapon:damage",
+          "value": 0.025,
+          "operation": "MULTIPLY_BASE"
+        }
+      ]
+    },
+    "bards_rpg:troubadours_minuet": {
+      "attributes": [
+        {
+          "attribute": "spell_engine:damage_taken",
+          "value": -0.03,
+          "operation": "MULTIPLY_BASE"
+        }
+      ]
+    },
+    "bards_rpg:wanderers_minuet": {
+      "attributes": [
+        {
+          "attribute": "spell_power:critical_chance",
+          "value": 0.02,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "critical_strike:chance",
+          "value": 0.02,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "spell_power:critical_damage",
+          "value": 0.04,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "critical_strike:damage",
+          "value": 0.04,
+          "operation": "MULTIPLY_BASE"
+        }
+      ]
+    },
+    "bards_rpg:armys_paeon": {
+      "attributes": []
+    },
+    "bards_rpg:armys_motivation": {
+      "attributes": []
+    },
+    "bards_rpg:natures_minne": {
+      "attributes": [
+        {
+          "attribute": "spell_engine:healing_taken",
+          "value": 0.03,
+          "operation": "MULTIPLY_BASE"
+        }
+      ]
+    },
+    "bards_rpg:song_of_celerity": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.03,
+          "operation": "MULTIPLY_BASE"
+        }
+      ]
+    },
+    "bards_rpg:crescendo": {
+      "attributes": [
+        {
+          "attribute": "spell_engine:damage_taken",
+          "value": 0.05,
+          "operation": "MULTIPLY_BASE"
+        }
+      ]
+    },
+    "bards_rpg:vicious_mockery": {
+      "attributes": [
+        {
+          "attribute": "spell_power:generic",
+          "value": -0.05,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": -0.05,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "ranged_weapon:damage",
+          "value": -0.05,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "spell_engine:damage_taken",
+          "value": 0.05,
+          "operation": "MULTIPLY_BASE"
+        }
+      ]
+    },
+    "bards_rpg:wardens_paean_harmful": {
+      "attributes": []
+    },
+    "bards_rpg:wardens_paean_beneficial": {
+      "attributes": []
+    },
+    "bards_rpg:astral_shots": {
+      "attributes": [
+        {
+          "attribute": "ranged_weapon:haste",
+          "value": -0.2,
+          "operation": "MULTIPLY_TOTAL"
+        }
+      ]
+    },
+    "bards_rpg:hymn_of_the_golden_light": {
+      "attributes": []
+    },
+    "bards_rpg:song_of_the_turning_sky": {
+      "attributes": [
+        {
+          "attribute": "spell_engine:damage_taken",
+          "value": -0.02,
+          "operation": "MULTIPLY_BASE"
+        }
+      ]
+    },
+    "bards_rpg:discordant_note": {
+      "attributes": [
+        {
+          "attribute": "spell_power:generic",
+          "value": -0.02,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": -0.02,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "ranged_weapon:damage",
+          "value": -0.02,
+          "operation": "MULTIPLY_BASE"
+        }
+      ]
+    },
+    "bards_rpg:canticle_of_the_tides": {
+      "attributes": []
+    },
+    "bards_rpg:tale_of_the_dragonslayer": {
+      "attributes": [
+        {
+          "attribute": "spell_power:generic",
+          "value": 0.01,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.01,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "ranged_weapon:damage",
+          "value": 0.01,
+          "operation": "MULTIPLY_BASE"
+        }
+      ]
+    },
+    "bards_rpg:eclipse_mantle": {
+      "attributes": [
+        {
+          "attribute": "spell_engine:evasion_chance",
+          "value": 0.15,
+          "operation": "MULTIPLY_BASE"
+        }
+      ]
+    }
+  }
+}

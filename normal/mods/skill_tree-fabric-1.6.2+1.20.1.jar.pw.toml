@@ -1,0 +1,8 @@
+name = "skill_tree-fabric-1.6.2+1.20.1.jar"
+filename = "skill_tree-fabric-1.6.2+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PjDhruSC/versions/vCRVWQMa/skill_tree-fabric-1.6.2%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "c4fad1a82321eda4f8e5aa70c1dcb9fb839fcce7"

@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "mythicmetals:mythril_ingot"
+    },
+    "title": "Metales profundos",
+    "subtitle": "Mythril y compañía",
+    "description": [
+      "En lo profundo salen Mythril, Kyber, Carmot y otros metales.",
+      "Sus armaduras rinden al nivel del diamante."
+    ],
+    "groups": {
+      "Etapa 2 · Profundidades": {
+        "position": [
+          100,
+          45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e2_diamante"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "mythicmetals:mythril_ingot",
+      "amount": 4,
+      "title": ""
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 5
+    }
+  }
+}

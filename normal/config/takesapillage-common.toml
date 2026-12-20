@@ -1,0 +1,19 @@
+# It Takes a Pillage settings
+
+# Replace iron golems summoned by villagers or generated in villages with clay golems
+replace_iron_golems = true
+
+# Chance, from 0.0 to 1.0, that such an iron golem becomes a clay golem, for each difficulty
+peaceful_replacement_rate = 0.0
+easy_replacement_rate = 0.2
+normal_replacement_rate = 0.5
+hard_replacement_rate = 1.0
+
+# Drinking milk also removes Bad Omen
+milk_removes_bad_omen = false
+
+# Bands of illagers may besiege villages at night
+pillage_sieges = true
+
+# Warbands of the mod's illagers, led by mounted legioners, patrol like pillager patrols
+warband_patrols = true

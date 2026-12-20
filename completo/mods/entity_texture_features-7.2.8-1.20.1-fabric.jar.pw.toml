@@ -1,0 +1,8 @@
+name = "entity_texture_features-7.2.8-1.20.1-fabric.jar"
+filename = "entity_texture_features-7.2.8-1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/Iv3z9nkZ/entity_texture_features-7.2.8-1.20.1-fabric.jar"
+hash-format = "sha1"
+hash = "83449793856bfd3dd4f656418c046af51fcea2b5"

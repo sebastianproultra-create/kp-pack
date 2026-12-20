@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:dragon_head"
+    },
+    "title": "Ender Dragon",
+    "subtitle": "El clásico",
+    "description": [
+      "Su aliento hace falta para el Metallurgium."
+    ],
+    "groups": {
+      "Etapa 5 · El End": {
+        "position": [
+          100,
+          -45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e5_end"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Derrotamos al dragón"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 30
+    }
+  }
+}

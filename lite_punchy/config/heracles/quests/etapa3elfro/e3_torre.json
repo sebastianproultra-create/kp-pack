@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:blue_ice"
+    },
+    "title": "La torre helada",
+    "subtitle": "Biomas fríos",
+    "description": [
+      "En los biomas nevados se alza la torre del Night Lich."
+    ],
+    "groups": {
+      "Etapa 3 · El Frío": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e2_flor",
+    "e2_caballero"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:structure",
+      "structures": "bosses_of_mass_destruction:lich_tower",
+      "title": "Encuentra la torre"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 5
+    }
+  }
+}

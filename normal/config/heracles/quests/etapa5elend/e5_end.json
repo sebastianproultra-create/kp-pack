@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:ender_eye"
+    },
+    "title": "El End",
+    "subtitle": "La última etapa",
+    "description": [
+      "Celestium y Metallurgium, las legendarias de nivel 2 y 3 y los últimos jefes."
+    ],
+    "groups": {
+      "Etapa 5 · El End": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e4_hallowed",
+    "e4_wither"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:changed_dimension",
+      "to": "minecraft:the_end",
+      "title": "Entra al End"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 10
+    }
+  }
+}

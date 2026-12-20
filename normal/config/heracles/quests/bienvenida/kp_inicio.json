@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:writable_book"
+    },
+    "title": "Bienvenido al KP",
+    "subtitle": "Lee esto primero",
+    "description": [
+      "Una aventura medieval estilo Souls en 5 etapas:",
+      "1 Supervivencia · 2 Profundidades · 3 El Frío · 4 El Nether · 5 El End.",
+      "",
+      "Cada etapa tiene jefes que la cierran. Nadie te obliga a seguir el orden,",
+      "pero los monstruos se vuelven más fuertes cuanto más profundo vayas.",
+      "",
+      "Este libro se abre con el botón del inventario."
+    ],
+    "groups": {
+      "Bienvenida": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Entendido"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bread",
+        "count": 16
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+name = "Drodis_Villagers_2.8.zip"
+filename = "Drodis_Villagers_2.8.zip"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sebastianproultra-create/kp-pack/main/archivos/resourcepacks/Drodis_Villagers_2.8.zip"
+hash-format = "sha1"
+hash = "9f4caa20f6e36e122cb87fdf7498bc65b2880ac1"

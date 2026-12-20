@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:enchanting_table"
+    },
+    "title": "Hechizos y runas",
+    "subtitle": "Para magos, sacerdotes y paladines",
+    "description": [
+      "Los hechizos salen de tu arma (bastón, varita, mandoble...).",
+      "En la Mesa de Vinculación de Hechizos puedes aprender más.",
+      "",
+      "Muchos hechizos gastan runas: se fabrican en el Altar de Runas."
+    ],
+    "groups": {
+      "Bienvenida": {
+        "position": [
+          100,
+          45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "kp_inicio"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "spell_engine:spell_binding",
+      "amount": 1,
+      "title": "Fabrica una Mesa de Vinculación"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "runes:arcane_stone",
+        "count": 16
+      }
+    }
+  }
+}

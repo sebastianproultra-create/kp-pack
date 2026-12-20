@@ -1,0 +1,8 @@
+name = "witcher-class-mod-fabric-3.1.5+1.20.1.jar"
+filename = "witcher-class-mod-fabric-3.1.5+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4eW1c7Gj/versions/yhPAjKN2/witcher-class-mod-fabric-3.1.5%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "fd782ac6d283748a11f6ba745e886de7a0267716"

@@ -1,0 +1,7 @@
+{
+ "kp:common_spell.label": "Common",
+ "kp:uncommon_spell.label": "Uncommon",
+ "kp:rare_spell.label": "Rare",
+ "kp:epic_spell.label": "Epic",
+ "kp:legendary_spell.label": "Legendary"
+}

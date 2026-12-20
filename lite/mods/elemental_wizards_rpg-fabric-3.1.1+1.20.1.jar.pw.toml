@@ -1,0 +1,8 @@
+name = "elemental_wizards_rpg-fabric-3.1.1+1.20.1.jar"
+filename = "elemental_wizards_rpg-fabric-3.1.1+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PeZ4h4i0/versions/4co1Q1sM/elemental_wizards_rpg-fabric-3.1.1%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "5fc307b785a1a4d7ba8ad2537a9c16fadec684f1"

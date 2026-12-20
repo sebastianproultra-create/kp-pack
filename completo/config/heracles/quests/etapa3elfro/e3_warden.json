@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:sculk_shrieker"
+    },
+    "title": "Ciudad Antigua",
+    "subtitle": "El Warden",
+    "description": [
+      "Las Ciudades Antiguas guardan joyas únicas. El Warden es opcional,",
+      "pero vencerlo en grupo es una buena prueba antes del Nether."
+    ],
+    "groups": {
+      "Etapa 3 · El Frío": {
+        "position": [
+          200,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e3_lich",
+    "e3_icono"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check",
+      "title": "Exploramos una Ciudad Antigua"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 10
+    }
+  }
+}

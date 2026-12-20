@@ -1,0 +1,8 @@
+name = "AttributeFix-Fabric-1.20.1-21.0.5.jar"
+filename = "AttributeFix-Fabric-1.20.1-21.0.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lOOpEntO/versions/9PvB3nqH/AttributeFix-Fabric-1.20.1-21.0.5.jar"
+hash-format = "sha1"
+hash = "181c94abb434890b4d1422544b8e400b73b6f8c6"

@@ -1,0 +1,1269 @@
+{
+  "weapons": {},
+  "armor_sets": {
+    "astral_robe": {
+      "armor_toughness": 1.0,
+      "knockback_resistance": 0.0,
+      "head": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:arcane",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 5,
+        "attributes": [
+          {
+            "attribute": "spell_power:arcane",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 12.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 3,
+        "attributes": [
+          {
+            "attribute": "spell_power:arcane",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:arcane",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    },
+    "scarlet_robe": {
+      "armor_toughness": 1.0,
+      "knockback_resistance": 0.0,
+      "head": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:fire",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 5,
+        "attributes": [
+          {
+            "attribute": "spell_power:fire",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 12.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 3,
+        "attributes": [
+          {
+            "attribute": "spell_power:fire",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:fire",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    },
+    "glacier_robe": {
+      "armor_toughness": 1.0,
+      "knockback_resistance": 0.0,
+      "head": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:frost",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_damage",
+            "value": 0.08,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 5,
+        "attributes": [
+          {
+            "attribute": "spell_power:frost",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_damage",
+            "value": 0.08,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 12.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 3,
+        "attributes": [
+          {
+            "attribute": "spell_power:frost",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_damage",
+            "value": 0.08,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:frost",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_damage",
+            "value": 0.08,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    },
+    "avatar_robe": {
+      "armor_toughness": 1.0,
+      "knockback_resistance": 0.0,
+      "head": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:healing",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 5,
+        "attributes": [
+          {
+            "attribute": "spell_power:healing",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 12.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 3,
+        "attributes": [
+          {
+            "attribute": "spell_power:healing",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:healing",
+            "value": 0.35,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    },
+    "justicar_armor": {
+      "armor_toughness": 2.5,
+      "knockback_resistance": 0.1,
+      "head": {
+        "armor": 3,
+        "attributes": [
+          {
+            "attribute": "spell_power:healing",
+            "value": 1.5,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 9,
+        "attributes": [
+          {
+            "attribute": "spell_power:healing",
+            "value": 1.5,
+            "operation": "ADDITION"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 8.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 7,
+        "attributes": [
+          {
+            "attribute": "spell_power:healing",
+            "value": 1.5,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 3,
+        "attributes": [
+          {
+            "attribute": "spell_power:healing",
+            "value": 1.5,
+            "operation": "ADDITION"
+          }
+        ]
+      }
+    },
+    "destroyer_armor": {
+      "armor_toughness": 2.5,
+      "knockback_resistance": 0.1,
+      "head": {
+        "armor": 3,
+        "attributes": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 9,
+        "attributes": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 8.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 7,
+        "attributes": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 3,
+        "attributes": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    },
+    "deathmantle_armor": {
+      "armor_toughness": 1.5,
+      "knockback_resistance": 0.0,
+      "head": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_engine:evasion_chance",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 7,
+        "attributes": [
+          {
+            "attribute": "spell_engine:evasion_chance",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 10.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 5,
+        "attributes": [
+          {
+            "attribute": "spell_engine:evasion_chance",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_engine:evasion_chance",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    },
+    "strider_armor": {
+      "armor_toughness": 1.5,
+      "knockback_resistance": 0.0,
+      "head": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "ranged_weapon:damage",
+            "value": 0.1,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "ranged_weapon:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 7,
+        "attributes": [
+          {
+            "attribute": "ranged_weapon:damage",
+            "value": 0.1,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "ranged_weapon:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 10.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 5,
+        "attributes": [
+          {
+            "attribute": "ranged_weapon:damage",
+            "value": 0.1,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "ranged_weapon:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "ranged_weapon:damage",
+            "value": 0.1,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "ranged_weapon:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    },
+    "tempest_robe": {
+      "armor_toughness": 1.5,
+      "knockback_resistance": 0.0,
+      "head": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:arcane",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_damage",
+            "value": 0.08,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 6,
+        "attributes": [
+          {
+            "attribute": "spell_power:arcane",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_damage",
+            "value": 0.08,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 14.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 4,
+        "attributes": [
+          {
+            "attribute": "spell_power:arcane",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_damage",
+            "value": 0.08,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:arcane",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_damage",
+            "value": 0.08,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    },
+    "smouldering_robe": {
+      "armor_toughness": 1.5,
+      "knockback_resistance": 0.0,
+      "head": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:fire",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 6,
+        "attributes": [
+          {
+            "attribute": "spell_power:fire",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 14.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 4,
+        "attributes": [
+          {
+            "attribute": "spell_power:fire",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:fire",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    },
+    "rimeweave_robe": {
+      "armor_toughness": 1.5,
+      "knockback_resistance": 0.0,
+      "head": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:frost",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_damage",
+            "value": 0.08,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 6,
+        "attributes": [
+          {
+            "attribute": "spell_power:frost",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_damage",
+            "value": 0.08,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 14.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 4,
+        "attributes": [
+          {
+            "attribute": "spell_power:frost",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_damage",
+            "value": 0.08,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:frost",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_damage",
+            "value": 0.08,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    },
+    "absolution_robe": {
+      "armor_toughness": 1.5,
+      "knockback_resistance": 0.0,
+      "head": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:healing",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 6,
+        "attributes": [
+          {
+            "attribute": "spell_power:healing",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 14.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 4,
+        "attributes": [
+          {
+            "attribute": "spell_power:healing",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 2,
+        "attributes": [
+          {
+            "attribute": "spell_power:healing",
+            "value": 0.4,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:critical_chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    },
+    "lightbringer_armor": {
+      "armor_toughness": 3.0,
+      "knockback_resistance": 0.1,
+      "head": {
+        "armor": 4,
+        "attributes": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:healing",
+            "value": 1.75,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 9,
+        "attributes": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:healing",
+            "value": 1.75,
+            "operation": "ADDITION"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 10.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 7,
+        "attributes": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:healing",
+            "value": 1.75,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 4,
+        "attributes": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "spell_power:healing",
+            "value": 1.75,
+            "operation": "ADDITION"
+          }
+        ]
+      }
+    },
+    "onslaught_armor": {
+      "armor_toughness": 3.0,
+      "knockback_resistance": 0.1,
+      "head": {
+        "armor": 4,
+        "attributes": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.039,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 9,
+        "attributes": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.039,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 10.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 7,
+        "attributes": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.039,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 4,
+        "attributes": [
+          {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.039,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:damage",
+            "value": 0.06,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    },
+    "slayer_armor": {
+      "armor_toughness": 2.0,
+      "knockback_resistance": 0.0,
+      "head": {
+        "armor": 3,
+        "attributes": [
+          {
+            "attribute": "spell_engine:evasion_chance",
+            "value": 0.065,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:damage",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 7,
+        "attributes": [
+          {
+            "attribute": "spell_engine:evasion_chance",
+            "value": 0.065,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:damage",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 12.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 5,
+        "attributes": [
+          {
+            "attribute": "spell_engine:evasion_chance",
+            "value": 0.065,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:damage",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 3,
+        "attributes": [
+          {
+            "attribute": "spell_engine:evasion_chance",
+            "value": 0.065,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:damage",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    },
+    "riftstalker_armor": {
+      "armor_toughness": 2.0,
+      "knockback_resistance": 0.0,
+      "head": {
+        "armor": 3,
+        "attributes": [
+          {
+            "attribute": "ranged_weapon:damage",
+            "value": 0.13,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "ranged_weapon:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "chest": {
+        "armor": 7,
+        "attributes": [
+          {
+            "attribute": "ranged_weapon:damage",
+            "value": 0.13,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "ranged_weapon:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "minecraft:generic.max_health",
+            "value": 12.0,
+            "operation": "ADDITION"
+          }
+        ]
+      },
+      "legs": {
+        "armor": 5,
+        "attributes": [
+          {
+            "attribute": "ranged_weapon:damage",
+            "value": 0.13,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "ranged_weapon:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      },
+      "feet": {
+        "armor": 3,
+        "attributes": [
+          {
+            "attribute": "ranged_weapon:damage",
+            "value": 0.13,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "critical_strike:chance",
+            "value": 0.03,
+            "operation": "MULTIPLY_BASE"
+          },
+          {
+            "attribute": "ranged_weapon:haste",
+            "value": 0.05,
+            "operation": "MULTIPLY_BASE"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+name = "moreculling-1.20.1-0.24.6.jar"
+filename = "moreculling-1.20.1-0.24.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/51shyZVL/versions/MI90wAbW/moreculling-1.20.1-0.24.6.jar"
+hash-format = "sha1"
+hash = "c99e1ede1b0a6b90467078a8abdd6259c83d77f4"

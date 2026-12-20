@@ -1,0 +1,8 @@
+name = "Vividity_1.20.zip"
+filename = "Vividity_1.20.zip"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sebastianproultra-create/kp-pack/main/archivos/resourcepacks/Vividity_1.20.zip"
+hash-format = "sha1"
+hash = "425bc2572321f709858abf3850139314b0d155a7"

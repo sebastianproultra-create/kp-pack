@@ -1,0 +1,8 @@
+name = "lootjs-fabric-1.20.1-2.13.1.jar"
+filename = "lootjs-fabric-1.20.1-2.13.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fJFETWDN/versions/gff58ox9/lootjs-fabric-1.20.1-2.13.1.jar"
+hash-format = "sha1"
+hash = "d917c89ddeccaec8b5b2e0046524917bbdc324d9"

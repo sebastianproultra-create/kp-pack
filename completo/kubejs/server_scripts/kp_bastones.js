@@ -1,0 +1,15 @@
+// Generado por kp-ajustes/bastones.py.
+ServerEvents.recipes(event => {
+  event.remove({ id: 'wizards:staff_arcane' })
+  event.shapeless('wizards:staff_arcane', ["minecraft:amethyst_shard", "minecraft:ender_pearl", "minecraft:stick", "minecraft:amethyst_shard", "minecraft:gold_ingot", "kubejs:esencia_mazmorra"]).id('kp:arma/wizards_staff_arcane')
+  event.remove({ id: 'wizards:staff_fire' })
+  event.shapeless('wizards:staff_fire', ["minecraft:nether_brick", "minecraft:blaze_powder", "minecraft:stick", "minecraft:nether_brick", "minecraft:gold_ingot", "kubejs:esencia_mazmorra"]).id('kp:arma/wizards_staff_fire')
+  event.remove({ id: 'wizards:staff_frost' })
+  event.shapeless('wizards:staff_frost', ["minecraft:snowball", "minecraft:prismarine_crystals", "minecraft:stick", "minecraft:snowball", "minecraft:iron_ingot", "kubejs:esencia_mazmorra"]).id('kp:arma/wizards_staff_frost')
+  event.remove({ id: 'elemental_wizards_rpg:staff_aqua' })
+  event.shapeless('elemental_wizards_rpg:staff_aqua', ["#more_rpg_classes:coral_plants", "minecraft:prismarine_crystals", "minecraft:gold_ingot", "#more_rpg_classes:coral_plants", "minecraft:prismarine_crystals", "kubejs:esencia_mazmorra"]).id('kp:arma/elemental_wizards_rpg_staff_aqua')
+  event.remove({ id: 'elemental_wizards_rpg:staff_terra' })
+  event.shapeless('elemental_wizards_rpg:staff_terra', ["minecraft:obsidian", "minecraft:diamond", "minecraft:gold_ingot", "minecraft:obsidian", "minecraft:diamond", "kubejs:esencia_mazmorra"]).id('kp:arma/elemental_wizards_rpg_staff_terra')
+  event.remove({ id: 'elemental_wizards_rpg:staff_wind' })
+  event.shapeless('elemental_wizards_rpg:staff_wind', ["minecraft:feather", "minecraft:phantom_membrane", "minecraft:gold_ingot", "minecraft:feather", "minecraft:phantom_membrane", "kubejs:esencia_mazmorra"]).id('kp:arma/elemental_wizards_rpg_staff_wind')
+})

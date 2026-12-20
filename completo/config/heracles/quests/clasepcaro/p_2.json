@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "rogues:assassin_armor_chest"
+    },
+    "title": "Etapa 2: el asesino",
+    "subtitle": "Defensa 12",
+    "description": [
+      "Daga de diamante + armadura Assassin.",
+      "En la etapa 3 suma joyas de Jewelry."
+    ],
+    "groups": {
+      "Clase · Pícaro": {
+        "position": [
+          200,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "p_1"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "rogues:diamond_dagger",
+      "amount": 1,
+      "title": ""
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "rogues:assassin_armor_chest",
+      "amount": 1,
+      "title": "Pechera Assassin"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 10
+    }
+  }
+}

@@ -1,0 +1,8 @@
+name = "mythicmetals-0.19.12+1.20.1.jar"
+filename = "mythicmetals-0.19.12+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bAWzYNRd/versions/qdgcAVPf/mythicmetals-0.19.12%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "b363e67089da9ebd7cc611a1d2a805e716656f32"

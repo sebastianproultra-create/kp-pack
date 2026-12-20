@@ -1,0 +1,8 @@
+name = "illager_siege_weapons-1.0.0-fabric-1.20.1.jar"
+filename = "illager_siege_weapons-1.0.0-fabric-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/48wSZ5DR/versions/FnayU041/illager_siege_weapons-1.0.0%20fabric%201.20.1.jar"
+hash-format = "sha1"
+hash = "707696b5863b8f980c84c822f39d619911b0eae4"

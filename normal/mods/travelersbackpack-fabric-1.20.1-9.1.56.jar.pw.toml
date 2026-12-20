@@ -1,0 +1,8 @@
+name = "travelersbackpack-fabric-1.20.1-9.1.56.jar"
+filename = "travelersbackpack-fabric-1.20.1-9.1.56.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rlloIFEV/versions/pVY90LdR/travelersbackpack-fabric-1.20.1-9.1.56.jar"
+hash-format = "sha1"
+hash = "df14cc4a7ef920478c286f4e9fa6c270aa75b71f"

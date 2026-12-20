@@ -1,0 +1,8 @@
+name = "heraclesbutton-1.0.0.jar"
+filename = "heraclesbutton-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HibJK04a/versions/9fHNJX8w/heraclesbutton-1.0.0.jar"
+hash-format = "sha1"
+hash = "cd73cbdb3cc9ec34165665002fed90293d79a71e"

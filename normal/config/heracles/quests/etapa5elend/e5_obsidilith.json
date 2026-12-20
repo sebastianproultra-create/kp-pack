@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "bosses_of_mass_destruction:obsidian_heart"
+    },
+    "title": "Obsidilith",
+    "subtitle": "Jefe del End",
+    "description": [
+      "Un monolito con fases y pilares. Guarda distancia cuando brille."
+    ],
+    "groups": {
+      "Etapa 5 · El End": {
+        "position": [
+          100,
+          45
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true
+  },
+  "dependencies": [
+    "e5_end"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:structure",
+      "structures": "bosses_of_mass_destruction:obsidilith_arena",
+      "title": "Encuentra su arena"
+    },
+    "t1": {
+      "type": "heracles:check",
+      "title": "Derrotamos a Obsidilith"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "amount": 30
+    }
+  }
+}

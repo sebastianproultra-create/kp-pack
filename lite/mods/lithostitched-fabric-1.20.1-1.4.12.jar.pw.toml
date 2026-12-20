@@ -1,0 +1,8 @@
+name = "lithostitched-fabric-1.20.1-1.4.12.jar"
+filename = "lithostitched-fabric-1.20.1-1.4.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XaDC71GB/versions/f9bClSa7/lithostitched-fabric-1.20.1-1.4.12.jar"
+hash-format = "sha1"
+hash = "ed928326ea68db000a191d57e1e177044362aaac"

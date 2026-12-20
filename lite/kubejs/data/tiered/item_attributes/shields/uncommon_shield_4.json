@@ -1,0 +1,26 @@
+{
+ "id": "tiered:uncommon_shield_4",
+ "verifiers": [
+  {
+   "tag": "c:shields"
+  }
+ ],
+ "weight": 140,
+ "style": {
+  "color": "dark_green"
+ },
+ "attributes": [
+  {
+   "type": "generic.movement_speed",
+   "modifier": {
+    "name": "tiered:uncommon_shield_4",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.03
+   },
+   "optional_equipment_slots": [
+    "MAINHAND",
+    "OFFHAND"
+   ]
+  }
+ ]
+}

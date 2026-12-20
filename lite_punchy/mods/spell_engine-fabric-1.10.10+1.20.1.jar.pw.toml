@@ -1,0 +1,8 @@
+name = "spell_engine-fabric-1.10.10+1.20.1.jar"
+filename = "spell_engine-fabric-1.10.10+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XvoWJaA2/versions/mvZvOSVL/spell_engine-fabric-1.10.10%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "87d409f6e3ce8b44fd55b07b78e1833c4345f616"

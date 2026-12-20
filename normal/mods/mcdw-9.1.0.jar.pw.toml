@@ -1,0 +1,8 @@
+name = "mcdw-9.1.0.jar"
+filename = "mcdw-9.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FZmGDE43/versions/3Y12MMoI/mcdw-9.1.0.jar"
+hash-format = "sha1"
+hash = "31d7bebe2c7e76b66919ef84267493c4bb1f66b4"

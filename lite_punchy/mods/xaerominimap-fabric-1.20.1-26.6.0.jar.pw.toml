@@ -1,0 +1,8 @@
+name = "xaerominimap-fabric-1.20.1-26.6.0.jar"
+filename = "xaerominimap-fabric-1.20.1-26.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1bokaNcj/versions/PTqhBV8t/xaerominimap-fabric-1.20.1-26.6.0.jar"
+hash-format = "sha1"
+hash = "6f51d266bac01f03d8d3a36d3a68c68cb6313ce8"

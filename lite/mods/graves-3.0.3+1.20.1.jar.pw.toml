@@ -1,0 +1,8 @@
+name = "graves-3.0.3+1.20.1.jar"
+filename = "graves-3.0.3+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yn9u3ypm/versions/66RxRZcI/graves-3.0.3%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "d0bb93a9ad7a3c41ce3bc46e5f2eed8741b7b598"

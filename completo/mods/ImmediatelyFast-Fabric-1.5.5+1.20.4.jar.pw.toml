@@ -1,0 +1,8 @@
+name = "ImmediatelyFast-Fabric-1.5.5+1.20.4.jar"
+filename = "ImmediatelyFast-Fabric-1.5.5+1.20.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5ZwdcRci/versions/iwYUrQJO/ImmediatelyFast-Fabric-1.5.5%2B1.20.4.jar"
+hash-format = "sha1"
+hash = "9f0110b60dc752ca093f2fc10a72d221b6dc8ac3"

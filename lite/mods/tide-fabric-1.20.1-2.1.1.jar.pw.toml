@@ -1,0 +1,8 @@
+name = "tide-fabric-1.20.1-2.1.1.jar"
+filename = "tide-fabric-1.20.1-2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/die1AF7i/versions/lQbQQEUL/tide-fabric-1.20.1-2.1.1.jar"
+hash-format = "sha1"
+hash = "9d61e4ca6be7f9e2d192d6d65134d521ec6430e4"
