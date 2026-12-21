@@ -1523,7 +1523,7 @@
   "shield_parry_min_cooldown": 10.0,
   "shield_parry_cooldown": 40.0,
   "shield_parry_reduced_cooldown_per_level": 4.0,
-  "shield_parry_frames": 3.0,
+  "shield_parry_frames": 6.0,
   "shield_parry_bonus_frames_per_level": 0.4,
   "shield_parry_max_animation_frames": 10.0,
   "chungus_tonic_can_change_entities": true,

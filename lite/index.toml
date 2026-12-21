@@ -286,7 +286,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "8a643ef3864c0004fb0d4fe081c20bf337bbd8270cf417e95f742d9d6e7e93e7"
+hash = "54de677c5f3f6ea1f57be80b24e406a805604bcc4b22f53450f3ebb13ae9eb6a"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -510,7 +510,7 @@ hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
 
 [[files]]
 file = "config/indium-renderer.properties"
-hash = "7a1d441f30b1da04186a748c0e9f6d619eaeab43ae340406b768c8a9f4e4cdf4"
+hash = "88b4a62f730c7e97bfeb70592dd1f9267bb71753399d9b017ed20f1849e66cbd"
 
 [[files]]
 file = "config/iris.properties"
@@ -802,11 +802,11 @@ hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
 
 [[files]]
 file = "config/naturalist-client.properties"
-hash = "64eeee508cf323029aa11777b2326ed348e00885cfc2417d86fd4d3fb8470359"
+hash = "d1de4394d0bd9f345e204ce46c733d58557f787874a64bb5af57f06cc3653088"
 
 [[files]]
 file = "config/naturalist-server.properties"
-hash = "326ceec0637f10d1b4393956e88c888693f48f79d19048437224eba8ea631d1c"
+hash = "1b9fd7eb93c8f85beb795c0d8c77f2cae599c548f43fc9e05be405baaabcebc7"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -1014,7 +1014,7 @@ hash = "91980d01f6499e7503ef307ecb8dac49a1fd086282f4c18873e5d6cb7586861f"
 
 [[files]]
 file = "config/soulsweapons/soulsweapons.json"
-hash = "81d9f60f787decc54364bd13599dda2340238240003fd343b43e2f85a261b8af"
+hash = "0b28870500334235a91c6e97dc15a942b06a92c1633feabf9477449dad6b2818"
 
 [[files]]
 file = "config/soulsweapons/soulsweapons_boss_config.json"
@@ -1142,7 +1142,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "51ae2b8284a807489dda69ba2a5878ba17e8fca0aff38676e98931d06e5fd7fe"
+hash = "8b119d94273299335a6f6ae21e6dc5b2012357a883940dab6f22607be1d1f196"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -4246,7 +4246,7 @@ metafile = true
 
 [[files]]
 file = "mods/kp_dano-1.0.0.jar.pw.toml"
-hash = "721cf655f1a10067a0e479dc6eb48f3c3b591eef6cc1e4560c8622692682f132"
+hash = "e207d9325b259543a9e23304cb31aa95dd75b719d2eda50cf8f87d6d64a85337"
 metafile = true
 
 [[files]]
@@ -4256,7 +4256,7 @@ metafile = true
 
 [[files]]
 file = "mods/kp_visual-1.0.0.jar.pw.toml"
-hash = "592e5004df461499393115b035662a0a98b686e946e09b21286dde325b9e335e"
+hash = "6991f1b5b80d05fd81a158565c161c983bd6e6440193a05d80a701fad02d6ff0"
 metafile = true
 
 [[files]]
