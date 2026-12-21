@@ -693,6 +693,17 @@
         "value": 2048
       }
     },
+    "myths_of_the_sea:water_speed": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 100,
+        "value": 100
+      }
+    },
     "tiered:generic.range_attack_damage": {
       "enabled": false,
       "min": {

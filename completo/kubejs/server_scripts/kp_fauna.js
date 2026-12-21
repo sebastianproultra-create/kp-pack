@@ -29,7 +29,9 @@ function mobsDe(ms, cat) {
 // Cuenta lo mismo que repoblarCerca pone (categoría CREATURE), no solo Animal: el escorpión de jungla de Naturalist
 // es CREATURE pero no Animal, así que no contaba y llegaron a juntarse ~200 alrededor de un jugador quieto.
 function animalesCerca(l, p) {
-  var caja = new FCaja(p.x - FAUNA_RADIO, p.y - 48, p.z - FAUNA_RADIO, p.x + FAUNA_RADIO, p.y + 48, p.z + FAUNA_RADIO)
+  // Columna entera: con ±48 de alto, un jugador en una cueva o en lo alto de un monte no veía a los animales de la
+  // superficie, contaba 0 y añadía grupos cada minuto (se juntaron ~500 alrededor de una base, 2026-12-20).
+  var caja = new FCaja(p.x - FAUNA_RADIO, -64, p.z - FAUNA_RADIO, p.x + FAUNA_RADIO, 320, p.z + FAUNA_RADIO)
   return l.getEntitiesOfClass(FMob, caja, e => e.getBbWidth() >= FAUNA_ANCHO && esCriatura(String(e.getType()))).size()
 }
 

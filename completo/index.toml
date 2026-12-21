@@ -70,7 +70,7 @@ hash = "12b3071568133a3a77573428594a24be0e0eb8157b40b5e5638888f7e4a08b22"
 
 [[files]]
 file = "config/attributefix.json"
-hash = "011b6ea58e36cc104bc84b4a9ed8520391a785d78d577e27aa2e35a4b3a22262"
+hash = "532fc53c0e4ab6e9a278e37654d7ca7d2c9c58e0424db09ec4ac2827a6d90074"
 
 [[files]]
 file = "config/azurelib.json"
@@ -278,7 +278,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "28d2e2ea1ee00f77d58529943d8bb34513593bc32fe093f079dcc9c32ce57302"
+hash = "df629897b36ab689e245064f56fee5c813e226d6896aee2295ade9d49dfccb39"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -502,11 +502,11 @@ hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
 
 [[files]]
 file = "config/indium-renderer.properties"
-hash = "0eb10012855b460fad6f5abcf9ee8021f53ca5c659bea4819fa1633ea41f2c2a"
+hash = "d3d3b452026a6676626a80dff4ec8b1a88b64ed8ff8338d2583a810173f1d9b8"
 
 [[files]]
 file = "config/iris.properties"
-hash = "d2605f6277b75f90ffe017098431feb1cb2d12ec02a5befe7ccb12bbee4bb8c4"
+hash = "2a6e3a654b0c87d918db7e597164109982f0c8f0ab9e114bbfd4b104ace15d18"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -786,11 +786,11 @@ hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
 
 [[files]]
 file = "config/naturalist-client.properties"
-hash = "8a09715b676d59d1f3b585b4f5bdf647932f0a08455c417fc0894157ee6573b1"
+hash = "2981a7732b842266e561589e9a6b89ba3439dae7aff901ad516d0a72db4c1f68"
 
 [[files]]
 file = "config/naturalist-server.properties"
-hash = "5205aa63220705a4e649508ed03223c4ab8e6b889ac5cbdc3c6cbfa14a54bdac"
+hash = "03549ccdcc221853550704a781dd9537f11be64230dfa5eb57699122c57b98fb"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -3618,7 +3618,7 @@ hash = "540706b074a9c6a89b13215086e0d6edd0751e99c19f36d87835ea9f89b93c73"
 
 [[files]]
 file = "kubejs/server_scripts/kp_fauna.js"
-hash = "2f7d59a079e3c96c9a77acd500ae2bdd7fae93b7b324f9e03dee78f3647bfac9"
+hash = "562883703c085e191694d2ad5e887e96a49f24cc584874d72fef73cceadf1f33"
 
 [[files]]
 file = "kubejs/server_scripts/kp_grupo.js"
