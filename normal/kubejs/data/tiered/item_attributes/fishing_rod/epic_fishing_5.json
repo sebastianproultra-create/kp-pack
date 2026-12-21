@@ -1,0 +1,38 @@
+{
+ "id": "tiered:epic_fishing_5",
+ "verifiers": [
+  {
+   "id": "minecraft:fishing_rod"
+  }
+ ],
+ "weight": 10,
+ "style": {
+  "color": "dark_purple"
+ },
+ "attributes": [
+  {
+   "type": "generic.luck",
+   "modifier": {
+    "name": "tiered:epic_fishing_5",
+    "operation": "ADDITION",
+    "amount": 1.5
+   },
+   "optional_equipment_slots": [
+    "MAINHAND",
+    "OFFHAND"
+   ]
+  },
+  {
+   "type": "tiered:generic.durable",
+   "modifier": {
+    "name": "tiered:epic_fishing_5",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.1
+   },
+   "optional_equipment_slots": [
+    "MAINHAND",
+    "OFFHAND"
+   ]
+  }
+ ]
+}

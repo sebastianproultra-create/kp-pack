@@ -5,17 +5,28 @@
    "tag": "c:swords"
   }
  ],
- "weight": 4,
+ "weight": 10,
  "style": {
   "color": "dark_purple"
  },
  "attributes": [
   {
+   "type": "generic.attack_damage",
+   "modifier": {
+    "name": "tiered:epic_melee_3",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.12
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  },
+  {
    "type": "tiered:generic.crit_chance",
    "modifier": {
     "name": "tiered:epic_melee_3",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.1
+    "amount": 0.06
    },
    "optional_equipment_slots": [
     "MAINHAND"
@@ -26,18 +37,7 @@
    "modifier": {
     "name": "tiered:epic_melee_3",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.2
-   },
-   "optional_equipment_slots": [
-    "MAINHAND"
-   ]
-  },
-  {
-   "type": "generic.luck",
-   "modifier": {
-    "name": "tiered:epic_melee_3",
-    "operation": "ADDITION",
-    "amount": 1
+    "amount": 0.1
    },
    "optional_equipment_slots": [
     "MAINHAND"

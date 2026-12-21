@@ -5,17 +5,17 @@
    "tag": "c:swords"
   }
  ],
- "weight": 140,
+ "weight": 390,
  "style": {
   "color": "dark_green"
  },
  "attributes": [
   {
-   "type": "generic.luck",
+   "type": "generic.attack_damage",
    "modifier": {
     "name": "tiered:uncommon_melee_4",
-    "operation": "ADDITION",
-    "amount": 1
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.03
    },
    "optional_equipment_slots": [
     "MAINHAND"

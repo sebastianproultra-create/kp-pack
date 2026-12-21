@@ -1,0 +1,25 @@
+{
+ "id": "kp:uncommon_spell_4",
+ "verifiers": [
+  {
+   "tag": "kp:armas_hechizo"
+  }
+ ],
+ "weight": 390,
+ "style": {
+  "color": "dark_green"
+ },
+ "attributes": [
+  {
+   "type": "spell_power:haste",
+   "modifier": {
+    "name": "kp:uncommon_spell_4",
+    "operation": "MULTIPLY_BASE",
+    "amount": 0.04
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  }
+ ]
+}

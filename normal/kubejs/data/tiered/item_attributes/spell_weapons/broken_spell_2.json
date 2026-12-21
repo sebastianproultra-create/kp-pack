@@ -5,28 +5,28 @@
    "tag": "kp:armas_hechizo"
   }
  ],
- "weight": 10,
+ "weight": 168,
  "style": {
   "color": "dark_red"
  },
  "attributes": [
   {
-   "type": "tiered:generic.durable",
+   "type": "spell_power:haste",
    "modifier": {
     "name": "kp:broken_spell_2",
-    "operation": "MULTIPLY_TOTAL",
-    "amount": -0.1
+    "operation": "MULTIPLY_BASE",
+    "amount": -0.05
    },
    "optional_equipment_slots": [
     "MAINHAND"
    ]
   },
   {
-   "type": "spell_power:haste",
+   "type": "tiered:generic.durable",
    "modifier": {
     "name": "kp:broken_spell_2",
-    "operation": "MULTIPLY_BASE",
-    "amount": -0.06
+    "operation": "MULTIPLY_TOTAL",
+    "amount": -0.15
    },
    "optional_equipment_slots": [
     "MAINHAND"

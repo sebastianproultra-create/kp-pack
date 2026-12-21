@@ -8,7 +8,7 @@
    "tag": "c:crossbows"
   }
  ],
- "weight": 15,
+ "weight": 40,
  "style": {
   "color": "blue"
  },
@@ -18,7 +18,7 @@
    "modifier": {
     "name": "tiered:rare_ranged_2",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.05
+    "amount": 0.06
    },
    "optional_equipment_slots": [
     "MAINHAND",
@@ -26,7 +26,7 @@
    ]
   },
   {
-   "type": "generic.movement_speed",
+   "type": "tiered:generic.crit_chance",
    "modifier": {
     "name": "tiered:rare_ranged_2",
     "operation": "MULTIPLY_TOTAL",

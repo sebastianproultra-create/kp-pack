@@ -5,7 +5,7 @@
    "id": "minecraft:elytra"
   }
  ],
- "weight": 140,
+ "weight": 390,
  "style": {
   "color": "dark_green"
  },
@@ -15,7 +15,7 @@
    "modifier": {
     "name": "tiered:uncommon_elytra_1",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.15
+    "amount": 0.05
    },
    "optional_equipment_slots": [
     "CHEST"

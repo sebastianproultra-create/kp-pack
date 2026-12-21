@@ -14,13 +14,27 @@
    "tag": "c:boots"
   }
  ],
- "weight": 4,
+ "weight": 10,
  "style": {
   "color": "dark_purple"
  },
  "attributes": [
   {
-   "type": "generic.armor_toughness",
+   "type": "generic.armor",
+   "modifier": {
+    "name": "tiered:epic_armor_2",
+    "operation": "ADDITION",
+    "amount": 2
+   },
+   "optional_equipment_slots": [
+    "FEET",
+    "LEGS",
+    "CHEST",
+    "HEAD"
+   ]
+  },
+  {
+   "type": "generic.max_health",
    "modifier": {
     "name": "tiered:epic_armor_2",
     "operation": "ADDITION",
@@ -38,21 +52,7 @@
    "modifier": {
     "name": "tiered:epic_armor_2",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.2
-   },
-   "optional_equipment_slots": [
-    "FEET",
-    "LEGS",
-    "CHEST",
-    "HEAD"
-   ]
-  },
-  {
-   "type": "generic.movement_speed",
-   "modifier": {
-    "name": "tiered:epic_armor_2",
-    "operation": "MULTIPLY_TOTAL",
-    "amount": 0.05
+    "amount": 0.1
    },
    "optional_equipment_slots": [
     "FEET",

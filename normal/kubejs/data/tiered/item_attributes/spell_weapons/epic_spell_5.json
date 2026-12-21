@@ -1,0 +1,36 @@
+{
+ "id": "kp:epic_spell_5",
+ "verifiers": [
+  {
+   "tag": "kp:armas_hechizo"
+  }
+ ],
+ "weight": 10,
+ "style": {
+  "color": "dark_purple"
+ },
+ "attributes": [
+  {
+   "type": "spell_power:haste",
+   "modifier": {
+    "name": "kp:epic_spell_5",
+    "operation": "MULTIPLY_BASE",
+    "amount": 0.07
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  },
+  {
+   "type": "tiered:generic.durable",
+   "modifier": {
+    "name": "kp:epic_spell_5",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.1
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  }
+ ]
+}

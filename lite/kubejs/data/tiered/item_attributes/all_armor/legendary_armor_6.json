@@ -1,0 +1,65 @@
+{
+ "id": "tiered:legendary_armor_6",
+ "verifiers": [
+  {
+   "tag": "c:helmets"
+  },
+  {
+   "tag": "c:chestplates"
+  },
+  {
+   "tag": "c:leggings"
+  },
+  {
+   "tag": "c:boots"
+  }
+ ],
+ "weight": 1,
+ "style": {
+  "color": "gold"
+ },
+ "attributes": [
+  {
+   "type": "generic.armor",
+   "modifier": {
+    "name": "tiered:legendary_armor_6",
+    "operation": "ADDITION",
+    "amount": 3
+   },
+   "optional_equipment_slots": [
+    "FEET",
+    "LEGS",
+    "CHEST",
+    "HEAD"
+   ]
+  },
+  {
+   "type": "generic.max_health",
+   "modifier": {
+    "name": "tiered:legendary_armor_6",
+    "operation": "ADDITION",
+    "amount": 2
+   },
+   "optional_equipment_slots": [
+    "FEET",
+    "LEGS",
+    "CHEST",
+    "HEAD"
+   ]
+  },
+  {
+   "type": "tiered:generic.durable",
+   "modifier": {
+    "name": "tiered:legendary_armor_6",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.2
+   },
+   "optional_equipment_slots": [
+    "FEET",
+    "LEGS",
+    "CHEST",
+    "HEAD"
+   ]
+  }
+ ]
+}

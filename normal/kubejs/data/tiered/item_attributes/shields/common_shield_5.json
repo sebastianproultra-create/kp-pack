@@ -1,0 +1,13 @@
+{
+ "id": "tiered:common_shield_5",
+ "verifiers": [
+  {
+   "tag": "c:shields"
+  }
+ ],
+ "weight": 390,
+ "style": {
+  "color": "gray"
+ },
+ "attributes": []
+}

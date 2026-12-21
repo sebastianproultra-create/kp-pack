@@ -5,7 +5,7 @@
    "id": "minecraft:elytra"
   }
  ],
- "weight": 15,
+ "weight": 40,
  "style": {
   "color": "blue"
  },
@@ -15,18 +15,7 @@
    "modifier": {
     "name": "tiered:rare_elytra_2",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.2
-   },
-   "optional_equipment_slots": [
-    "CHEST"
-   ]
-  },
-  {
-   "type": "generic.max_health",
-   "modifier": {
-    "name": "tiered:rare_elytra_2",
-    "operation": "ADDITION",
-    "amount": 1
+    "amount": 0.1
    },
    "optional_equipment_slots": [
     "CHEST"

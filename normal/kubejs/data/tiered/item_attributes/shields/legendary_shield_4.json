@@ -5,7 +5,7 @@
    "tag": "c:shields"
   }
  ],
- "weight": 1,
+ "weight": 2,
  "style": {
   "color": "gold"
  },
@@ -27,7 +27,7 @@
    "modifier": {
     "name": "tiered:legendary_shield_4",
     "operation": "ADDITION",
-    "amount": 4
+    "amount": 2
    },
    "optional_equipment_slots": [
     "MAINHAND",
@@ -35,11 +35,11 @@
    ]
   },
   {
-   "type": "generic.movement_speed",
+   "type": "tiered:generic.durable",
    "modifier": {
     "name": "tiered:legendary_shield_4",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.05
+    "amount": 0.2
    },
    "optional_equipment_slots": [
     "MAINHAND",

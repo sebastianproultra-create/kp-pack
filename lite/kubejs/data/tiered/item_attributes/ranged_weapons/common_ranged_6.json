@@ -1,0 +1,16 @@
+{
+ "id": "tiered:common_ranged_6",
+ "verifiers": [
+  {
+   "tag": "c:bows"
+  },
+  {
+   "tag": "c:crossbows"
+  }
+ ],
+ "weight": 390,
+ "style": {
+  "color": "gray"
+ },
+ "attributes": []
+}

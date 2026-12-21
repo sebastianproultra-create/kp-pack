@@ -1,0 +1,47 @@
+{
+ "id": "tiered:epic_melee_5",
+ "verifiers": [
+  {
+   "tag": "c:swords"
+  }
+ ],
+ "weight": 10,
+ "style": {
+  "color": "dark_purple"
+ },
+ "attributes": [
+  {
+   "type": "generic.attack_damage",
+   "modifier": {
+    "name": "tiered:epic_melee_5",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.14
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  },
+  {
+   "type": "tiered:generic.crit_chance",
+   "modifier": {
+    "name": "tiered:epic_melee_5",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.07
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  },
+  {
+   "type": "tiered:generic.durable",
+   "modifier": {
+    "name": "tiered:epic_melee_5",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.1
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  }
+ ]
+}

@@ -14,7 +14,7 @@
    "tag": "c:hoes"
   }
  ],
- "weight": 15,
+ "weight": 40,
  "style": {
   "color": "blue"
  },
@@ -24,18 +24,7 @@
    "modifier": {
     "name": "tiered:rare_tool_3",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.1
-   },
-   "optional_equipment_slots": [
-    "MAINHAND"
-   ]
-  },
-  {
-   "type": "generic.movement_speed",
-   "modifier": {
-    "name": "tiered:rare_tool_3",
-    "operation": "MULTIPLY_TOTAL",
-    "amount": 0.03
+    "amount": 0.05
    },
    "optional_equipment_slots": [
     "MAINHAND"

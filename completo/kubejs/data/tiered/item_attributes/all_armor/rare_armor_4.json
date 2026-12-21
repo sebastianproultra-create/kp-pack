@@ -14,7 +14,7 @@
    "tag": "c:boots"
   }
  ],
- "weight": 15,
+ "weight": 40,
  "style": {
   "color": "blue"
  },
@@ -25,20 +25,6 @@
     "name": "tiered:rare_armor_4",
     "operation": "ADDITION",
     "amount": 2
-   },
-   "optional_equipment_slots": [
-    "FEET",
-    "LEGS",
-    "CHEST",
-    "HEAD"
-   ]
-  },
-  {
-   "type": "generic.armor_toughness",
-   "modifier": {
-    "name": "tiered:rare_armor_4",
-    "operation": "ADDITION",
-    "amount": 1
    },
    "optional_equipment_slots": [
     "FEET",

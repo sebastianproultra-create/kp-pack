@@ -14,13 +14,13 @@
    "tag": "c:hoes"
   }
  ],
- "weight": 40,
+ "weight": 168,
  "style": {
   "color": "dark_red"
  },
  "attributes": [
   {
-   "type": "tiered:generic.durable",
+   "type": "tiered:generic.dig_speed",
    "modifier": {
     "name": "tiered:broken_tool_4",
     "operation": "MULTIPLY_TOTAL",
@@ -31,11 +31,11 @@
    ]
   },
   {
-   "type": "tiered:generic.dig_speed",
+   "type": "tiered:generic.durable",
    "modifier": {
     "name": "tiered:broken_tool_4",
     "operation": "MULTIPLY_TOTAL",
-    "amount": -0.15
+    "amount": -0.25
    },
    "optional_equipment_slots": [
     "MAINHAND"

@@ -8,13 +8,13 @@
    "tag": "c:crossbows"
   }
  ],
- "weight": 140,
+ "weight": 390,
  "style": {
   "color": "dark_green"
  },
  "attributes": [
   {
-   "type": "generic.movement_speed",
+   "type": "tiered:generic.range_attack_damage",
    "modifier": {
     "name": "tiered:uncommon_ranged_4",
     "operation": "MULTIPLY_TOTAL",

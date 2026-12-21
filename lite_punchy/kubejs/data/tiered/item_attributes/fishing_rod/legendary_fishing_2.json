@@ -5,17 +5,17 @@
    "id": "minecraft:fishing_rod"
   }
  ],
- "weight": 1,
+ "weight": 2,
  "style": {
   "color": "gold"
  },
  "attributes": [
   {
-   "type": "tiered:generic.durable",
+   "type": "generic.luck",
    "modifier": {
     "name": "tiered:legendary_fishing_2",
-    "operation": "MULTIPLY_TOTAL",
-    "amount": 0.3
+    "operation": "ADDITION",
+    "amount": 2
    },
    "optional_equipment_slots": [
     "MAINHAND",
@@ -23,11 +23,11 @@
    ]
   },
   {
-   "type": "generic.luck",
+   "type": "tiered:generic.durable",
    "modifier": {
     "name": "tiered:legendary_fishing_2",
-    "operation": "ADDITION",
-    "amount": 1
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.2
    },
    "optional_equipment_slots": [
     "MAINHAND",

@@ -14,7 +14,7 @@
    "tag": "c:boots"
   }
  ],
- "weight": 1,
+ "weight": 2,
  "style": {
   "color": "gold"
  },
@@ -24,21 +24,7 @@
    "modifier": {
     "name": "tiered:legendary_armor_1",
     "operation": "ADDITION",
-    "amount": 2
-   },
-   "optional_equipment_slots": [
-    "FEET",
-    "LEGS",
-    "CHEST",
-    "HEAD"
-   ]
-  },
-  {
-   "type": "generic.armor_toughness",
-   "modifier": {
-    "name": "tiered:legendary_armor_1",
-    "operation": "ADDITION",
-    "amount": 1
+    "amount": 3
    },
    "optional_equipment_slots": [
     "FEET",
@@ -52,7 +38,21 @@
    "modifier": {
     "name": "tiered:legendary_armor_1",
     "operation": "ADDITION",
-    "amount": 4
+    "amount": 2
+   },
+   "optional_equipment_slots": [
+    "FEET",
+    "LEGS",
+    "CHEST",
+    "HEAD"
+   ]
+  },
+  {
+   "type": "tiered:generic.durable",
+   "modifier": {
+    "name": "tiered:legendary_armor_1",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.2
    },
    "optional_equipment_slots": [
     "FEET",

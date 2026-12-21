@@ -5,7 +5,7 @@
    "tag": "c:swords"
   }
  ],
- "weight": 15,
+ "weight": 40,
  "style": {
   "color": "blue"
  },
@@ -15,7 +15,7 @@
    "modifier": {
     "name": "tiered:rare_melee_1",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.05
+    "amount": 0.1
    },
    "optional_equipment_slots": [
     "MAINHAND"
@@ -26,7 +26,7 @@
    "modifier": {
     "name": "tiered:rare_melee_1",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.03
+    "amount": 0.04
    },
    "optional_equipment_slots": [
     "MAINHAND"

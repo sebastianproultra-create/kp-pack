@@ -5,17 +5,17 @@
    "tag": "c:shields"
   }
  ],
- "weight": 1,
+ "weight": 2,
  "style": {
   "color": "gold"
  },
  "attributes": [
   {
-   "type": "tiered:generic.durable",
+   "type": "generic.armor",
    "modifier": {
     "name": "tiered:legendary_shield_2",
-    "operation": "MULTIPLY_TOTAL",
-    "amount": 0.3
+    "operation": "ADDITION",
+    "amount": 2
    },
    "optional_equipment_slots": [
     "MAINHAND",
@@ -27,7 +27,7 @@
    "modifier": {
     "name": "tiered:legendary_shield_2",
     "operation": "ADDITION",
-    "amount": 4
+    "amount": 2
    },
    "optional_equipment_slots": [
     "MAINHAND",
@@ -35,11 +35,11 @@
    ]
   },
   {
-   "type": "generic.movement_speed",
+   "type": "tiered:generic.durable",
    "modifier": {
     "name": "tiered:legendary_shield_2",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.05
+    "amount": 0.2
    },
    "optional_equipment_slots": [
     "MAINHAND",

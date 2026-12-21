@@ -1,0 +1,13 @@
+{
+ "id": "tiered:common_elytra_6",
+ "verifiers": [
+  {
+   "id": "minecraft:elytra"
+  }
+ ],
+ "weight": 390,
+ "style": {
+  "color": "gray"
+ },
+ "attributes": []
+}

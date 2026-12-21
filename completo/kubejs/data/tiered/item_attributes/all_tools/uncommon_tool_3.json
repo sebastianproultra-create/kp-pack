@@ -14,7 +14,7 @@
    "tag": "c:hoes"
   }
  ],
- "weight": 140,
+ "weight": 390,
  "style": {
   "color": "dark_green"
  },
@@ -24,7 +24,7 @@
    "modifier": {
     "name": "tiered:uncommon_tool_3",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.05
+    "amount": 0.03
    },
    "optional_equipment_slots": [
     "MAINHAND"

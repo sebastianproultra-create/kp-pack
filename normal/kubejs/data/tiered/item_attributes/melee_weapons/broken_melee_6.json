@@ -5,28 +5,28 @@
    "tag": "c:swords"
   }
  ],
- "weight": 40,
+ "weight": 168,
  "style": {
   "color": "dark_red"
  },
  "attributes": [
   {
-   "type": "tiered:generic.durable",
+   "type": "generic.attack_damage",
    "modifier": {
     "name": "tiered:broken_melee_6",
     "operation": "MULTIPLY_TOTAL",
-    "amount": -0.1
+    "amount": -0.14
    },
    "optional_equipment_slots": [
     "MAINHAND"
    ]
   },
   {
-   "type": "generic.attack_damage",
+   "type": "tiered:generic.durable",
    "modifier": {
     "name": "tiered:broken_melee_6",
     "operation": "MULTIPLY_TOTAL",
-    "amount": -0.08
+    "amount": -0.2
    },
    "optional_equipment_slots": [
     "MAINHAND"

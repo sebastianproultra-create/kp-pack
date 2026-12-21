@@ -1,0 +1,22 @@
+{
+ "id": "tiered:common_armor_5",
+ "verifiers": [
+  {
+   "tag": "c:helmets"
+  },
+  {
+   "tag": "c:chestplates"
+  },
+  {
+   "tag": "c:leggings"
+  },
+  {
+   "tag": "c:boots"
+  }
+ ],
+ "weight": 390,
+ "style": {
+  "color": "gray"
+ },
+ "attributes": []
+}

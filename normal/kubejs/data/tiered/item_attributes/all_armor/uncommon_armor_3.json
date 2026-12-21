@@ -14,17 +14,17 @@
    "tag": "c:boots"
   }
  ],
- "weight": 140,
+ "weight": 390,
  "style": {
   "color": "dark_green"
  },
  "attributes": [
   {
-   "type": "tiered:generic.durable",
+   "type": "generic.armor",
    "modifier": {
     "name": "tiered:uncommon_armor_3",
-    "operation": "MULTIPLY_TOTAL",
-    "amount": 0.15
+    "operation": "ADDITION",
+    "amount": 1
    },
    "optional_equipment_slots": [
     "FEET",

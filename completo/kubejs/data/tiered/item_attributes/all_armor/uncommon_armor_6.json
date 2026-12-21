@@ -1,0 +1,37 @@
+{
+ "id": "tiered:uncommon_armor_6",
+ "verifiers": [
+  {
+   "tag": "c:helmets"
+  },
+  {
+   "tag": "c:chestplates"
+  },
+  {
+   "tag": "c:leggings"
+  },
+  {
+   "tag": "c:boots"
+  }
+ ],
+ "weight": 390,
+ "style": {
+  "color": "dark_green"
+ },
+ "attributes": [
+  {
+   "type": "generic.armor",
+   "modifier": {
+    "name": "tiered:uncommon_armor_6",
+    "operation": "ADDITION",
+    "amount": 1
+   },
+   "optional_equipment_slots": [
+    "FEET",
+    "LEGS",
+    "CHEST",
+    "HEAD"
+   ]
+  }
+ ]
+}

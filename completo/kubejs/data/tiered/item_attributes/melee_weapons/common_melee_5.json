@@ -1,0 +1,13 @@
+{
+ "id": "tiered:common_melee_5",
+ "verifiers": [
+  {
+   "tag": "c:swords"
+  }
+ ],
+ "weight": 390,
+ "style": {
+  "color": "gray"
+ },
+ "attributes": []
+}

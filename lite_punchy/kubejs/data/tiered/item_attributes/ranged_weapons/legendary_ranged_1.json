@@ -8,7 +8,7 @@
    "tag": "c:crossbows"
   }
  ],
- "weight": 1,
+ "weight": 2,
  "style": {
   "color": "gold"
  },
@@ -18,7 +18,7 @@
    "modifier": {
     "name": "tiered:legendary_ranged_1",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.3
+    "amount": 0.19
    },
    "optional_equipment_slots": [
     "MAINHAND",
@@ -30,7 +30,7 @@
    "modifier": {
     "name": "tiered:legendary_ranged_1",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.2
+    "amount": 0.09
    },
    "optional_equipment_slots": [
     "MAINHAND",
@@ -42,7 +42,7 @@
    "modifier": {
     "name": "tiered:legendary_ranged_1",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.3
+    "amount": 0.2
    },
    "optional_equipment_slots": [
     "MAINHAND",

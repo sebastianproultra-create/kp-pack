@@ -14,7 +14,7 @@
    "tag": "c:boots"
   }
  ],
- "weight": 4,
+ "weight": 10,
  "style": {
   "color": "dark_purple"
  },
@@ -38,7 +38,7 @@
    "modifier": {
     "name": "tiered:epic_armor_3",
     "operation": "ADDITION",
-    "amount": 1
+    "amount": 2
    },
    "optional_equipment_slots": [
     "FEET",
@@ -48,11 +48,11 @@
    ]
   },
   {
-   "type": "generic.movement_speed",
+   "type": "tiered:generic.durable",
    "modifier": {
     "name": "tiered:epic_armor_3",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.05
+    "amount": 0.1
    },
    "optional_equipment_slots": [
     "FEET",

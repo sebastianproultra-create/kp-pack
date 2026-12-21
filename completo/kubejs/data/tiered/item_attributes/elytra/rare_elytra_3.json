@@ -1,0 +1,25 @@
+{
+ "id": "tiered:rare_elytra_3",
+ "verifiers": [
+  {
+   "id": "minecraft:elytra"
+  }
+ ],
+ "weight": 40,
+ "style": {
+  "color": "blue"
+ },
+ "attributes": [
+  {
+   "type": "tiered:generic.durable",
+   "modifier": {
+    "name": "tiered:rare_elytra_3",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.1
+   },
+   "optional_equipment_slots": [
+    "CHEST"
+   ]
+  }
+ ]
+}

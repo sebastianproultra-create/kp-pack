@@ -5,7 +5,7 @@
    "tag": "c:swords"
   }
  ],
- "weight": 1,
+ "weight": 2,
  "style": {
   "color": "gold"
  },
@@ -15,7 +15,18 @@
    "modifier": {
     "name": "tiered:legendary_melee_4",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.2
+    "amount": 0.19
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  },
+  {
+   "type": "tiered:generic.crit_chance",
+   "modifier": {
+    "name": "tiered:legendary_melee_4",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.08
    },
    "optional_equipment_slots": [
     "MAINHAND"
@@ -26,18 +37,7 @@
    "modifier": {
     "name": "tiered:legendary_melee_4",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.3
-   },
-   "optional_equipment_slots": [
-    "MAINHAND"
-   ]
-  },
-  {
-   "type": "generic.luck",
-   "modifier": {
-    "name": "tiered:legendary_melee_4",
-    "operation": "ADDITION",
-    "amount": 2
+    "amount": 0.2
    },
    "optional_equipment_slots": [
     "MAINHAND"

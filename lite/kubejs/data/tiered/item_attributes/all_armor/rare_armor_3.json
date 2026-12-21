@@ -14,31 +14,17 @@
    "tag": "c:boots"
   }
  ],
- "weight": 15,
+ "weight": 40,
  "style": {
   "color": "blue"
  },
  "attributes": [
   {
-   "type": "tiered:generic.durable",
+   "type": "generic.max_health",
    "modifier": {
     "name": "tiered:rare_armor_3",
-    "operation": "MULTIPLY_TOTAL",
-    "amount": 0.2
-   },
-   "optional_equipment_slots": [
-    "FEET",
-    "LEGS",
-    "CHEST",
-    "HEAD"
-   ]
-  },
-  {
-   "type": "generic.movement_speed",
-   "modifier": {
-    "name": "tiered:rare_armor_3",
-    "operation": "MULTIPLY_TOTAL",
-    "amount": 0.05
+    "operation": "ADDITION",
+    "amount": 1
    },
    "optional_equipment_slots": [
     "FEET",

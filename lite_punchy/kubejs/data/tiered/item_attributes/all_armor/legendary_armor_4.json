@@ -14,17 +14,17 @@
    "tag": "c:boots"
   }
  ],
- "weight": 1,
+ "weight": 2,
  "style": {
   "color": "gold"
  },
  "attributes": [
   {
-   "type": "generic.max_health",
+   "type": "generic.armor",
    "modifier": {
     "name": "tiered:legendary_armor_4",
     "operation": "ADDITION",
-    "amount": 4
+    "amount": 3
    },
    "optional_equipment_slots": [
     "FEET",
@@ -34,11 +34,11 @@
    ]
   },
   {
-   "type": "generic.armor_toughness",
+   "type": "generic.max_health",
    "modifier": {
     "name": "tiered:legendary_armor_4",
     "operation": "ADDITION",
-    "amount": 1
+    "amount": 2
    },
    "optional_equipment_slots": [
     "FEET",
@@ -52,7 +52,7 @@
    "modifier": {
     "name": "tiered:legendary_armor_4",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.3
+    "amount": 0.2
    },
    "optional_equipment_slots": [
     "FEET",

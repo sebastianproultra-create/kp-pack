@@ -5,13 +5,13 @@
    "tag": "c:shields"
   }
  ],
- "weight": 140,
+ "weight": 390,
  "style": {
   "color": "dark_green"
  },
  "attributes": [
   {
-   "type": "generic.max_health",
+   "type": "generic.armor",
    "modifier": {
     "name": "tiered:uncommon_shield_2",
     "operation": "ADDITION",

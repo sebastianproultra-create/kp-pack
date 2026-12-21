@@ -14,28 +14,28 @@
    "tag": "c:hoes"
   }
  ],
- "weight": 4,
+ "weight": 10,
  "style": {
   "color": "dark_purple"
  },
  "attributes": [
   {
-   "type": "tiered:generic.durable",
+   "type": "tiered:generic.dig_speed",
    "modifier": {
     "name": "tiered:epic_tool_1",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.2
+    "amount": 0.13
    },
    "optional_equipment_slots": [
     "MAINHAND"
    ]
   },
   {
-   "type": "reach-entity-attributes:reach",
+   "type": "tiered:generic.durable",
    "modifier": {
     "name": "tiered:epic_tool_1",
-    "operation": "ADDITION",
-    "amount": 1
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.1
    },
    "optional_equipment_slots": [
     "MAINHAND"

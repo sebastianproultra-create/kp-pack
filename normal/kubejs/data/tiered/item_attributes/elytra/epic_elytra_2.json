@@ -5,7 +5,7 @@
    "id": "minecraft:elytra"
   }
  ],
- "weight": 4,
+ "weight": 10,
  "style": {
   "color": "dark_purple"
  },
@@ -15,18 +15,18 @@
    "modifier": {
     "name": "tiered:epic_elytra_2",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.2
+    "amount": 0.15
    },
    "optional_equipment_slots": [
     "CHEST"
    ]
   },
   {
-   "type": "generic.movement_speed",
+   "type": "generic.max_health",
    "modifier": {
     "name": "tiered:epic_elytra_2",
-    "operation": "MULTIPLY_TOTAL",
-    "amount": 0.05
+    "operation": "ADDITION",
+    "amount": 1
    },
    "optional_equipment_slots": [
     "CHEST"

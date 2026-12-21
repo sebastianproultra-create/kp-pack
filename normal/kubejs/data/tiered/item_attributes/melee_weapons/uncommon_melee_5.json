@@ -1,0 +1,25 @@
+{
+ "id": "tiered:uncommon_melee_5",
+ "verifiers": [
+  {
+   "tag": "c:swords"
+  }
+ ],
+ "weight": 390,
+ "style": {
+  "color": "dark_green"
+ },
+ "attributes": [
+  {
+   "type": "generic.attack_damage",
+   "modifier": {
+    "name": "tiered:uncommon_melee_5",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.04
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "kp:rare_spell_6",
+ "verifiers": [
+  {
+   "tag": "kp:armas_hechizo"
+  }
+ ],
+ "weight": 40,
+ "style": {
+  "color": "blue"
+ },
+ "attributes": [
+  {
+   "type": "spell_power:haste",
+   "modifier": {
+    "name": "kp:rare_spell_6",
+    "operation": "MULTIPLY_BASE",
+    "amount": 0.06
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  }
+ ]
+}

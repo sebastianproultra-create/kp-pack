@@ -14,7 +14,7 @@
    "tag": "c:boots"
   }
  ],
- "weight": 1,
+ "weight": 2,
  "style": {
   "color": "gold"
  },
@@ -24,7 +24,7 @@
    "modifier": {
     "name": "tiered:legendary_armor_3",
     "operation": "ADDITION",
-    "amount": 2
+    "amount": 3
    },
    "optional_equipment_slots": [
     "FEET",
@@ -48,11 +48,11 @@
    ]
   },
   {
-   "type": "generic.movement_speed",
+   "type": "tiered:generic.durable",
    "modifier": {
     "name": "tiered:legendary_armor_3",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.1
+    "amount": 0.2
    },
    "optional_equipment_slots": [
     "FEET",

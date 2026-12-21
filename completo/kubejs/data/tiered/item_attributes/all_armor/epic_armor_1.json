@@ -14,31 +14,17 @@
    "tag": "c:boots"
   }
  ],
- "weight": 4,
+ "weight": 10,
  "style": {
   "color": "dark_purple"
  },
  "attributes": [
   {
-   "type": "generic.armor_toughness",
+   "type": "generic.armor",
    "modifier": {
     "name": "tiered:epic_armor_1",
     "operation": "ADDITION",
-    "amount": 1
-   },
-   "optional_equipment_slots": [
-    "FEET",
-    "LEGS",
-    "CHEST",
-    "HEAD"
-   ]
-  },
-  {
-   "type": "tiered:generic.durable",
-   "modifier": {
-    "name": "tiered:epic_armor_1",
-    "operation": "MULTIPLY_TOTAL",
-    "amount": 0.2
+    "amount": 2
    },
    "optional_equipment_slots": [
     "FEET",
@@ -53,6 +39,20 @@
     "name": "tiered:epic_armor_1",
     "operation": "ADDITION",
     "amount": 2
+   },
+   "optional_equipment_slots": [
+    "FEET",
+    "LEGS",
+    "CHEST",
+    "HEAD"
+   ]
+  },
+  {
+   "type": "tiered:generic.durable",
+   "modifier": {
+    "name": "tiered:epic_armor_1",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.1
    },
    "optional_equipment_slots": [
     "FEET",

@@ -8,7 +8,7 @@
    "tag": "c:crossbows"
   }
  ],
- "weight": 1,
+ "weight": 2,
  "style": {
   "color": "gold"
  },
@@ -18,7 +18,19 @@
    "modifier": {
     "name": "tiered:legendary_ranged_4",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.3
+    "amount": 0.2
+   },
+   "optional_equipment_slots": [
+    "MAINHAND",
+    "OFFHAND"
+   ]
+  },
+  {
+   "type": "tiered:generic.crit_chance",
+   "modifier": {
+    "name": "tiered:legendary_ranged_4",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": 0.07
    },
    "optional_equipment_slots": [
     "MAINHAND",
@@ -30,19 +42,7 @@
    "modifier": {
     "name": "tiered:legendary_ranged_4",
     "operation": "MULTIPLY_TOTAL",
-    "amount": 0.3
-   },
-   "optional_equipment_slots": [
-    "MAINHAND",
-    "OFFHAND"
-   ]
-  },
-  {
-   "type": "generic.movement_speed",
-   "modifier": {
-    "name": "tiered:legendary_ranged_4",
-    "operation": "MULTIPLY_TOTAL",
-    "amount": 0.1
+    "amount": 0.2
    },
    "optional_equipment_slots": [
     "MAINHAND",
