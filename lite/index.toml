@@ -1946,11 +1946,11 @@ hash = "7b0d7ba0f6d85df5d16df101629154393206996e12593a4f60529fa1365a83d8"
 
 [[files]]
 file = "kubejs/assets/tiered/lang/es_es.json"
-hash = "d8eadbbfba73edcc48f6bda210f32f69c763ed7194f0160f451a0ce796fd153e"
+hash = "69cee8409e8d0bf47ee72c2c3011caaac8df78bf1af7b67123d60aef62875daf"
 
 [[files]]
 file = "kubejs/assets/tiered/lang/es_mx.json"
-hash = "d8eadbbfba73edcc48f6bda210f32f69c763ed7194f0160f451a0ce796fd153e"
+hash = "69cee8409e8d0bf47ee72c2c3011caaac8df78bf1af7b67123d60aef62875daf"
 
 [[files]]
 file = "kubejs/assets/trinkets/lang/es_mx.json"
