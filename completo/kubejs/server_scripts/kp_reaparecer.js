@@ -5,3 +5,9 @@ PlayerEvents.respawned(event => {
   var nombre = p.username
   server.scheduleInTicks(2, () => server.runCommandSilent('execute in minecraft:overworld run tp ' + nombre + ' ' + (d.getInt('kp_sx') + 0.5) + ' ' + d.getInt('kp_sy') + ' ' + (d.getInt('kp_sz') + 0.5)))
 })
+
+// Tiempo de gracia al reaparecer: 10 s sin recibir daño (pedido 2026-12-20).
+PlayerEvents.respawned(event => {
+  var nombre = event.player.username, server = event.player.getServer()
+  server.scheduleInTicks(3, () => server.runCommandSilent('effect give ' + nombre + ' minecraft:resistance 10 4 true'))
+})

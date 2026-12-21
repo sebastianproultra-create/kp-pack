@@ -3638,7 +3638,7 @@ hash = "2112ae268b7908d9d87cd3b57f2ef4b9b1d1bf0c5d936d3f840a7d733eb253b5"
 
 [[files]]
 file = "kubejs/server_scripts/kp_reaparecer.js"
-hash = "f50c22ae9a4599a16b5a1e6d3a61b696d19c5e6f1ed03bbd1c609e099a75f526"
+hash = "3ba98ebc7e8ff0f29b011a6faf22092918d20d957e7847bbe4fd0288b86b3a08"
 
 [[files]]
 file = "kubejs/server_scripts/kp_recetas.js"
