@@ -3566,7 +3566,7 @@ hash = "a2a10768f8b31fc4ffc8ba5068aea4135896caceb3cdb1f6144b72e15954c8c3"
 
 [[files]]
 file = "kubejs/server_scripts/kp_botin.js"
-hash = "712ea2ebb84a1d555e640a4e5cf0f6899058a8ef25428695f23b36319f779d01"
+hash = "6303d33a06cc110df0653cae8895a5f35d18fce20f08acce9f883712ebe76b7f"
 
 [[files]]
 file = "kubejs/server_scripts/kp_calidad.js"

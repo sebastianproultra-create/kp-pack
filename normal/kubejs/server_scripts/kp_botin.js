@@ -9,6 +9,9 @@ LootJS.modifiers(event => {
   Object.keys(TOPE).forEach(id => {
     cofres.modifyLoot(id, item => Math.random() < TOPE[id] ? item.withCount(1) : Item.empty)
   })
+  // Cajas de pesca de Hybrid Aquatic (no son tipo cofre): mismo tope de diamante.
+  event.addLootTableModifier(/^hybrid_aquatic:gameplay\/.*crate_treasure$/)
+    .modifyLoot('minecraft:diamond', item => Math.random() < TOPE['minecraft:diamond'] ? item.withCount(1) : Item.empty)
   event.addLootTableModifier(/.*chests.*(treasure|tresure|vault|elite|boss).*/)
     .randomChance(1 / 6)
     .addWeightedLoot([1, 2], METALES_RAROS.map(m => Item.of(m)))
