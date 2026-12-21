@@ -3518,7 +3518,7 @@ hash = "6adc82059db7c8d50d54ca9886e4519bbef6f5445aaf7510a3ee532889b3e7a7"
 
 [[files]]
 file = "kubejs/server_scripts/kp_armaduras.js"
-hash = "3b70da6b8a3000647eda1773435332bb544eb1ea825327db4bfdc323f36aeeec"
+hash = "3d9d732d62a57af9ee9b4accd6b13e16ac5fcef72019d06b7e57f03fedb0d580"
 
 [[files]]
 file = "kubejs/server_scripts/kp_armas.js"
@@ -3614,7 +3614,7 @@ hash = "07d8304c8d31528728804fff79c6bbf52e169dd27ceec1dc21e03ba04b10732e"
 
 [[files]]
 file = "kubejs/server_scripts/kp_materiales.js"
-hash = "6997adad18692b461e13f41319d92b4f244c842ba9eed64b447ab313d31cd6b0"
+hash = "b1b956889c36f4b19b4d455e0aaf604f36335d26d609274b0281d62597078359"
 
 [[files]]
 file = "kubejs/server_scripts/kp_mochilas.js"
