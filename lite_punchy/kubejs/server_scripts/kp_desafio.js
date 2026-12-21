@@ -35,7 +35,8 @@
     var g = reto(victima, fuente, golpe)
     if (global.kpArma) g = global.kpArma(victima, fuente, g)
     // Los bonus de conjunto (kp_conjuntos.js) van encima.
-    return global.kpConjunto ? global.kpConjunto(victima, fuente, g) : g
+    if (global.kpConjunto) g = global.kpConjunto(victima, fuente, g)
+    return global.kpRitmo ? global.kpRitmo(victima, fuente, g) : g
   })
 
   function reto(victima, fuente, golpe) {

@@ -533,9 +533,9 @@
     en(server, 40, nombre, p => {
       var d = p.persistentData
       if (!d.getBoolean('kp_viajo')) {
-        // Quien llega cuando los demás ya viajaron, ve el video y cae solo en el santuario.
-        if (server.persistentData.getBoolean('kp_intro')) viajar(server, [nombre])
-        else espera(server, p)
+        // Sin sala ni video: los nuevos caen directo en el santuario (la intro ya se hizo en grupo).
+        d.putBoolean('kp_viajo', true)
+        viajar2(server, [nombre])
       } else if (d.getBoolean('kp_en_cuarto') && server.persistentData.getBoolean('kp_sitio')) viajar2(server, [nombre])
       else if (server.persistentData.getBoolean('kp_final') && !d.getBoolean('kp_vio_final')) final(server, p)
     })

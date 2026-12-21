@@ -55,8 +55,8 @@
       ]
     },
     "diamond_knuckle": {
-      "attack_damage": 5.0,
-      "attack_speed": -2.2,
+      "attack_damage": 5.5,
+      "attack_speed": -2.1,
       "attributes": [
         {
           "attribute": "spell_power:arcane",
@@ -71,8 +71,8 @@
       ]
     },
     "netherite_knuckle": {
-      "attack_damage": 5.5,
-      "attack_speed": -2.2,
+      "attack_damage": 6.0,
+      "attack_speed": -2.0,
       "attributes": [
         {
           "attribute": "spell_power:arcane",

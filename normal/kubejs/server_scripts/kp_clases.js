@@ -11,6 +11,7 @@ var Modificador = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attri
 var Operacion = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
 var UUID = Java.loadClass('java.util.UUID')
 var Slot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
+var ArmaDistancia = Java.loadClass('net.minecraft.world.item.ProjectileWeaponItem')
 
 // Ids de las raíces: el árbol base y el de More RPG Classes usan ids distintos.
 var RAIZ = {
@@ -106,24 +107,39 @@ function aplicar(player, castigar) {
   })
 }
 
-PlayerEvents.tick(event => {
-  var p = event.player
-  if (p.getServer().getTickCount() % 10 != 0) return
-  var armas = clasesDelArma(p.getMainHandItem())
+// En la secundaria solo cuentan armas de verdad: varios mods de clase traen también pociones, libros y materiales.
+function armaSecundaria(stack) {
+  if (stack.isEmpty()) return null
+  if (stack.getAttributeModifiers(Slot.MAINHAND).isEmpty() && !(stack.getItem() instanceof ArmaDistancia)) return null
+  return clasesDelArma(stack)
+}
+
+function tieneCastigo(player, attrId, uuid) {
+  var inst = player.getAttribute(Registros.ATTRIBUTE.get(new RL(attrId)))
+  return inst != null && inst.getModifier(uuid) != null
+}
+
+function revisarArma(p) {
+  var manos = [clasesDelArma(p.getMainHandItem()), armaSecundaria(p.getOffhandItem())].filter(a => a)
   var ajena = null
-  if (armas) {
+  if (manos.length) {
     var clase = claseDe(p)
-    if (clase && armas.indexOf(clase) < 0) ajena = armas
+    if (clase) ajena = manos.filter(a => a.indexOf(clase) < 0)[0] || null
   }
   var antes = p.persistentData.getString('kp_arma_ajena')
   var ahora = ajena ? ajena.join(',') : ''
-  if (antes === ahora) return
+  // Al reaparecer o volver del End el juego borra el modificador pero conserva persistentData: hay que mirar los dos.
+  if (antes === ahora && tieneCastigo(p, 'minecraft:generic.attack_damage', ID_CASTIGO) === !!ajena) return
   p.persistentData.putString('kp_arma_ajena', ahora)
   aplicar(p, !!ajena)
-  if (ajena) {
+  if (ajena && antes !== ahora) {
     var de = ajena.map(c => NOMBRE[c]).join(' / ')
     p.setStatusMessage(Text.of(`Arma de ${de}: no es tu clase (−60 % daño, más lenta)`).red())
   }
+}
+
+PlayerEvents.tick(event => {
+  if (event.player.getServer().getTickCount() % 10 == 0) revisarArma(event.player)
 })
 
 PlayerEvents.loggedIn(event => {
@@ -179,7 +195,7 @@ PlayerEvents.tick(event => {
   var clase = claseDe(p)
   var r = clase ? piezasAjenas(p, clase) : [0, null]
   var antes = p.persistentData.getInt('kp_armadura_ajena')
-  if (antes === r[0]) return
+  if (antes === r[0] && tieneCastigo(p, 'minecraft:generic.armor', ID_ARMADURA) === r[0] > 0) return
   p.persistentData.putInt('kp_armadura_ajena', r[0])
   aplicarArmadura(p, r[0])
   if (r[0] > antes) p.setStatusMessage(Text.of(`Armadura de ${NOMBRE[r[1]]}: no es tu clase (−${r[0] * 20} % armadura, más lento)`).red())
@@ -191,4 +207,5 @@ PlayerEvents.loggedIn(event => {
 })
 global.kpClasesDelArma = clasesDelArma
 global.kpClaseDe = claseDe
+global.kpRevisarArma = revisarArma
 })()

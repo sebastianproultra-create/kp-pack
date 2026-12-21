@@ -298,7 +298,7 @@ hash = "2e46bfd2501856c66aee377290ce9fb330aac4cdd7af27c00c471cb088ed9465"
 
 [[files]]
 file = "config/forcemaster_rpg/equipment_v2.json"
-hash = "1ccc3520bda9fe1d0cc1cdf4a1383ef6c54903dda717686a16af0bc4a0447114"
+hash = "6dd1d9e2c7d32b62aeaf9a26b1a6acbb2a9fe028685ec24837822eea4481452e"
 
 [[files]]
 file = "config/forcemaster_rpg/tweaks_v1.json"
@@ -2061,6 +2061,38 @@ file = "kubejs/data/forcemaster_rpg/spell_assignments/wither_knuckle.json"
 hash = "d29b882db0fce00909b1b7c6d67c5f1c61bb8be22c14778348384337013d0ef7"
 
 [[files]]
+file = "kubejs/data/forcemaster_rpg/weapon_attributes/diamond_knuckle.json"
+hash = "81115ef4486213a0ee1a70d2308cb1b49938a10015dd9bbc448f4ec5071d2683"
+
+[[files]]
+file = "kubejs/data/forcemaster_rpg/weapon_attributes/elder_guardian_knuckle.json"
+hash = "bab2c7029c7485f07133fba475b53eb67b2d22a3c51c02de070e14071e04c0bd"
+
+[[files]]
+file = "kubejs/data/forcemaster_rpg/weapon_attributes/ender_dragon_knuckle.json"
+hash = "bab2c7029c7485f07133fba475b53eb67b2d22a3c51c02de070e14071e04c0bd"
+
+[[files]]
+file = "kubejs/data/forcemaster_rpg/weapon_attributes/glacial_knuckle.json"
+hash = "bab2c7029c7485f07133fba475b53eb67b2d22a3c51c02de070e14071e04c0bd"
+
+[[files]]
+file = "kubejs/data/forcemaster_rpg/weapon_attributes/netherite_knuckle.json"
+hash = "a17746d7e1d4b18e2cbf82baf9755e0e77241e97d3f08ff522d60fdca5097e5b"
+
+[[files]]
+file = "kubejs/data/forcemaster_rpg/weapon_attributes/unique_knuckle_0.json"
+hash = "bab2c7029c7485f07133fba475b53eb67b2d22a3c51c02de070e14071e04c0bd"
+
+[[files]]
+file = "kubejs/data/forcemaster_rpg/weapon_attributes/unique_knuckle_1.json"
+hash = "bab2c7029c7485f07133fba475b53eb67b2d22a3c51c02de070e14071e04c0bd"
+
+[[files]]
+file = "kubejs/data/forcemaster_rpg/weapon_attributes/wither_knuckle.json"
+hash = "bab2c7029c7485f07133fba475b53eb67b2d22a3c51c02de070e14071e04c0bd"
+
+[[files]]
 file = "kubejs/data/gauntlets/spell_assignments/diamond_gauntlet.json"
 hash = "265f7864acdb51daef4a401b2d2a3e4bce6b18277b5f92169f941bd6aab0bba9"
 
@@ -2078,7 +2110,7 @@ hash = "265f7864acdb51daef4a401b2d2a3e4bce6b18277b5f92169f941bd6aab0bba9"
 
 [[files]]
 file = "kubejs/data/gauntlets/weapon_attributes/diamond_gauntlet.json"
-hash = "acbfe7f90f38660465c4b85f903776a1280f1ac4f0027421d927435ed3514caa"
+hash = "81115ef4486213a0ee1a70d2308cb1b49938a10015dd9bbc448f4ec5071d2683"
 
 [[files]]
 file = "kubejs/data/gauntlets/weapon_attributes/gold_gauntlet.json"
@@ -2090,7 +2122,7 @@ hash = "acbfe7f90f38660465c4b85f903776a1280f1ac4f0027421d927435ed3514caa"
 
 [[files]]
 file = "kubejs/data/gauntlets/weapon_attributes/netherite_gauntlet.json"
-hash = "acbfe7f90f38660465c4b85f903776a1280f1ac4f0027421d927435ed3514caa"
+hash = "a17746d7e1d4b18e2cbf82baf9755e0e77241e97d3f08ff522d60fdca5097e5b"
 
 [[files]]
 file = "kubejs/data/graveyard/worldgen/structure_set/large_graveyard_structure.json"
@@ -2246,15 +2278,15 @@ hash = "265f7864acdb51daef4a401b2d2a3e4bce6b18277b5f92169f941bd6aab0bba9"
 
 [[files]]
 file = "kubejs/data/mcdw/weapon_attributes/gauntlet_gauntlet.json"
-hash = "acbfe7f90f38660465c4b85f903776a1280f1ac4f0027421d927435ed3514caa"
+hash = "bab2c7029c7485f07133fba475b53eb67b2d22a3c51c02de070e14071e04c0bd"
 
 [[files]]
 file = "kubejs/data/mcdw/weapon_attributes/gauntlet_maulers.json"
-hash = "acbfe7f90f38660465c4b85f903776a1280f1ac4f0027421d927435ed3514caa"
+hash = "bab2c7029c7485f07133fba475b53eb67b2d22a3c51c02de070e14071e04c0bd"
 
 [[files]]
 file = "kubejs/data/mcdw/weapon_attributes/gauntlet_soul_fists.json"
-hash = "acbfe7f90f38660465c4b85f903776a1280f1ac4f0027421d927435ed3514caa"
+hash = "bab2c7029c7485f07133fba475b53eb67b2d22a3c51c02de070e14071e04c0bd"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/configured_feature/ore_diamond_large.json"
@@ -3586,7 +3618,7 @@ hash = "5cf1423e9bd9352d9a1f20b3ba0666d4c78c6927677a1dc820788a517061aecc"
 
 [[files]]
 file = "kubejs/server_scripts/kp_clases.js"
-hash = "288ccd94224774ff9cb1ef3634d8849f92d8cf3e9c3068277142c3b9fb7ce528"
+hash = "b294dbd07c5895b5db09dfce863ba2c74193564b544bebe5e6d0c8750d0ad930"
 
 [[files]]
 file = "kubejs/server_scripts/kp_conjuntos.js"
@@ -3606,7 +3638,7 @@ hash = "82b087440364f1c40cfd30eb3d5ae9fb543f7850bc7545a7e7bf4a85321d472b"
 
 [[files]]
 file = "kubejs/server_scripts/kp_desafio.js"
-hash = "077026dd4208d740d96b62d1c988a9cd08c847e07acba998c3c14cd77cde4559"
+hash = "155d4c9ba32752c486778b4e3da9edad51d9754f275265b6b15fd10d55ebcc32"
 
 [[files]]
 file = "kubejs/server_scripts/kp_diario.js"
@@ -3626,7 +3658,7 @@ hash = "948e8b5d1d105b7b6102fe91fec11b4cce0aaecc3bed65f9a90e0230847f1d50"
 
 [[files]]
 file = "kubejs/server_scripts/kp_guias.js"
-hash = "ece34563c8d78b627013cb1c9cde8b116361b4b257a8682c839e6e55ec5f9f31"
+hash = "a1cefbeef825c24580d9fc00698e0fb3d035c8218db82631a74e0231751092f0"
 
 [[files]]
 file = "kubejs/server_scripts/kp_hada_skins.js"
@@ -3638,7 +3670,7 @@ hash = "b2d142ecac62a40327d763438dc07d1fdf7c2eff2d489818d89910245af46319"
 
 [[files]]
 file = "kubejs/server_scripts/kp_historia.js"
-hash = "c271e61ab98c28db2502589bd684098c615aa09c38e7e6d6451e5bed3917350c"
+hash = "9274a761a428c9744d65587c31325659fa530e913ffabba75b90bed40c5fbae4"
 
 [[files]]
 file = "kubejs/server_scripts/kp_jefes.js"
@@ -3674,7 +3706,7 @@ hash = "2112ae268b7908d9d87cd3b57f2ef4b9b1d1bf0c5d936d3f840a7d733eb253b5"
 
 [[files]]
 file = "kubejs/server_scripts/kp_reaparecer.js"
-hash = "3ba98ebc7e8ff0f29b011a6faf22092918d20d957e7847bbe4fd0288b86b3a08"
+hash = "5ca93ad2bd9c8a51f73a95b75e5abbdee6f0bd578b2f1f5d9b6c5f824a27fa73"
 
 [[files]]
 file = "kubejs/server_scripts/kp_recetas.js"
@@ -3683,6 +3715,10 @@ hash = "b48f80450510d8bb6bac8404442fb60f46df2784718dc0a06f29b7f59447a091"
 [[files]]
 file = "kubejs/server_scripts/kp_registro.js"
 hash = "11d7e05ef5c9f40496de2162758007e0c73b7b080d458d5eb033694f905aeb3a"
+
+[[files]]
+file = "kubejs/server_scripts/kp_ritmo.js"
+hash = "c5a3e5978779da9e92f2cfd663dc3d053208a226d302e3f0625bb329a4afe55f"
 
 [[files]]
 file = "kubejs/server_scripts/kp_rota.js"
@@ -3707,6 +3743,10 @@ hash = "7f9f2bd5870fd41b6a351b3eaeb25e2f75ebce322424ed030e075f7a4b26c0d5"
 [[files]]
 file = "kubejs/startup_scripts/kp_etapas.js"
 hash = "5fb63b5a6925edc22b50f8982cb594bbf098f57c38fb2e47c3f68fc13162425f"
+
+[[files]]
+file = "kubejs/startup_scripts/kp_guanteletes.js"
+hash = "8a760ff4ff9c7deb16fac09d0ddd1ed05f2c75b1c2294f90e850c0594bbbedbf"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_hoja.js"
