@@ -286,7 +286,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "9ecb5bbe279ff8efaf846c288a30870d6d532396acd101f8f2a8358110a9f449"
+hash = "8a643ef3864c0004fb0d4fe081c20bf337bbd8270cf417e95f742d9d6e7e93e7"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -510,7 +510,7 @@ hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
 
 [[files]]
 file = "config/indium-renderer.properties"
-hash = "745f7413ef71c4dd28fcdee8390e40970ecfd36bba834fa5eaa62479164fd219"
+hash = "7a1d441f30b1da04186a748c0e9f6d619eaeab43ae340406b768c8a9f4e4cdf4"
 
 [[files]]
 file = "config/iris.properties"
@@ -802,11 +802,11 @@ hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
 
 [[files]]
 file = "config/naturalist-client.properties"
-hash = "c6145adece0729f12b9caf095a96bd4c30a9abb3a109bba9962bee0fa140db13"
+hash = "64eeee508cf323029aa11777b2326ed348e00885cfc2417d86fd4d3fb8470359"
 
 [[files]]
 file = "config/naturalist-server.properties"
-hash = "292d270d5bf844845fd9b08dabf778850633cdd9e16e9ecdf5ac7f221d6caf07"
+hash = "326ceec0637f10d1b4393956e88c888693f48f79d19048437224eba8ea631d1c"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -1142,7 +1142,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "8b119d94273299335a6f6ae21e6dc5b2012357a883940dab6f22607be1d1f196"
+hash = "51ae2b8284a807489dda69ba2a5878ba17e8fca0aff38676e98931d06e5fd7fe"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -4256,7 +4256,7 @@ metafile = true
 
 [[files]]
 file = "mods/kp_visual-1.0.0.jar.pw.toml"
-hash = "1db63b42f0bba6d655077697cfe7198932e049edc46f0d92f7223884313c486e"
+hash = "592e5004df461499393115b035662a0a98b686e946e09b21286dde325b9e335e"
 metafile = true
 
 [[files]]
