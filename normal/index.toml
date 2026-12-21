@@ -286,7 +286,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "54de677c5f3f6ea1f57be80b24e406a805604bcc4b22f53450f3ebb13ae9eb6a"
+hash = "97a1dfa77df1c89c90090bd32912468418a7d76c3b4d9bfe2a432768ec9a6d0a"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -510,7 +510,7 @@ hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
 
 [[files]]
 file = "config/indium-renderer.properties"
-hash = "88b4a62f730c7e97bfeb70592dd1f9267bb71753399d9b017ed20f1849e66cbd"
+hash = "4a1a55b1fbc28bccc131a789a12be9b0b7381b2878a5c7580760930399e1c9c7"
 
 [[files]]
 file = "config/iris.properties"
@@ -802,11 +802,11 @@ hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
 
 [[files]]
 file = "config/naturalist-client.properties"
-hash = "d1de4394d0bd9f345e204ce46c733d58557f787874a64bb5af57f06cc3653088"
+hash = "a518d6bf5d52fecc7a630614952a3bf007a089da0d23ecad0af8329574afc75d"
 
 [[files]]
 file = "config/naturalist-server.properties"
-hash = "1b9fd7eb93c8f85beb795c0d8c77f2cae599c548f43fc9e05be405baaabcebc7"
+hash = "4bd66b6e283fa14073d43493c9533f7ff4a6adb21a62de22fa3c0eed0b681919"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -3713,6 +3713,10 @@ file = "kubejs/server_scripts/kp_olvidadas.js"
 hash = "1fd608362216202a61340be5119ba651abafe40f5cca0c35d7a39e58018308ab"
 
 [[files]]
+file = "kubejs/server_scripts/kp_parada.js"
+hash = "1a0f82c05377a234218f76ea80e763a04cd5f782c075c262cca5fc79e3629206"
+
+[[files]]
 file = "kubejs/server_scripts/kp_picos.js"
 hash = "c53b3ec586ff69b92094bb09ff94625ea102f091af234ad2c8edeabca15b0e5a"
 
@@ -4241,7 +4245,7 @@ metafile = true
 
 [[files]]
 file = "mods/kp_dano-1.0.0.jar.pw.toml"
-hash = "b9aff222feda6dcac4dcd6133bb002bd9a2b0e163be016a079bc5c8316e2c844"
+hash = "78aa20a85e0e5f246368aee9989c8fc9f55f505743d014c057ceee791d11a32e"
 metafile = true
 
 [[files]]
@@ -4251,7 +4255,7 @@ metafile = true
 
 [[files]]
 file = "mods/kp_visual-1.0.0.jar.pw.toml"
-hash = "6991f1b5b80d05fd81a158565c161c983bd6e6440193a05d80a701fad02d6ff0"
+hash = "bbdbc7b382c859690b551b9141f53cb2fd331acd09dba222e2903b6106d20901"
 metafile = true
 
 [[files]]
