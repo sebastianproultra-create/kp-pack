@@ -20,6 +20,9 @@
   // Cobre: más débil que la armadura rota de clase (rota = 5 de armadura, 66-96 de durabilidad).
   var COBRE = { helmet: 55, chestplate: 80, leggings: 75, boots: 65 }
   Object.keys(COBRE).forEach(p => { piezas['mythicmetals:copper_' + p] = [1, 0] })
+  // Myths of the Sea: hueso de Bake Kujira (13 de armadura) por debajo del escalón 1 de clase (tela 7).
+  set('myths_of_the_sea:bake_kujira', { helmet: [1, 0], chestplate: [2, 0], leggings: [2, 0], boots: [1, 0] })
+  piezas['myths_of_the_sea:abaia_tail_boots'] = [1, 0]
   ItemEvents.modification(event => {
     Object.keys(COBRE).forEach(p => event.modify('mythicmetals:copper_' + p, item => { item.maxDamage = COBRE[p] }))
     Object.keys(piezas).forEach(id => event.modify(id, item => {

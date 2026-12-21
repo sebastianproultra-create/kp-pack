@@ -1,0 +1,8 @@
+name = "MOTS-Fabric-1.20.1-1.3.1.jar"
+filename = "MOTS-Fabric-1.20.1-1.3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WaCchT6K/versions/PErFvJ7K/MOTS-Fabric-1.20.1-1.3.1.jar"
+hash-format = "sha1"
+hash = "d660346e81cadc98573bbf4fcb10302da39dfdcd"

@@ -777,6 +777,10 @@ file = "config/mythicmetals-config.json5"
 hash = "905bd478c06b3d8c4bc8b1d7326e2ace99255670dbbd23259ffdc5aaa9a1ef0b"
 
 [[files]]
+file = "config/myths_of_the_sea.json"
+hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
+
+[[files]]
 file = "config/naturalist-client.properties"
 hash = "8a09715b676d59d1f3b585b4f5bdf647932f0a08455c417fc0894157ee6573b1"
 
@@ -1911,6 +1915,14 @@ hash = "15be615ca75da6feebefa29b9909441d1be7abd1b7fb1dbe172c2dab91ba1800"
 [[files]]
 file = "kubejs/assets/mythicmetals/lang/es_mx.json"
 hash = "15be615ca75da6feebefa29b9909441d1be7abd1b7fb1dbe172c2dab91ba1800"
+
+[[files]]
+file = "kubejs/assets/myths_of_the_sea/lang/es_es.json"
+hash = "25c6e70964b49f54a232811e2b3aaf7cc7fe770868bb06326d6dc1a795ae6e0a"
+
+[[files]]
+file = "kubejs/assets/myths_of_the_sea/lang/es_mx.json"
+hash = "25c6e70964b49f54a232811e2b3aaf7cc7fe770868bb06326d6dc1a795ae6e0a"
 
 [[files]]
 file = "kubejs/assets/paladins/lang/es_mx.json"
@@ -3625,6 +3637,10 @@ file = "kubejs/server_scripts/kp_materiales.js"
 hash = "b1b956889c36f4b19b4d455e0aaf604f36335d26d609274b0281d62597078359"
 
 [[files]]
+file = "kubejs/server_scripts/kp_mitos.js"
+hash = "a45d152230c1585dab624a58cbd2425ea6d5505bce0f0b633da39cad43b994ff"
+
+[[files]]
 file = "kubejs/server_scripts/kp_mochilas.js"
 hash = "a4dcca870e4ec6d9e1c849f7047119535b117eea1dcb7210346f2788acd8cc50"
 
@@ -3674,7 +3690,7 @@ hash = "b653d1360aa55d0c775b0c6e56f1a464d28eb235db605ff7e740c65c4c4e334d"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_ajenas.js"
-hash = "0c2fe8824e83bc243f22556f5f46d4b7fcfa58962cccfd7025986ea68412c3ff"
+hash = "6c816dd290b29353efec4f5ce0911071a0099e5e6ba9984a9751b3e1cd9a7ffb"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_etapas.js"
@@ -3718,6 +3734,11 @@ metafile = true
 [[files]]
 file = "mods/BadOptimizations-3.0.1-1.20.1.jar.pw.toml"
 hash = "a34b24a74e820568e9cf04fb2554e13632580c4f167520eaf52cfe338b3c820c"
+metafile = true
+
+[[files]]
+file = "mods/CerbonsAPI-Fabric-1.20.1-1.1.0.jar.pw.toml"
+hash = "cb0cb71814e7efc1258e008629db771025782f579697c875cd7741f2fa3ea323"
 metafile = true
 
 [[files]]
@@ -3793,6 +3814,11 @@ metafile = true
 [[files]]
 file = "mods/LISTA DE MODS.txt.pw.toml"
 hash = "bed812fc0456be8e065f3d4221c211dd6dbc63cc9ad35768dfb4ae4a415455ed"
+metafile = true
+
+[[files]]
+file = "mods/MOTS-Fabric-1.20.1-1.3.1.jar.pw.toml"
+hash = "413fb8801e3aa3ecb1796e03fbecc071c6fc7153793a701cac8360db60a26331"
 metafile = true
 
 [[files]]
