@@ -13,3 +13,11 @@ EntityEvents.death('minecraft:player', event => {
     if (exp) exp.setTotal(p, exp.getTotal(p) - exp.getCurrent(p))
   })
 })
+
+// El enemigo que mata a alguien no desaparece: se queda esperando junto a la tumba (pedido 2026-12-20).
+EntityEvents.death('minecraft:player', event => {
+  var k = event.source.actual
+  if (!k || k.isPlayer() || !k.isLiving() || !k.setPersistenceRequired) return
+  k.setPersistenceRequired()
+  k.persistentData.putBoolean('kp_asesino', true)
+})
