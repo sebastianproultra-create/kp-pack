@@ -14,28 +14,28 @@
    "tag": "c:hoes"
   }
  ],
- "weight": 60,
+ "weight": 40,
  "style": {
   "color": "dark_red"
  },
  "attributes": [
   {
-   "type": "tiered:generic.dig_speed",
+   "type": "tiered:generic.durable",
    "modifier": {
     "name": "tiered:broken_tool_2",
     "operation": "MULTIPLY_TOTAL",
-    "amount": -0.1
+    "amount": -0.2
    },
    "optional_equipment_slots": [
     "MAINHAND"
    ]
   },
   {
-   "type": "reach-entity-attributes:reach",
+   "type": "tiered:generic.dig_speed",
    "modifier": {
     "name": "tiered:broken_tool_2",
-    "operation": "ADDITION",
-    "amount": -1.0
+    "operation": "MULTIPLY_TOTAL",
+    "amount": -0.1
    },
    "optional_equipment_slots": [
     "MAINHAND"

@@ -8,17 +8,17 @@
    "tag": "c:crossbows"
   }
  ],
- "weight": 60,
+ "weight": 40,
  "style": {
   "color": "dark_red"
  },
  "attributes": [
   {
-   "type": "tiered:generic.range_attack_damage",
+   "type": "tiered:generic.durable",
    "modifier": {
     "name": "tiered:broken_ranged_1",
     "operation": "MULTIPLY_TOTAL",
-    "amount": -0.15
+    "amount": -0.25
    },
    "optional_equipment_slots": [
     "MAINHAND",
@@ -26,7 +26,7 @@
    ]
   },
   {
-   "type": "tiered:generic.crit_chance",
+   "type": "tiered:generic.range_attack_damage",
    "modifier": {
     "name": "tiered:broken_ranged_1",
     "operation": "MULTIPLY_TOTAL",

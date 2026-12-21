@@ -1,19 +1,30 @@
 {
- "id": "kp:broken_spell",
+ "id": "kp:broken_spell_1",
  "verifiers": [
   {
    "tag": "kp:armas_hechizo"
   }
  ],
- "weight": 60,
+ "weight": 10,
  "style": {
   "color": "dark_red"
  },
  "attributes": [
   {
+   "type": "tiered:generic.durable",
+   "modifier": {
+    "name": "kp:broken_spell_1",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": -0.1
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  },
+  {
    "type": "spell_power:haste",
    "modifier": {
-    "name": "kp:broken_spell",
+    "name": "kp:broken_spell_1",
     "operation": "MULTIPLY_BASE",
     "amount": -0.03
    },

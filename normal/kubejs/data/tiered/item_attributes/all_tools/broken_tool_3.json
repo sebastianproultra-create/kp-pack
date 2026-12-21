@@ -14,39 +14,28 @@
    "tag": "c:hoes"
   }
  ],
- "weight": 60,
+ "weight": 40,
  "style": {
   "color": "dark_red"
  },
  "attributes": [
   {
+   "type": "tiered:generic.durable",
+   "modifier": {
+    "name": "tiered:broken_tool_3",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": -0.25
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  },
+  {
    "type": "tiered:generic.dig_speed",
    "modifier": {
     "name": "tiered:broken_tool_3",
     "operation": "MULTIPLY_TOTAL",
-    "amount": -0.1
-   },
-   "optional_equipment_slots": [
-    "MAINHAND"
-   ]
-  },
-  {
-   "type": "generic.movement_speed",
-   "modifier": {
-    "name": "tiered:broken_tool_3",
-    "operation": "MULTIPLY_TOTAL",
-    "amount": -0.05
-   },
-   "optional_equipment_slots": [
-    "MAINHAND"
-   ]
-  },
-  {
-   "type": "reach-entity-attributes:reach",
-   "modifier": {
-    "name": "tiered:broken_tool_3",
-    "operation": "ADDITION",
-    "amount": -1.0
+    "amount": -0.2
    },
    "optional_equipment_slots": [
     "MAINHAND"

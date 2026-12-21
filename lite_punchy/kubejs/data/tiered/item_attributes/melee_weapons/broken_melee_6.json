@@ -1,0 +1,36 @@
+{
+ "id": "tiered:broken_melee_6",
+ "verifiers": [
+  {
+   "tag": "c:swords"
+  }
+ ],
+ "weight": 40,
+ "style": {
+  "color": "dark_red"
+ },
+ "attributes": [
+  {
+   "type": "tiered:generic.durable",
+   "modifier": {
+    "name": "tiered:broken_melee_6",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": -0.1
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  },
+  {
+   "type": "generic.attack_damage",
+   "modifier": {
+    "name": "tiered:broken_melee_6",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": -0.08
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  }
+ ]
+}

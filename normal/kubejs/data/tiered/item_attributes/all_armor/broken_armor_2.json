@@ -14,17 +14,31 @@
    "tag": "c:boots"
   }
  ],
- "weight": 60,
+ "weight": 40,
  "style": {
   "color": "dark_red"
  },
  "attributes": [
   {
+   "type": "tiered:generic.durable",
+   "modifier": {
+    "name": "tiered:broken_armor_2",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": -0.15
+   },
+   "optional_equipment_slots": [
+    "FEET",
+    "LEGS",
+    "CHEST",
+    "HEAD"
+   ]
+  },
+  {
    "type": "generic.movement_speed",
    "modifier": {
     "name": "tiered:broken_armor_2",
     "operation": "MULTIPLY_TOTAL",
-    "amount": -0.1
+    "amount": -0.05
    },
    "optional_equipment_slots": [
     "FEET",

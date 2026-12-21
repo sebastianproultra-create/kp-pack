@@ -1,0 +1,38 @@
+{
+ "id": "tiered:broken_shield_6",
+ "verifiers": [
+  {
+   "tag": "c:shields"
+  }
+ ],
+ "weight": 40,
+ "style": {
+  "color": "dark_red"
+ },
+ "attributes": [
+  {
+   "type": "tiered:generic.durable",
+   "modifier": {
+    "name": "tiered:broken_shield_6",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": -0.1
+   },
+   "optional_equipment_slots": [
+    "MAINHAND",
+    "OFFHAND"
+   ]
+  },
+  {
+   "type": "generic.armor",
+   "modifier": {
+    "name": "tiered:broken_shield_6",
+    "operation": "ADDITION",
+    "amount": -2
+   },
+   "optional_equipment_slots": [
+    "MAINHAND",
+    "OFFHAND"
+   ]
+  }
+ ]
+}

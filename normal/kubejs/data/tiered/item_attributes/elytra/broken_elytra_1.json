@@ -5,17 +5,17 @@
    "id": "minecraft:elytra"
   }
  ],
- "weight": 60,
+ "weight": 20,
  "style": {
   "color": "dark_red"
  },
  "attributes": [
   {
-   "type": "generic.max_health",
+   "type": "tiered:generic.durable",
    "modifier": {
     "name": "tiered:broken_elytra_1",
-    "operation": "ADDITION",
-    "amount": -1.0
+    "operation": "MULTIPLY_TOTAL",
+    "amount": -0.2
    },
    "optional_equipment_slots": [
     "CHEST"

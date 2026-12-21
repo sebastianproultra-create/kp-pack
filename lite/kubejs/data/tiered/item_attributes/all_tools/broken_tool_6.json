@@ -1,0 +1,45 @@
+{
+ "id": "tiered:broken_tool_6",
+ "verifiers": [
+  {
+   "tag": "c:axes"
+  },
+  {
+   "tag": "c:pickaxes"
+  },
+  {
+   "tag": "c:shovels"
+  },
+  {
+   "tag": "c:hoes"
+  }
+ ],
+ "weight": 40,
+ "style": {
+  "color": "dark_red"
+ },
+ "attributes": [
+  {
+   "type": "tiered:generic.durable",
+   "modifier": {
+    "name": "tiered:broken_tool_6",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": -0.15
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  },
+  {
+   "type": "tiered:generic.dig_speed",
+   "modifier": {
+    "name": "tiered:broken_tool_6",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": -0.05
+   },
+   "optional_equipment_slots": [
+    "MAINHAND"
+   ]
+  }
+ ]
+}
