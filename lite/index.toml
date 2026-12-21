@@ -1942,15 +1942,15 @@ hash = "4c0b2cfb2cb88c4bec0ce6246f8341d2397a3ca30da49a3dcc9b57302f61a786"
 
 [[files]]
 file = "kubejs/assets/tiered/lang/en_us.json"
-hash = "7b0d7ba0f6d85df5d16df101629154393206996e12593a4f60529fa1365a83d8"
+hash = "7a83343cdac108fbc757c76e7a5d9cb593bb622ff01856ce6804763127b18c1e"
 
 [[files]]
 file = "kubejs/assets/tiered/lang/es_es.json"
-hash = "69cee8409e8d0bf47ee72c2c3011caaac8df78bf1af7b67123d60aef62875daf"
+hash = "f78e226e26fc97eaf797294e68848c3db7d7e5c82a0e27b6b3ff2f809e8cd5d7"
 
 [[files]]
 file = "kubejs/assets/tiered/lang/es_mx.json"
-hash = "69cee8409e8d0bf47ee72c2c3011caaac8df78bf1af7b67123d60aef62875daf"
+hash = "f78e226e26fc97eaf797294e68848c3db7d7e5c82a0e27b6b3ff2f809e8cd5d7"
 
 [[files]]
 file = "kubejs/assets/trinkets/lang/es_mx.json"
@@ -2325,20 +2325,36 @@ file = "kubejs/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/skil
 hash = "8fca10975688113bbb826c35b83a93bdf99b61a6ffe0b14e959dbf24de7953c8"
 
 [[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/broken_armor_1.json"
+hash = "9f8e05835eb2867fd46eb9ca328f8bbbc52b19961195ecc4951615da8fcd30bc"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/broken_armor_2.json"
+hash = "f3d8cde0be461fb42ae41fe675c1097eaeff2b4a25e79f214fe1619484837398"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/broken_armor_3.json"
+hash = "71280c3b697f7a1a57990f9ba74c4d5cbd6871ef95e17e61dc73530913001445"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_armor/broken_armor_4.json"
+hash = "f4e251d19498d7898eb8a96347ce641954492f128b0824f4ad0ddc33ce8e0621"
+
+[[files]]
 file = "kubejs/data/tiered/item_attributes/all_armor/common_armor_1.json"
-hash = "9403db937e949a600527e0f26d7a36d2c6098bec7cd8ae4ec7a43b40671965ad"
+hash = "6be6561580b37dc2609167a904e96618fe1c0919ee9604ee8ff7647f70d7483e"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/all_armor/common_armor_2.json"
-hash = "a231b7ab0815e9298a5d9b6798aa14c1ba76413df39b3987ceb7a137f36a7a6a"
+hash = "1d482ef23dbda6623b9753025f40f5d546c64a2b44a45279124981f5cf085a39"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/all_armor/common_armor_3.json"
-hash = "c2360a322ac6e6da401820e48f6023dd448992ddffe9d68829b236675710781c"
+hash = "a09606c360547816b9fb883de65d065b8323df00dad786b4ddb88d764b3f0d70"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/all_armor/common_armor_4.json"
-hash = "0fe956b31fc0ed10484f8304f7bce1da930406363b879e0f658e91b395435de4"
+hash = "14edf779a0f7e9f332f6c5b113904bff040b5e9b74733651f07b68a4da431d6a"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/all_armor/epic_armor_1.json"
@@ -2405,20 +2421,36 @@ file = "kubejs/data/tiered/item_attributes/all_armor/uncommon_armor_4.json"
 hash = "54f94b4e38bb65cefa1893c5362a16f24e621f2a697ac079ae4f8d11660569ba"
 
 [[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/broken_tool_1.json"
+hash = "63be39121303f2e7926316dbe933940d9f9c15a09e7cba6f5612ebdece6d1ffc"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/broken_tool_2.json"
+hash = "4d001d71cea0791760ca87a89798d07b82409fb73f102d567ec4feb8fa1c8aed"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/broken_tool_3.json"
+hash = "338d6553126cca74551392981a2ceddf8b227548afea64ece6f40c70fa061077"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/all_tools/broken_tool_4.json"
+hash = "59ab5447c3f7d0a6f69f50ace59f96929d0176d1e236afab29ba066279994e56"
+
+[[files]]
 file = "kubejs/data/tiered/item_attributes/all_tools/common_tool_1.json"
-hash = "1995fef59f9f34cafb986495efb878141db3de0090c732cbfad332c97ca62f87"
+hash = "6e323ee7b52a9e4a2d17f1fa8d3adc8e7a80af4f236e3cc6a05adbf6a3d61685"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/all_tools/common_tool_2.json"
-hash = "32796650b7c66fb1e20f077a86619d020526b1e98d2213c287f7b6a60a4390fb"
+hash = "a565473d1e6b31f8d2e9541e44a92fd658f9152820266b62575d994d9e9f978a"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/all_tools/common_tool_3.json"
-hash = "8bcd7f13b51232ee5ecc4a9f376904e9be679a0e22d82a556e58e1fb3b763703"
+hash = "595ee25fe47f706b6b72c2d04c586023b12bc00e66df5d30de4cf0fda9cdb0dc"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/all_tools/common_tool_4.json"
-hash = "4794599cbe4f6ecdf30c934598a6edfb084f1dacfec80ba835b691c2efbc79ef"
+hash = "907afe32a5d48856cbb0a12e3caddfd26cfe546dbcaae92df0ad4a313f36df92"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/all_tools/epic_tool_1.json"
@@ -2485,12 +2517,20 @@ file = "kubejs/data/tiered/item_attributes/all_tools/uncommon_tool_4.json"
 hash = "f037c70dbbeeffde74f54779161c5c78b47befd47fce35061ddade397e21f10d"
 
 [[files]]
+file = "kubejs/data/tiered/item_attributes/elytra/broken_elytra_1.json"
+hash = "595c8efce5d804ca60a7a5eb3333175393a18bbfb5c239a9b9ee27b7769c0a69"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/elytra/broken_elytra_2.json"
+hash = "1665ede063d2090d14c993777ec6297f2ffd05bd6a73d50659bb280570fc88c3"
+
+[[files]]
 file = "kubejs/data/tiered/item_attributes/elytra/common_elytra_1.json"
-hash = "bee75364912afba49117ccc2cfa0f8e8c98bb80a44e69d6618670349a635c1ff"
+hash = "794afe3eea81d4570aab2fb1ce133376a39c3b224626876a7a7fc192a93415a0"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/elytra/common_elytra_2.json"
-hash = "cd5fab48143a510c80ecc4405deda18aadd2680b50e703631fcef03b520ed047"
+hash = "46d67d859fbfbb9d158d8ae9d786f2d493d96f2bfbf4245c7c540bdad4e0c797"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/elytra/epic_elytra_1.json"
@@ -2525,12 +2565,20 @@ file = "kubejs/data/tiered/item_attributes/elytra/uncommon_elytra_2.json"
 hash = "398508630954fb363f8d3c5b2d7fcd0d28e34435f9380d927d186eb5e07ad6f5"
 
 [[files]]
+file = "kubejs/data/tiered/item_attributes/fishing_rod/broken_fishing_1.json"
+hash = "d0db8e924951225cd50b5e68b03007d23c56dce4bb55c15cb38381c184e5e932"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/fishing_rod/broken_fishing_2.json"
+hash = "d062a2917aa7bb8f36e00b591e11660e7fc4cb405d7ae72da3503b80f7216d9b"
+
+[[files]]
 file = "kubejs/data/tiered/item_attributes/fishing_rod/common_fishing_1.json"
-hash = "66310ddf00aca85828bf7de8dbfd9be3dbea7eb4f4ac5b7eb53fe2f50c555cc4"
+hash = "8b9d3cf24b0a4ed3021840160f594b361e07bf70026be40a4ce0086abf7744f4"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/fishing_rod/common_fishing_2.json"
-hash = "ad87b3abc704df7cb615287a1de4322e4af1ec2baf9afe3cee27cdbb1cc82b5a"
+hash = "ce6e14e99bd0b5e091f777f73934785cd5e4e1e87f64b3f3259af7b7240d46f9"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/fishing_rod/epic_fishing_1.json"
@@ -2565,20 +2613,36 @@ file = "kubejs/data/tiered/item_attributes/fishing_rod/uncommon_fishing_2.json"
 hash = "0834516398d8cbcd53cb9a5ba250861e88fcdcbbb338e192f09d40acb60f20b2"
 
 [[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/broken_melee_1.json"
+hash = "87e8f3cf0ff2eb326854b16c40d402dc6fef81976b71031e206e983b38c12685"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/broken_melee_2.json"
+hash = "8c9c49a55f09dbbb761de83ae8f63932038165b53f4c530d4ec5381e48fa1394"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/broken_melee_3.json"
+hash = "b0a972922e93034510cfb59607ff6450c2602506a3974c1c1feffe89129be3ce"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/melee_weapons/broken_melee_4.json"
+hash = "a9265373d37efb31d8ed08842c31945eb7219c0e0056a0b2a8487291d0c9280e"
+
+[[files]]
 file = "kubejs/data/tiered/item_attributes/melee_weapons/common_melee_1.json"
-hash = "4b655c9abfb0bdf8811e2b9a4ad12e813baef96df1945805fb44bc0f579bed6a"
+hash = "9e08dc26e5dd2f40b0d6c409b7d2607c538d0f9203826cf89f8b19e1f906ba5c"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/melee_weapons/common_melee_2.json"
-hash = "c09f3fe85ec4f463647ca5a7cbe40d67db3cd6a6346cc1769e072cfc5cd6cb61"
+hash = "3915697f3ccaba8e45e051702e20d4ef3739b8f640a5c1fdf6b7c186721355ee"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/melee_weapons/common_melee_3.json"
-hash = "e244b6f0a04ffd9b86fda50039c4fcc5c10395a7e048443106c7a3705ec3221a"
+hash = "8ba173d0b78df201d473478dec15f07acebf9b102bbbc1f50af0ee821c499770"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/melee_weapons/common_melee_4.json"
-hash = "c5235986423a8f20e8323b40b0abc14651ed01ad9aa31d8072ff792090c5fcbb"
+hash = "fbdb0fdc3a6666a952de0923bfa786492ff059c39936fe36962544cd2385176a"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/melee_weapons/epic_melee_1.json"
@@ -2645,20 +2709,36 @@ file = "kubejs/data/tiered/item_attributes/melee_weapons/uncommon_melee_4.json"
 hash = "1fb7aaa9b2f0a9225d32f0a7ef22a3ee596a712ed210d6daf833f736770f57a8"
 
 [[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/broken_ranged_1.json"
+hash = "a2b3059c2f5223f7908ddcb2551f98ca035bd5e669faf1e680b82349a212e90a"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/broken_ranged_2.json"
+hash = "a068286c983d125857cf6210ec818ad628dda54b8ca56ce9149c14821dbd476b"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/broken_ranged_3.json"
+hash = "1cddcc2c24eba58516dbd0ca3ac2ca96277b55b56a1f44d3fee35391ab2e7c50"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/ranged_weapons/broken_ranged_4.json"
+hash = "1f74f5f49c7db975dd946b4b6a44e4acf7515de2c428d1de97cc18d6bc2415bc"
+
+[[files]]
 file = "kubejs/data/tiered/item_attributes/ranged_weapons/common_ranged_1.json"
-hash = "6fa323412808d6b300655ada0cb6c1ded32645f41d00e24ccb9943efb1c4284b"
+hash = "9a9fd0e73632c0f8ed9c53001437f402a78cb362c04b83569c18c13bbc793b09"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/ranged_weapons/common_ranged_2.json"
-hash = "1b4613ee31c677b768440fd15183da1ea5718f579fa07236b54b65de79c5baba"
+hash = "e05b80103bfae56444d4c803c6429c74adc931154b3a455d1c106ee576336a54"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/ranged_weapons/common_ranged_3.json"
-hash = "2c76dc67d31b4ba4a4fbda01620c4bcea447641fa5cbe0c12842114da2bb65bf"
+hash = "746aba6c7c247cd7d1bade4991129b05207000aa098a9e5eeec7a6987ae80b36"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/ranged_weapons/common_ranged_4.json"
-hash = "20dab18c061b9b15af622a9b5f69bca4e96d0554f0a66eea25b8eb33c8d71a72"
+hash = "1b2459cc90b074789a5dd9bfb9b4de7ea56244a56e58daff890aa781b0243dc3"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/ranged_weapons/epic_ranged_1.json"
@@ -2725,20 +2805,36 @@ file = "kubejs/data/tiered/item_attributes/ranged_weapons/uncommon_ranged_4.json
 hash = "51a733cc674c7ba256e7039cc3f931771ef0856cc441013985daee2210c22f98"
 
 [[files]]
+file = "kubejs/data/tiered/item_attributes/shields/broken_shield_1.json"
+hash = "c510ad0740b45be916823cf8e88a0383a80ed2a929b55541e36bf568724049fc"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/broken_shield_2.json"
+hash = "cf22ad5d9cc5867ba335d41915ea4bde8b1482508d303f5c8e794a158e7b81cb"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/broken_shield_3.json"
+hash = "af69d8a4812f3528d4184bd301bf40ff0b8331464de7a3dc2182aaf2dfb2aac5"
+
+[[files]]
+file = "kubejs/data/tiered/item_attributes/shields/broken_shield_4.json"
+hash = "0510e7029d7057a90d886dc9bd745aecdc704a4a319669d539d8e85bc31f60a6"
+
+[[files]]
 file = "kubejs/data/tiered/item_attributes/shields/common_shield_1.json"
-hash = "afa203e402c12e74f988aa1f11878eeb68545fd1ceed06820673db3bc29fcc58"
+hash = "cb4705e83c7231ee528d422e3777c5de89c30912db4bf0b2a4444ecbb5957da8"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/shields/common_shield_2.json"
-hash = "684dd7b0207030e0b9889e8d0b63ebc002469dd1e95afeab4e16b1674d19d921"
+hash = "9336ca4c9d332a3532810cce963c3ac3d2e3f661b75f9fb6d7c107f2f4fa6c53"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/shields/common_shield_3.json"
-hash = "04e34345a52a8e32665dc5d388e734f87fb0b1a6507cd29e8b34cbaef9de2f65"
+hash = "403507c61292ad02438e79cde43777168bacfa8c7a0b1e688e8be7438228f20d"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/shields/common_shield_4.json"
-hash = "6e1451a3029b87dc2952099620f1b8170461ffa469bf94d8e5cebbe73963f50e"
+hash = "cfb9714adde1993e3970c3d08bc22ec1e5d4847f6e86489224d3be013ca475e8"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/shields/epic_shield_1.json"
@@ -2805,8 +2901,12 @@ file = "kubejs/data/tiered/item_attributes/shields/uncommon_shield_4.json"
 hash = "3cc3519ecf4ebb8ea51e0921ece7c9545fb9177cc2aa65bc8a88d8756e81ccf1"
 
 [[files]]
+file = "kubejs/data/tiered/item_attributes/spell_weapons/broken_spell.json"
+hash = "6b682487845672f5bf26f4ea4a1f8bb91106098eb6f3c86bcf24463289e8a820"
+
+[[files]]
 file = "kubejs/data/tiered/item_attributes/spell_weapons/common_spell.json"
-hash = "991697bbda8084470c4481709a853627acd6e8ad27ddced960670ea36da48316"
+hash = "23455a64f0358c95facd725272a749d53d8a571eca8c6483125ea225aea92239"
 
 [[files]]
 file = "kubejs/data/tiered/item_attributes/spell_weapons/epic_spell.json"

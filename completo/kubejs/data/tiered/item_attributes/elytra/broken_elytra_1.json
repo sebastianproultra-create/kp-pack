@@ -1,0 +1,25 @@
+{
+ "id": "tiered:broken_elytra_1",
+ "verifiers": [
+  {
+   "id": "minecraft:elytra"
+  }
+ ],
+ "weight": 60,
+ "style": {
+  "color": "dark_red"
+ },
+ "attributes": [
+  {
+   "type": "generic.max_health",
+   "modifier": {
+    "name": "tiered:broken_elytra_1",
+    "operation": "ADDITION",
+    "amount": -1.0
+   },
+   "optional_equipment_slots": [
+    "CHEST"
+   ]
+  }
+ ]
+}

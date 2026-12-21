@@ -1,0 +1,37 @@
+{
+ "id": "tiered:broken_armor_4",
+ "verifiers": [
+  {
+   "tag": "c:helmets"
+  },
+  {
+   "tag": "c:chestplates"
+  },
+  {
+   "tag": "c:leggings"
+  },
+  {
+   "tag": "c:boots"
+  }
+ ],
+ "weight": 60,
+ "style": {
+  "color": "dark_red"
+ },
+ "attributes": [
+  {
+   "type": "generic.armor",
+   "modifier": {
+    "name": "tiered:broken_armor_4",
+    "operation": "ADDITION",
+    "amount": -1.0
+   },
+   "optional_equipment_slots": [
+    "FEET",
+    "LEGS",
+    "CHEST",
+    "HEAD"
+   ]
+  }
+ ]
+}

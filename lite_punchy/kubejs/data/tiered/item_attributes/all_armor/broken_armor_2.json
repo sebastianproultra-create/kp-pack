@@ -1,0 +1,37 @@
+{
+ "id": "tiered:broken_armor_2",
+ "verifiers": [
+  {
+   "tag": "c:helmets"
+  },
+  {
+   "tag": "c:chestplates"
+  },
+  {
+   "tag": "c:leggings"
+  },
+  {
+   "tag": "c:boots"
+  }
+ ],
+ "weight": 60,
+ "style": {
+  "color": "dark_red"
+ },
+ "attributes": [
+  {
+   "type": "generic.movement_speed",
+   "modifier": {
+    "name": "tiered:broken_armor_2",
+    "operation": "MULTIPLY_TOTAL",
+    "amount": -0.1
+   },
+   "optional_equipment_slots": [
+    "FEET",
+    "LEGS",
+    "CHEST",
+    "HEAD"
+   ]
+  }
+ ]
+}
