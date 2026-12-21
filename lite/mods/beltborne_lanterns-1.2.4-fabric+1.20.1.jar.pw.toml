@@ -1,0 +1,8 @@
+name = "beltborne_lanterns-1.2.4-fabric+1.20.1.jar"
+filename = "beltborne_lanterns-1.2.4-fabric+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NUFDZAKS/versions/nTnLqaUg/beltborne_lanterns-1.2.4-fabric%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "ef02837192033c55619e7f5e467e4358881ffcf1"
