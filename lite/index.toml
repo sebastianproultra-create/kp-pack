@@ -1313,6 +1313,14 @@ file = "kubejs/assets/forcemaster_rpg/lang/es_mx.json"
 hash = "d10a0b274592342db72fcc79101f9db33c38ff1a02fc2cee356728809eaedce3"
 
 [[files]]
+file = "kubejs/assets/hybrid_aquatic/lang/es_es.json"
+hash = "c996b72317132518024f7beef66240812cb1d0ced265f966f569afe629bdcaa3"
+
+[[files]]
+file = "kubejs/assets/hybrid_aquatic/lang/es_mx.json"
+hash = "c996b72317132518024f7beef66240812cb1d0ced265f966f569afe629bdcaa3"
+
+[[files]]
 file = "kubejs/assets/iris/lang/es_mx.json"
 hash = "6c6706a79927f2d3766f65f0ca44d953a80f70c101a1753eaca678bdd9af687a"
 
