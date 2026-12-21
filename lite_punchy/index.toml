@@ -1905,6 +1905,14 @@ file = "kubejs/assets/mrpgc_skill_tree/lang/es_mx.json"
 hash = "ac6ffc004dc55daf19dae8f70bd5b444cbd32fefe1bfdcb59727457499a643f6"
 
 [[files]]
+file = "kubejs/assets/mythicmetals/lang/es_es.json"
+hash = "15be615ca75da6feebefa29b9909441d1be7abd1b7fb1dbe172c2dab91ba1800"
+
+[[files]]
+file = "kubejs/assets/mythicmetals/lang/es_mx.json"
+hash = "15be615ca75da6feebefa29b9909441d1be7abd1b7fb1dbe172c2dab91ba1800"
+
+[[files]]
 file = "kubejs/assets/paladins/lang/es_mx.json"
 hash = "48a4c6b130e785c5d2d420071df971c1ba3e4d8d39d670febd9501758ab9723d"
 
@@ -3642,7 +3650,7 @@ hash = "3ba98ebc7e8ff0f29b011a6faf22092918d20d957e7847bbe4fd0288b86b3a08"
 
 [[files]]
 file = "kubejs/server_scripts/kp_recetas.js"
-hash = "0ec4e8e1b589c9b9f83671411abc6c31398619a59af2b2201c86f1b1d0ce398c"
+hash = "b48f80450510d8bb6bac8404442fb60f46df2784718dc0a06f29b7f59447a091"
 
 [[files]]
 file = "kubejs/server_scripts/kp_registro.js"

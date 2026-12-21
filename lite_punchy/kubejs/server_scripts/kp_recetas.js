@@ -17,6 +17,12 @@ const EXTRA_ALEACION = {
 ServerEvents.recipes(event => {
   // Un solo sistema de armaduras: el de clase.
   event.remove({ output: /^mythicmetals:.*_(helmet|chestplate|leggings|boots)$/ })
+  // Excepción: armadura de cobre como opción barata al empezar (pedido 2026-12-20).
+  var CU = { m: '#c:copper_ingots' }
+  event.shaped('mythicmetals:copper_helmet', ['mmm', 'm m'], CU).id('kp:cobre/casco')
+  event.shaped('mythicmetals:copper_chestplate', ['m m', 'mmm', 'mmm'], CU).id('kp:cobre/pechera')
+  event.shaped('mythicmetals:copper_leggings', ['mmm', 'm m', 'm m'], CU).id('kp:cobre/grebas')
+  event.shaped('mythicmetals:copper_boots', ['m m', 'm m'], CU).id('kp:cobre/botas')
 
   // Legendarias que partían de una pieza de netherite (ya no se fabrica): ahora parten del lingote.
   event.remove({ id: 'soulsweapons:chaos_helmet' })
