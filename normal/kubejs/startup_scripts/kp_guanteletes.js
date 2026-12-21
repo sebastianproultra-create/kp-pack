@@ -11,7 +11,9 @@
     if (String(slot.getName()) != 'mainhand') return
     var d = DANO[String(stack.getId())]
     if (d === undefined) return
-    mapa.removeAll(Atributos.ATTACK_DAMAGE)
+    // Solo se cambia el daño base: el resto de modificadores (calidad) se queda.
+    var base = mapa.get(Atributos.ATTACK_DAMAGE).stream().filter(m => m.getId().equals(UUID)).findFirst()
+    if (base.isPresent()) mapa.remove(Atributos.ATTACK_DAMAGE, base.get())
     mapa.put(Atributos.ATTACK_DAMAGE, new Modificador(UUID, 'Weapon modifier', d, Op.ADDITION))
   } }))
 })()

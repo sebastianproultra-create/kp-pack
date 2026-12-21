@@ -3610,7 +3610,7 @@ hash = "6303d33a06cc110df0653cae8895a5f35d18fce20f08acce9f883712ebe76b7f"
 
 [[files]]
 file = "kubejs/server_scripts/kp_calidad.js"
-hash = "6c1e99b73b5e48dae4d4bedcd7ec6f64b1f69313a18068d2e0ae19c19048cedb"
+hash = "b71d0c9a74a11791827f89e35e412e16b7c389c66050b861a6b2005a93e6acbb"
 
 [[files]]
 file = "kubejs/server_scripts/kp_chunky_auto.js"
@@ -3746,7 +3746,7 @@ hash = "5fb63b5a6925edc22b50f8982cb594bbf098f57c38fb2e47c3f68fc13162425f"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_guanteletes.js"
-hash = "8a760ff4ff9c7deb16fac09d0ddd1ed05f2c75b1c2294f90e850c0594bbbedbf"
+hash = "fd127ccc91f33bbdf5446209dd7fa97edaed3ac0988dd31b685466927dcbb382"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_hoja.js"

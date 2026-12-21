@@ -21,6 +21,11 @@ ServerEvents.tags('item', event => {
   })
 })
 
+// GauntletItem no es espada: sin esto los guanteletes no tiran calidad y los puños sí (pedido 2026-12-21).
+ServerEvents.tags('item', event => {
+  ['iron', 'gold', 'diamond', 'netherite'].forEach(m => event.add('c:swords', 'gauntlets:' + m + '_gauntlet'))
+})
+
 // Reforjar (volver a tirar la calidad) cuesta 1 lingote de metal raro en vez de amatista.
 ServerEvents.tags('item', event => {
   event.removeAll('tiered:reforge_addition')
