@@ -3674,7 +3674,7 @@ hash = "b653d1360aa55d0c775b0c6e56f1a464d28eb235db605ff7e740c65c4c4e334d"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_ajenas.js"
-hash = "8343d876604d6845089130a51f9bc1ac861a663fb2756aa79b8936c4846f4786"
+hash = "0c2fe8824e83bc243f22556f5f46d4b7fcfa58962cccfd7025986ea68412c3ff"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_etapas.js"

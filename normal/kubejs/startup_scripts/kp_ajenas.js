@@ -17,7 +17,11 @@
   piezas['soulsweapons:withered_chest'] = [6, 1]
   piezas['soulsweapons:enhanced_withered_chest'] = [6, 1]
   piezas['tide:dragonfin_boots'] = [2, 1]
+  // Cobre: más débil que la armadura rota de clase (rota = 5 de armadura, 66-96 de durabilidad).
+  var COBRE = { helmet: 55, chestplate: 80, leggings: 75, boots: 65 }
+  Object.keys(COBRE).forEach(p => { piezas['mythicmetals:copper_' + p] = [1, 0] })
   ItemEvents.modification(event => {
+    Object.keys(COBRE).forEach(p => event.modify('mythicmetals:copper_' + p, item => { item.maxDamage = COBRE[p] }))
     Object.keys(piezas).forEach(id => event.modify(id, item => {
       item.armorProtection = piezas[id][0]
       item.armorToughness = piezas[id][1]
