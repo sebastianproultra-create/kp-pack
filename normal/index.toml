@@ -477,6 +477,10 @@ file = "config/heracles/tutorial.html"
 hash = "3ee4fc4dea2619980a842af8e3b992a25d5aa0e3405c693d4d5def280928fa03"
 
 [[files]]
+file = "config/hybrid_aquatic.json"
+hash = "4ba1633fda9f797b43d4b42319f936bc16fd71486ee2e4fc31a08466f5d05220"
+
+[[files]]
 file = "config/illagerinvasion-server.toml"
 hash = "0746e312c6ecb13ab452227d4e9721a5dc1fd2e0df027089e6c75af26c8612f0"
 
@@ -3690,7 +3694,7 @@ hash = "b653d1360aa55d0c775b0c6e56f1a464d28eb235db605ff7e740c65c4c4e334d"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_ajenas.js"
-hash = "6c816dd290b29353efec4f5ce0911071a0099e5e6ba9984a9751b3e1cd9a7ffb"
+hash = "7f9f2bd5870fd41b6a351b3eaeb25e2f75ebce322424ed030e075f7a4b26c0d5"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_etapas.js"
@@ -4117,8 +4121,18 @@ hash = "545c412ae82b048a42aae3a0f8273514bf0438e615f372b5022fca0a0b5ce185"
 metafile = true
 
 [[files]]
+file = "mods/hapi-fabric-1.20.1-1.2.1.jar.pw.toml"
+hash = "65c37b749c462200604b7a68b9702c3bbf3ea7f0c2ada37027dd15d65e55f2b4"
+metafile = true
+
+[[files]]
 file = "mods/heraclesbutton-1.0.0.jar.pw.toml"
 hash = "a32a4237cbec6b2e1017acf1458f68972298609e9681514e547c5a9b71f89b83"
+metafile = true
+
+[[files]]
+file = "mods/hybrid_aquatic-fabric-1.20.1-1.7.5.jar.pw.toml"
+hash = "48d2790d35d699b9547c4a9c9a7fdece14004e734dc52c870aed602168fe2f7d"
 metafile = true
 
 [[files]]

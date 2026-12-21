@@ -23,6 +23,14 @@
   // Myths of the Sea: hueso de Bake Kujira (13 de armadura) por debajo del escalón 1 de clase (tela 7).
   set('myths_of_the_sea:bake_kujira', { helmet: [1, 0], chestplate: [2, 0], leggings: [2, 0], boots: [1, 0] })
   piezas['myths_of_the_sea:abaia_tail_boots'] = [1, 0]
+  // Hybrid Aquatic: buceo por debajo del escalón 1 de clase; el reforzado (pide plantilla) ≈ fabricables.
+  var BUCEO = { helmet: [1, 0], suit: [2, 0], leggings: [2, 0], boots: [1, 0] }
+  set('hybrid_aquatic:diving', BUCEO)
+  set('hybrid_aquatic:glowing_diving', BUCEO)
+  set('hybrid_aquatic:reinforced_diving', { helmet: MESA.helmet, suit: MESA.chestplate, leggings: MESA.leggings, boots: MESA.boots })
+  piezas['hybrid_aquatic:nautilus_helmet'] = [1, 0]
+  piezas['hybrid_aquatic:nautilus_pauldrons'] = [2, 0]
+  piezas['hybrid_aquatic:turtle_chestplate'] = [2, 0]
   ItemEvents.modification(event => {
     Object.keys(COBRE).forEach(p => event.modify('mythicmetals:copper_' + p, item => { item.maxDamage = COBRE[p] }))
     Object.keys(piezas).forEach(id => event.modify(id, item => {

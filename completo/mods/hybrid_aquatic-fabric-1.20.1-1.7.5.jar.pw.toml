@@ -1,0 +1,8 @@
+name = "hybrid_aquatic-fabric-1.20.1-1.7.5.jar"
+filename = "hybrid_aquatic-fabric-1.20.1-1.7.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HH4FjUqN/versions/PCDAW7Vv/hybrid_aquatic-fabric-1.20.1-1.7.5.jar"
+hash-format = "sha1"
+hash = "7542469e1ac34431878e6b5988a185d91d6b22a0"

@@ -1,0 +1,8 @@
+name = "hapi-fabric-1.20.1-1.2.1.jar"
+filename = "hapi-fabric-1.20.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yv9f5EAG/versions/dbQlPTGI/hapi-fabric-1.20.1-1.2.1.jar"
+hash-format = "sha1"
+hash = "378233a076c9cf00a63da6f0825a1edfdef80080"
