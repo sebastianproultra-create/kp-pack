@@ -74,7 +74,7 @@ hash = "532fc53c0e4ab6e9a278e37654d7ca7d2c9c58e0424db09ec4ac2827a6d90074"
 
 [[files]]
 file = "config/azurelib.json"
-hash = "9f136b36f13fb0f7d0de277ecf6d933914c7dcc3f646136cd09a68e904659109"
+hash = "0e16b69d8ff953294280e955969f24aa49d2dd19cbc8eeab166715a7dd969e43"
 
 [[files]]
 file = "config/badoptimizations.txt"
@@ -102,7 +102,7 @@ hash = "0fe4c4957e56b10dbd2264d6004a450a95cf62655f895f1db95bf1c3efd06048"
 
 [[files]]
 file = "config/beltborne_lanterns_lamps.json"
-hash = "518707604cc95279b549f9f3e5c30fcbac54106fc076a9c9d7796b1b2def72bd"
+hash = "4f9c649fd7dcd4f258d8c1dbcc3c866c54e9f3254df52c778cef8ae682db25b6"
 
 [[files]]
 file = "config/berserker_rpg/effects_v5.json"
@@ -806,7 +806,7 @@ hash = "4b28fe9e6775b3aa3cea5db1d228e53c54bd9df89e0ad5e5220a505890aba4f2"
 
 [[files]]
 file = "config/naturalist-server.properties"
-hash = "7bef14018c7cd8457c29b6e393fae5efe27a24a505fda9fc4852aef08d1b4dd2"
+hash = "7c966e9a369796804d2ec9249ff5fd85fb9dda6fee0eaa7b63d9e16b33ecfaa6"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -894,7 +894,7 @@ hash = "7809f409eb6312421d1aeffa1ddfb3d8e12436552418934de548102ee7d2a2ec"
 
 [[files]]
 file = "config/refurbished_furniture.server.toml"
-hash = "0f9899bc16a974328ac5b9b25ec687fddc121b7498436045ad954ae0924f9b1e"
+hash = "ce034f27c15f5dad9d7f6d7bc8218a6e242aa23669651a940563d7182a3de97d"
 
 [[files]]
 file = "config/relics/effects.json"
@@ -2367,6 +2367,18 @@ hash = "70b3a38c7fcbc2296e634f40f0d28b7265916ce9ca46a907af9e4103d082daba"
 [[files]]
 file = "kubejs/data/minecraft/worldgen/placed_feature/ore_redstone_lower.json"
 hash = "d90d3cd1e5406b151476d288e906839828023ab066baa4c894e5ec12b9b3c573"
+
+[[files]]
+file = "kubejs/data/mrpgc_skill_tree/spell/weapon_aqua_staff_modifier_1.json"
+hash = "cb2a4c4e6c906acd4573a4e839263bdc9d84c62062cb81282e8d471524288b7f"
+
+[[files]]
+file = "kubejs/data/mrpgc_skill_tree/spell/weapon_aqua_staff_modifier_2.json"
+hash = "ab518baad397a38541a434d463ac0d61ff12d5b60403407553d43b1756c34604"
+
+[[files]]
+file = "kubejs/data/mrpgc_skill_tree/spell/weapon_aqua_staff_root.json"
+hash = "ad2d18a05cc5c9ebcd78759b8dd1624b80230055001ac5fb49f8665c1ae46d64"
 
 [[files]]
 file = "kubejs/data/mythicmetals/worldgen/placed_feature/ore_carmot.json"

@@ -1,0 +1,12 @@
+{
+  "school": "spell_power:water",
+  "range": 0.0,
+  "tier": 1,
+  "type": "MODIFIER",
+  "modifiers": [
+    {
+      "spell_pattern": "~elemental_wizards_rpg:aqua_(water_whip|waterball|splash|springwater|bubble_beam|hydro_beam)",
+      "knockback_multiply_base": 1.0
+    }
+  ]
+}
