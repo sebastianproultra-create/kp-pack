@@ -286,7 +286,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "97a1dfa77df1c89c90090bd32912468418a7d76c3b4d9bfe2a432768ec9a6d0a"
+hash = "d50def5ce80a032f81e3beadc0c617ad5a165399b17e4dc8d5134da3255edc19"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -510,11 +510,11 @@ hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
 
 [[files]]
 file = "config/indium-renderer.properties"
-hash = "4a1a55b1fbc28bccc131a789a12be9b0b7381b2878a5c7580760930399e1c9c7"
+hash = "b7de806085c5d42578413ca07f9c626187a9223fa0d259f7500105f6cdced2ca"
 
 [[files]]
 file = "config/iris.properties"
-hash = "e812449659133c44c858745ac8d710d9a9332504a084ea4e6b230fbefd480ae1"
+hash = "953eec393ce0eb595559fd61b2bca926a24dff7fd0cbe89e2f778628c0f83341"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -571,10 +571,6 @@ hash = "0bf63ea2a17517689f3becd1d4e235bb66973065a4b5bf759f97c5893c94b1bf"
 [[files]]
 file = "config/kp_hada/skin_nyan.tsv"
 hash = "6bf7693af9fec59e06edeb81dbe21fe210298f33d8a0f0091040a60be7272da4"
-
-[[files]]
-file = "config/kp_hada_oculta"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/kp_hada_skin"
@@ -802,11 +798,11 @@ hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
 
 [[files]]
 file = "config/naturalist-client.properties"
-hash = "a518d6bf5d52fecc7a630614952a3bf007a089da0d23ecad0af8329574afc75d"
+hash = "728469884e7c8d20ba7e97d5ef7f9f89939dce4f3398ffb36bf3dba19e271554"
 
 [[files]]
 file = "config/naturalist-server.properties"
-hash = "4bd66b6e283fa14073d43493c9533f7ff4a6adb21a62de22fa3c0eed0b681919"
+hash = "228bc2cdce85d5569d3a60172ba2cb3fb1045645500a40d10b2f57fc60df5818"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -930,7 +926,7 @@ hash = "1033686088a7f09ff250bf061e101616a597ae62c40ee2af5d6ef3b71edbdd05"
 
 [[files]]
 file = "config/rpg_series/loot_fallback_report.json"
-hash = "f93fb2c8c3fc84a2a6525559cc033725b6468dbff48128f47224d3b908503979"
+hash = "7cf5e831b0c5f3d7f39c5e3d35c9bc3fc09b5676e2d86279672ec565c53f978f"
 
 [[files]]
 file = "config/rpg_series/loot_misc.json"
@@ -942,7 +938,7 @@ hash = "97635814eddfe6c691c13cc25c01345b9da87a7588e3b5af11d1903d6e52cf9e"
 
 [[files]]
 file = "config/rpg_series/tag_cache.json"
-hash = "916c249e940b0a892e2d31c4474f546503b913468df0a03e49ba928ebfad0e05"
+hash = "03ae4809098d48e9bc880e61e0807623b223cbfbb232a8eda25153f2dced11e8"
 
 [[files]]
 file = "config/rpgdifficulty.json"
@@ -1142,7 +1138,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "8b119d94273299335a6f6ae21e6dc5b2012357a883940dab6f22607be1d1f196"
+hash = "8de33769e40a0d0972d208cb4197572f2f9875a9fe4015ebb232e2334b50731b"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
