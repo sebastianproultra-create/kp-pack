@@ -3682,7 +3682,7 @@ hash = "948e8b5d1d105b7b6102fe91fec11b4cce0aaecc3bed65f9a90e0230847f1d50"
 
 [[files]]
 file = "kubejs/server_scripts/kp_guardia_jefes.js"
-hash = "58ac3746f085bcbfb6bfe1ebce60babefcaee6325656b8c2f733756a8a50c468"
+hash = "04a1c33f5b9146b056221316b20cc58e8c813cf9293fb5b507e45d58da452bb0"
 
 [[files]]
 file = "kubejs/server_scripts/kp_guias.js"
