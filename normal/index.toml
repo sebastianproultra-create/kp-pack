@@ -209,6 +209,10 @@ file = "config/combatroll/server.json5"
 hash = "6c3ec2b2926b78c73dddf0cfedaf483efb7c3fe8a093f557e560ab280a0683f4"
 
 [[files]]
+file = "config/continuity.json"
+hash = "00267a602028cbb037dcb0b5f803db31bed284235ca9c1ea189ad4179311a2f4"
+
+[[files]]
 file = "config/corgilib/announcement_config.json5"
 hash = "5746e713a32d7a0c7fc3b1f48ffce4c3173b094108bbc7f4ebb5449ef7139e99"
 
@@ -286,7 +290,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "a3318579aaec03d9700dd7a73b718f07888ff5cc01fe9feb4393bca660ebe048"
+hash = "c4d3390974cd2cd681f1e332f776621d7ae98dbafaf04cdd3bbb505024865552"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -510,7 +514,7 @@ hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
 
 [[files]]
 file = "config/indium-renderer.properties"
-hash = "7bfae95b1112c9235347c69b43c3625022568a5769162201d749f564ea0dfc88"
+hash = "a846982796028b8507c572b10e56ef36d6d9b1e7675026f0685a4346f4daf634"
 
 [[files]]
 file = "config/iris.properties"
@@ -798,11 +802,11 @@ hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
 
 [[files]]
 file = "config/naturalist-client.properties"
-hash = "b9dd820fb488545db0a36814b3841c700a11455abc5b837fa5ba42f170af9757"
+hash = "0112904f31193c3c7944b34864b012981728ec23e911a4521ee63ddf0f7e642b"
 
 [[files]]
 file = "config/naturalist-server.properties"
-hash = "50772436ea5dbcf159ea5a5241939094453ce7dc0aa4734214c54257c4d55e69"
+hash = "7870c9babd62eb8c1b57392f528bc62e2cbcd82ab7baa084cf300c1408d439da"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -878,7 +882,7 @@ hash = "d2fe2219bd8365243606d8b49cf76274c18628c53271e6cbccc2eaabd7633046"
 
 [[files]]
 file = "config/punchy_moves/camera.json"
-hash = "e1a5a2537613adfab89ad660a1563c6782b52527219d01f465941e566cab2149"
+hash = "d5a53c4c7683351175e9eab8566af404840941f9d8b14a360b5ea6aa573d352c"
 
 [[files]]
 file = "config/punchy_moves/tutorial_seen_v1"
@@ -3754,7 +3758,7 @@ hash = "3cd0f90393b8a6db0c7fe52ece44992462825ea9ac893ab1e8759a41e3c14003"
 
 [[files]]
 file = "kubejs/server_scripts/kp_waystones_privadas.js"
-hash = "5117875f56c2833a0993a08a592fbe80b3ad264e50031a9048670d6c491a6c9c"
+hash = "8f1580abcdc59bd4f45b51330bacecd406e60fc3e28766bdf5ccd5adecddfd14"
 
 [[files]]
 file = "kubejs/server_scripts/kp_yunque.js"
