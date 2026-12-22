@@ -74,7 +74,7 @@ hash = "532fc53c0e4ab6e9a278e37654d7ca7d2c9c58e0424db09ec4ac2827a6d90074"
 
 [[files]]
 file = "config/azurelib.json"
-hash = "0e16b69d8ff953294280e955969f24aa49d2dd19cbc8eeab166715a7dd969e43"
+hash = "9f136b36f13fb0f7d0de277ecf6d933914c7dcc3f646136cd09a68e904659109"
 
 [[files]]
 file = "config/badoptimizations.txt"
@@ -102,7 +102,7 @@ hash = "0fe4c4957e56b10dbd2264d6004a450a95cf62655f895f1db95bf1c3efd06048"
 
 [[files]]
 file = "config/beltborne_lanterns_lamps.json"
-hash = "4f9c649fd7dcd4f258d8c1dbcc3c866c54e9f3254df52c778cef8ae682db25b6"
+hash = "518707604cc95279b549f9f3e5c30fcbac54106fc076a9c9d7796b1b2def72bd"
 
 [[files]]
 file = "config/berserker_rpg/effects_v5.json"
@@ -290,7 +290,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "05f295f1b7f2b60780ca886e117211a9c4db2256c0fb3936fd215a99257545c2"
+hash = "ed076fe4eaac4f3688e7ccd6bd8f39a66587f305248cd8ab97c3310058c501f0"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -514,11 +514,11 @@ hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
 
 [[files]]
 file = "config/indium-renderer.properties"
-hash = "85612e49d0ab3580f43e830d091afad35ab7c622f0dda1c647c20ed645768b52"
+hash = "cc14b6a7be864d7b07d41eb6b6c8e71f0484838988ba5575ba04cb12df653ce0"
 
 [[files]]
 file = "config/iris.properties"
-hash = "03875c46cb52bdaadacdf026b7d0762f789be4f96cd281a5c9362b7691dcfa11"
+hash = "ce2d0e617b3cfd31c139af75f76317cd7b9184249e33a4424c44d6b2d2f56660"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -786,7 +786,7 @@ hash = "c44243b05b0178794f2f54f18fd600551cef3439847d0c3afd30b91143d504b5"
 
 [[files]]
 file = "config/mutantmonsters-common.toml"
-hash = "5fa0d307e56f2987cce9da1f6832846d61baa41fd4e422486fbe2b00c13dc671"
+hash = "278d5a0bbd92026dcf414708ccbf473c3ca8c8d19c373e52bd5cb432a778d82c"
 
 [[files]]
 file = "config/mutantmonsters-server.toml"
@@ -802,11 +802,11 @@ hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
 
 [[files]]
 file = "config/naturalist-client.properties"
-hash = "4b28fe9e6775b3aa3cea5db1d228e53c54bd9df89e0ad5e5220a505890aba4f2"
+hash = "db4d7a635f211be29dbf2226e6a0367c4741b8ec9d76e68bc4179b395e3c773b"
 
 [[files]]
 file = "config/naturalist-server.properties"
-hash = "7c966e9a369796804d2ec9249ff5fd85fb9dda6fee0eaa7b63d9e16b33ecfaa6"
+hash = "c628c56f64342a393c328da6bd5800c196ea74b04a3d84299ce3dc6a3d703fc7"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -905,6 +905,10 @@ file = "config/relics/items_v2.json"
 hash = "ec8f32890d3bb3f6aee8121d27136aa41adb500099fec6c9a2b3d26e7016f7bd"
 
 [[files]]
+file = "config/resolutionscaler.json"
+hash = "03e07c8cbb88045f79f6512b1cf4bbdc508eba1206ba3aa637cf6df659718972"
+
+[[files]]
 file = "config/rogues/effects.json"
 hash = "1fd6eef19ca8b0a97f15588f17f7f6b8b159114cc255cd4c7161f46f6d01ba39"
 
@@ -930,7 +934,7 @@ hash = "fe85c2798e86a913551618fb44c815b8e9279d3e7b04a538db1a4ef62de86071"
 
 [[files]]
 file = "config/rpg_series/loot_fallback_report.json"
-hash = "7cf5e831b0c5f3d7f39c5e3d35c9bc3fc09b5676e2d86279672ec565c53f978f"
+hash = "f6109fe8e41281adf02a8c4ad151a9b21227e18529c3d0d439ec059a3404ab3b"
 
 [[files]]
 file = "config/rpg_series/loot_misc.json"
