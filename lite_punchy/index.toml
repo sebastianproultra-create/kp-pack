@@ -786,7 +786,7 @@ hash = "c44243b05b0178794f2f54f18fd600551cef3439847d0c3afd30b91143d504b5"
 
 [[files]]
 file = "config/mutantmonsters-common.toml"
-hash = "278d5a0bbd92026dcf414708ccbf473c3ca8c8d19c373e52bd5cb432a778d82c"
+hash = "a8e255952eea19bfb115d3874e7b74431c58339d27cc90bb9b961407d72d7b67"
 
 [[files]]
 file = "config/mutantmonsters-server.toml"
