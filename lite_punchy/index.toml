@@ -3758,7 +3758,7 @@ hash = "3cd0f90393b8a6db0c7fe52ece44992462825ea9ac893ab1e8759a41e3c14003"
 
 [[files]]
 file = "kubejs/server_scripts/kp_waystones_privadas.js"
-hash = "8f1580abcdc59bd4f45b51330bacecd406e60fc3e28766bdf5ccd5adecddfd14"
+hash = "fc0b267cfd0165fbc028f64425888f92cb7893104a47966aa5c262fe195dd586"
 
 [[files]]
 file = "kubejs/server_scripts/kp_yunque.js"

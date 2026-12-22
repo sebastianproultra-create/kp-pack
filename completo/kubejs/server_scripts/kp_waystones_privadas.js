@@ -1,7 +1,7 @@
-// Waystones privadas (pedido 2026-12-21): si el nombre termina en "privada" (con o sin paréntesis), solo quien la colocó puede activarla,
-// usarla o romperla; a los demás se les borra de su lista. Quitando "(privada)" del nombre vuelve a ser normal.
+// Waystones privadas (pedido 2026-12-21): si el nombre contiene "privada" o "privado" en cualquier parte, solo quien la colocó
+// puede activarla, usarla o romperla; a los demás se les borra de su lista. Quitando la palabra vuelve a ser normal.
 var KPW_PWM = Java.loadClass('net.blay09.mods.waystones.core.PlayerWaystoneManager')
-var KPW_PRIVADA = /\(?privad[ao]\)?\s*$/i
+var KPW_PRIVADA = /privad[ao]/i
 
 function kpwDe(level, pos) {
   var be = level.getBlockEntity(pos)
