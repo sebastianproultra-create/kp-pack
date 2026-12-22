@@ -1150,7 +1150,7 @@ hash = "b6fa506bf960e9974833e2617332aa60a61826c876407ec3271c0bfd2e010124"
 
 [[files]]
 file = "config/waystones-common.toml"
-hash = "3c3a2fca564353cf5639b1448490e8179167efff7241c8da808e58b8df7aca8e"
+hash = "2328ce480caedcef72868e9c23ce2db4e68864812afc22afb81910a0a7324db8"
 
 [[files]]
 file = "config/witcher_rpg/effects_v0.json"
@@ -3751,6 +3751,10 @@ hash = "e723c039636cb457cc893c51c0fb522d3ca00213dd0a8c079a4d9cc7b2b54d2b"
 [[files]]
 file = "kubejs/server_scripts/kp_trofeos.js"
 hash = "3cd0f90393b8a6db0c7fe52ece44992462825ea9ac893ab1e8759a41e3c14003"
+
+[[files]]
+file = "kubejs/server_scripts/kp_waystones_privadas.js"
+hash = "5117875f56c2833a0993a08a592fbe80b3ad264e50031a9048670d6c491a6c9c"
 
 [[files]]
 file = "kubejs/server_scripts/kp_yunque.js"
