@@ -1,6 +1,7 @@
 // Generado por kp-ajustes/objetos.py: trofeos de jefe y materiales de mejora de armadura.
 StartupEvents.registry('item', event => {
   event.create('emblema_aprendiz').rarity('uncommon').tooltip(Text.translate('item.kubejs.emblema_aprendiz.desc').gray())
+  event.create('fragmento_coraza').rarity('uncommon').tooltip(Text.translate('item.kubejs.fragmento_coraza.desc').gray())
   event.create('esencia_mazmorra').rarity('uncommon').tooltip(Text.translate('item.kubejs.esencia_mazmorra.desc').gray())
   event.create('corazon_helado').rarity('uncommon').tooltip(Text.translate('item.kubejs.corazon_helado.desc').gray())
   event.create('placa_reforzada').rarity('uncommon').tooltip(Text.translate('item.kubejs.placa_reforzada.desc').gray())

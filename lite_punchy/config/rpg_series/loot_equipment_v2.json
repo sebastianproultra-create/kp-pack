@@ -160,7 +160,7 @@
           "weight": 1
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 28
         }
       ]
@@ -201,7 +201,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 1708
         }
       ]
@@ -242,7 +242,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 1708
         }
       ]
@@ -283,7 +283,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 1708
         }
       ]
@@ -324,7 +324,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 1708
         }
       ]
@@ -365,7 +365,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 1708
         }
       ]
@@ -576,7 +576,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 812
         }
       ]
@@ -598,7 +598,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 812
         }
       ]
@@ -1377,7 +1377,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -1428,7 +1428,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -1446,7 +1446,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 392
         }
       ]
@@ -1681,7 +1681,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -1713,7 +1713,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -1735,7 +1735,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -1789,7 +1789,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -1887,7 +1887,7 @@
           "weight": 1
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 28
         }
       ]
@@ -1905,7 +1905,7 @@
           "weight": 14
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 392
         }
       ]
@@ -1933,7 +1933,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 392
         }
       ]
@@ -1979,7 +1979,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 840
         }
       ]
@@ -2150,7 +2150,7 @@
           "weight": 1596
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 1176
         }
       ]
@@ -2168,7 +2168,7 @@
           "weight": 1596
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 1176
         }
       ]
@@ -2200,7 +2200,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 1204
         }
       ]
@@ -2269,7 +2269,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 1232
         }
       ]
@@ -2348,7 +2348,7 @@
           }
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 392
         }
       ]
@@ -2417,7 +2417,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 812
         }
       ]
@@ -2464,7 +2464,7 @@
           }
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 392
         }
       ]
@@ -2492,7 +2492,7 @@
           }
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 392
         }
       ]
@@ -2544,7 +2544,7 @@
           "weight": 14
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 392
         }
       ]
@@ -2572,7 +2572,7 @@
           }
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 392
         }
       ]
@@ -2613,7 +2613,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -2635,7 +2635,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -2733,7 +2733,7 @@
           }
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 784
         }
       ]
@@ -2756,7 +2756,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 28
         }
       ]
@@ -2801,7 +2801,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 1484
         }
       ]
@@ -2831,7 +2831,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 1484
         }
       ]
@@ -2886,7 +2886,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 672
         }
       ]
@@ -2947,7 +2947,7 @@
           }
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 28
         }
       ]
@@ -3009,7 +3009,7 @@
           "weight": 93
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 2604
         }
       ]
@@ -3066,7 +3066,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 28
         }
       ]
@@ -3088,7 +3088,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -3119,7 +3119,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 1176
         }
       ]
@@ -3174,7 +3174,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -3202,7 +3202,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 28
         }
       ]
@@ -3247,7 +3247,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 336
         }
       ]
@@ -3277,7 +3277,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 756
         }
       ]
@@ -3299,7 +3299,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -3556,7 +3556,7 @@
           "weight": 28
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 784
         }
       ]
@@ -3598,7 +3598,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -3912,7 +3912,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -3939,7 +3939,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -3975,7 +3975,7 @@
           "weight": 1064
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 2352
         }
       ]
@@ -4131,7 +4131,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -4163,7 +4163,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -4214,7 +4214,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -4287,7 +4287,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -4319,7 +4319,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -4351,7 +4351,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -4383,7 +4383,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -4414,7 +4414,7 @@
           "weight": 39
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 1092
         }
       ]
@@ -4441,7 +4441,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -4473,7 +4473,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -4505,7 +4505,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -4614,7 +4614,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 28
         }
       ]
@@ -4637,7 +4637,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 28
         }
       ]
@@ -4669,7 +4669,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 420
         }
       ]
@@ -4715,7 +4715,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 28
         }
       ]
@@ -4781,7 +4781,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 28
         }
       ]
@@ -4799,7 +4799,7 @@
           "weight": 532
         },
         {
-          "id": "kubejs:emblema_aprendiz",
+          "id": "kubejs:fragmento_coraza",
           "weight": 28
         }
       ]

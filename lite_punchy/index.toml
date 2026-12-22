@@ -290,7 +290,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "439c81226c4933d390fe8745b53827e6ae9e05a7c2d46557095f05ce9cacf68c"
+hash = "05f295f1b7f2b60780ca886e117211a9c4db2256c0fb3936fd215a99257545c2"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -514,7 +514,7 @@ hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
 
 [[files]]
 file = "config/indium-renderer.properties"
-hash = "ee4f4f2aa0e5059445c9fb20cc5f2fb0b558764c154be3664ab2ec7eeaa1fe34"
+hash = "85612e49d0ab3580f43e830d091afad35ab7c622f0dda1c647c20ed645768b52"
 
 [[files]]
 file = "config/iris.properties"
@@ -802,11 +802,11 @@ hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
 
 [[files]]
 file = "config/naturalist-client.properties"
-hash = "578620aee123bfd2660e57ef220be43b9b3075049bf384df78fe5ebe517be8e4"
+hash = "4b28fe9e6775b3aa3cea5db1d228e53c54bd9df89e0ad5e5220a505890aba4f2"
 
 [[files]]
 file = "config/naturalist-server.properties"
-hash = "f0d7afc7b3fd5e4f9e22fa87b408c41a89c9a44b28c21ee7bff2b845ae8a1680"
+hash = "7bef14018c7cd8457c29b6e393fae5efe27a24a505fda9fc4852aef08d1b4dd2"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -926,7 +926,7 @@ hash = "df3435fff28b5b7deb2329d2de56b369235b22798c00905cf0a24cdc367c61bf"
 
 [[files]]
 file = "config/rpg_series/loot_equipment_v2.json"
-hash = "1033686088a7f09ff250bf061e101616a597ae62c40ee2af5d6ef3b71edbdd05"
+hash = "fe85c2798e86a913551618fb44c815b8e9279d3e7b04a538db1a4ef62de86071"
 
 [[files]]
 file = "config/rpg_series/loot_fallback_report.json"
@@ -1350,11 +1350,11 @@ hash = "043267bb55756fde1cc9e84f6cb7735c54ae9a632b9bd16b201b3bf7deafc066"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "6c9439d4ba86bbe6ce395a193b2d6cd30f80a451f8a8b99075d3a3c490245952"
+hash = "27483c105f59c1d45da7bc3f43c6d2bb4e5e857f2b68d923f4dd7f7aff22b01e"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/es_ar.json"
-hash = "259544c8c3809e9e21d4b8156d3ac9a513a73751979ee1a40fb089db090c823f"
+hash = "d547b37f90188441f703dfc99a1dc860b55d77d44c3768980e5885ab07332735"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/es_co.json"
@@ -1362,11 +1362,11 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/es_es.json"
-hash = "259544c8c3809e9e21d4b8156d3ac9a513a73751979ee1a40fb089db090c823f"
+hash = "d547b37f90188441f703dfc99a1dc860b55d77d44c3768980e5885ab07332735"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/es_mx.json"
-hash = "259544c8c3809e9e21d4b8156d3ac9a513a73751979ee1a40fb089db090c823f"
+hash = "d547b37f90188441f703dfc99a1dc860b55d77d44c3768980e5885ab07332735"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/diario_cazador_3d.json"
@@ -1523,6 +1523,10 @@ hash = "092f8d030fb42e3b13deb0796e2c02c6cf9e7f34a1723e3958bed74c745b0b77"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/forcemaster_rota_legs.png"
 hash = "e6320ef0084fbd6e1da482f402454d534b60b255b909348da46f65b19ccdbf55"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/fragmento_coraza.png"
+hash = "3c78006ed4b326e457c5b2f60cc2faf1b25ee75c62d7bcc9c0b194833f951993"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/guerrero_rota_chest.png"
@@ -3602,7 +3606,7 @@ hash = "6adc82059db7c8d50d54ca9886e4519bbef6f5445aaf7510a3ee532889b3e7a7"
 
 [[files]]
 file = "kubejs/server_scripts/kp_armaduras.js"
-hash = "3d9d732d62a57af9ee9b4accd6b13e16ac5fcef72019d06b7e57f03fedb0d580"
+hash = "0d8270c6c7c9b5f71f74757d2eae12f0ae2a613eca395fc5b58e050bd42bf10b"
 
 [[files]]
 file = "kubejs/server_scripts/kp_armas.js"
@@ -3675,6 +3679,10 @@ hash = "540706b074a9c6a89b13215086e0d6edd0751e99c19f36d87835ea9f89b93c73"
 [[files]]
 file = "kubejs/server_scripts/kp_fauna.js"
 hash = "562883703c085e191694d2ad5e887e96a49f24cc584874d72fef73cceadf1f33"
+
+[[files]]
+file = "kubejs/server_scripts/kp_fragmentos.js"
+hash = "c3e56e86dc52389428d18072c718d12ee7b9188e5f2528f34979f4d4dbe679fd"
 
 [[files]]
 file = "kubejs/server_scripts/kp_grupo.js"
@@ -3762,7 +3770,7 @@ hash = "e723c039636cb457cc893c51c0fb522d3ca00213dd0a8c079a4d9cc7b2b54d2b"
 
 [[files]]
 file = "kubejs/server_scripts/kp_trofeos.js"
-hash = "3cd0f90393b8a6db0c7fe52ece44992462825ea9ac893ab1e8759a41e3c14003"
+hash = "93222d4ab3bab935c75c1cea8c9c540e16c8ccf6f9827c55a529269a23e41b56"
 
 [[files]]
 file = "kubejs/server_scripts/kp_waystones_privadas.js"
@@ -3790,7 +3798,7 @@ hash = "5f7677750bda94461372276e3c8a2cc737375be4e03336a2f91a9116133b519f"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_objetos.js"
-hash = "2b7b98f2437f205a6d17f24b1647d158085ef78a0205f42f45ac613e909babe2"
+hash = "a9c73d0867189dc1b69549a7fa2a968515b7cc7d3d3215db451fb0141afea041"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_punos_ocultos.js"

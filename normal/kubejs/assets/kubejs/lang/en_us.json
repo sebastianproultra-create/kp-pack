@@ -1,6 +1,6 @@
 {
  "item.kubejs.emblema_aprendiz": "Emblema de aprendiz",
- "item.kubejs.emblema_aprendiz.desc": "Trofeo de la etapa 1. Fabrica armadura de clase de escalón 1.",
+ "item.kubejs.emblema_aprendiz.desc": "Trofeo antiguo de la etapa 1. En la mesa de crafteo se cambia por 2 fragmentos de coraza.",
  "item.kubejs.esencia_mazmorra": "Esencia de mazmorra",
  "item.kubejs.esencia_mazmorra.desc": "Trofeo de jefe de la etapa 2. Mejora al escalón 2.",
  "item.kubejs.corazon_helado": "Corazón helado",
@@ -80,5 +80,7 @@
  "item.kubejs.witcher_rota_head": "Casco roto (Witcher)",
  "item.kubejs.witcher_rota_chest": "Peto roto (Witcher)",
  "item.kubejs.witcher_rota_legs": "Grebas rotas (Witcher)",
- "item.kubejs.witcher_rota_feet": "Botas rotas (Witcher)"
+ "item.kubejs.witcher_rota_feet": "Botas rotas (Witcher)",
+ "item.kubejs.fragmento_coraza": "Fragmento de coraza",
+ "item.kubejs.fragmento_coraza.desc": "Lo sueltan a veces los mobs duros (no los jefes). Fabrica armadura de clase de escalón 1."
 }

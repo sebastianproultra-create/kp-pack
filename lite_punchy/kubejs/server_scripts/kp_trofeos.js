@@ -7,7 +7,7 @@ const CRISTALES = ['armory_rpgs:champion_upgrade_crystal', 'armory_rpgs:conquero
   'more_rpg_classes:ravager_upgrade_crystal', 'more_rpg_classes:ascetic_upgrade_crystal']
 const OLVIDADOS = ['armory_rpgs:champion_forgotten_upgrade_crystal', 'armory_rpgs:conqueror_forgotten_upgrade_crystal',
   'armory_rpgs:redeemer_forgotten_upgrade_crystal', 'armory_rpgs:vanquisher_forgotten_upgrade_crystal']
-const EMBLEMA = ['kubejs:emblema_aprendiz'], ESENCIA = ['kubejs:esencia_mazmorra'], CORAZON = ['kubejs:corazon_helado']
+const EMBLEMA = ['kubejs:fragmento_coraza'], ESENCIA = ['kubejs:esencia_mazmorra'], CORAZON = ['kubejs:corazon_helado']
 const TROFEO_JEFE = {
   'mutantmonsters:mutant_zombie': EMBLEMA, 'mutantmonsters:mutant_skeleton': EMBLEMA,
   'aquamirae:maze_mother': ESENCIA, 'mutantmonsters:mutant_enderman': CRISTALES,
