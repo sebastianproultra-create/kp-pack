@@ -4530,6 +4530,11 @@ hash = "92c34c924dc3c5ee4b13fbf8895704b29a8dea6cee319745d5d68eba48548830"
 metafile = true
 
 [[files]]
+file = "mods/toms_storage_fabric-1.20-1.7.1.jar.pw.toml"
+hash = "d9608e4f2a25f3f07d04442a118352d85f79c2fcbe9297b9303c5c66455b85b9"
+metafile = true
+
+[[files]]
 file = "mods/travelersbackpack-fabric-1.20.1-9.1.56.jar.pw.toml"
 hash = "964c4883138263bc56b51a146320229042c80065a9f1b814ab63fd712efd5d47"
 metafile = true
