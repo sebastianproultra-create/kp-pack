@@ -286,7 +286,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "d50def5ce80a032f81e3beadc0c617ad5a165399b17e4dc8d5134da3255edc19"
+hash = "a3318579aaec03d9700dd7a73b718f07888ff5cc01fe9feb4393bca660ebe048"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -510,7 +510,7 @@ hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
 
 [[files]]
 file = "config/indium-renderer.properties"
-hash = "b7de806085c5d42578413ca07f9c626187a9223fa0d259f7500105f6cdced2ca"
+hash = "7bfae95b1112c9235347c69b43c3625022568a5769162201d749f564ea0dfc88"
 
 [[files]]
 file = "config/iris.properties"
@@ -798,11 +798,11 @@ hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
 
 [[files]]
 file = "config/naturalist-client.properties"
-hash = "728469884e7c8d20ba7e97d5ef7f9f89939dce4f3398ffb36bf3dba19e271554"
+hash = "b9dd820fb488545db0a36814b3841c700a11455abc5b837fa5ba42f170af9757"
 
 [[files]]
 file = "config/naturalist-server.properties"
-hash = "228bc2cdce85d5569d3a60172ba2cb3fb1045645500a40d10b2f57fc60df5818"
+hash = "50772436ea5dbcf159ea5a5241939094453ce7dc0aa4734214c54257c4d55e69"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -1083,6 +1083,10 @@ hash = "83e0d650511b8a3780c26bf5bc158d0e7378fbb79c4acb247cfefa07ff5dbd89"
 [[files]]
 file = "config/tiered.json5"
 hash = "3e7ee5222dbf2d8cf7f84ec634b59d02dbaa25b3c7a696cd0bfb4a0f44f98eac"
+
+[[files]]
+file = "config/toms_storage.json"
+hash = "9d8618b1e931bb01dcd78cd3058428eef19e97483c67aaf25d49dfb96b9f634c"
 
 [[files]]
 file = "config/transition.json"
@@ -4072,6 +4076,11 @@ metafile = true
 [[files]]
 file = "mods/combatroll-fabric-1.3.3+1.20.1.jar.pw.toml"
 hash = "a46a3ca8afe8a86865bfd74a0737c2dabf3c922aca4ec07732936ff71b806c11"
+metafile = true
+
+[[files]]
+file = "mods/continuity-3.0.0+1.20.1.jar.pw.toml"
+hash = "adee961f1155a5526cadc5ad8f2682271232349bc3ef1a5e13592b2415bef3bc"
 metafile = true
 
 [[files]]
