@@ -290,7 +290,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "c4d3390974cd2cd681f1e332f776621d7ae98dbafaf04cdd3bbb505024865552"
+hash = "439c81226c4933d390fe8745b53827e6ae9e05a7c2d46557095f05ce9cacf68c"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -514,11 +514,11 @@ hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
 
 [[files]]
 file = "config/indium-renderer.properties"
-hash = "a846982796028b8507c572b10e56ef36d6d9b1e7675026f0685a4346f4daf634"
+hash = "ee4f4f2aa0e5059445c9fb20cc5f2fb0b558764c154be3664ab2ec7eeaa1fe34"
 
 [[files]]
 file = "config/iris.properties"
-hash = "c72d61e7bb26ee2dd854ff0b0781ba9b13d20fcb1bbb28babaf43fbe103d33ba"
+hash = "3433a40e0f6eaf511929331f2dc2e33492ffddc6b5eeb84a00f2e531e87281d2"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -802,11 +802,11 @@ hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
 
 [[files]]
 file = "config/naturalist-client.properties"
-hash = "0112904f31193c3c7944b34864b012981728ec23e911a4521ee63ddf0f7e642b"
+hash = "578620aee123bfd2660e57ef220be43b9b3075049bf384df78fe5ebe517be8e4"
 
 [[files]]
 file = "config/naturalist-server.properties"
-hash = "7870c9babd62eb8c1b57392f528bc62e2cbcd82ab7baa084cf300c1408d439da"
+hash = "f0d7afc7b3fd5e4f9e22fa87b408c41a89c9a44b28c21ee7bff2b845ae8a1680"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -882,7 +882,7 @@ hash = "d2fe2219bd8365243606d8b49cf76274c18628c53271e6cbccc2eaabd7633046"
 
 [[files]]
 file = "config/punchy_moves/camera.json"
-hash = "d5a53c4c7683351175e9eab8566af404840941f9d8b14a360b5ea6aa573d352c"
+hash = "e1a5a2537613adfab89ad660a1563c6782b52527219d01f465941e566cab2149"
 
 [[files]]
 file = "config/punchy_moves/tutorial_seen_v1"
@@ -1146,7 +1146,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "8de33769e40a0d0972d208cb4197572f2f9875a9fe4015ebb232e2334b50731b"
+hash = "2684f87618ced174f24c973d3608a4a5e3e11b5ec91ed126ffa889ea7bf9ce75"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -3679,6 +3679,10 @@ hash = "562883703c085e191694d2ad5e887e96a49f24cc584874d72fef73cceadf1f33"
 [[files]]
 file = "kubejs/server_scripts/kp_grupo.js"
 hash = "948e8b5d1d105b7b6102fe91fec11b4cce0aaecc3bed65f9a90e0230847f1d50"
+
+[[files]]
+file = "kubejs/server_scripts/kp_guardia_jefes.js"
+hash = "341563ed6dd5ddde25e7347406528e4f135b14084ec0d6af6c33d2e58b38370c"
 
 [[files]]
 file = "kubejs/server_scripts/kp_guias.js"
