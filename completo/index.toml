@@ -3642,7 +3642,7 @@ hash = "b294dbd07c5895b5db09dfce863ba2c74193564b544bebe5e6d0c8750d0ad930"
 
 [[files]]
 file = "kubejs/server_scripts/kp_comparador.js"
-hash = "c3b772b36b8e1c495c927177d4faf332b64233e750fa312775f15d777ef6565c"
+hash = "9b12013e1a6c37b9f353cde005a7edf3dbc721255a6b037d91a27d9b847fc05c"
 
 [[files]]
 file = "kubejs/server_scripts/kp_conjuntos.js"
