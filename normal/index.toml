@@ -290,7 +290,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "ed076fe4eaac4f3688e7ccd6bd8f39a66587f305248cd8ab97c3310058c501f0"
+hash = "07df6c6c46deba4f44e051c621ce69c66cad40fdb40060d89810b364d2ee79ac"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -514,7 +514,7 @@ hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
 
 [[files]]
 file = "config/indium-renderer.properties"
-hash = "cc14b6a7be864d7b07d41eb6b6c8e71f0484838988ba5575ba04cb12df653ce0"
+hash = "a4376d53a509ff508787d18fb25eaf7d517228124aff6f2d757e7ab6ba24d448"
 
 [[files]]
 file = "config/iris.properties"
@@ -786,7 +786,7 @@ hash = "c44243b05b0178794f2f54f18fd600551cef3439847d0c3afd30b91143d504b5"
 
 [[files]]
 file = "config/mutantmonsters-common.toml"
-hash = "a8e255952eea19bfb115d3874e7b74431c58339d27cc90bb9b961407d72d7b67"
+hash = "ecb5aefb98b6a80cf4a5294a24173fe805f0e0117ebfb8164682f4a550f5c63e"
 
 [[files]]
 file = "config/mutantmonsters-server.toml"
@@ -802,11 +802,11 @@ hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
 
 [[files]]
 file = "config/naturalist-client.properties"
-hash = "db4d7a635f211be29dbf2226e6a0367c4741b8ec9d76e68bc4179b395e3c773b"
+hash = "d99467d40fb47790bf97d7c0c6c5b240071e1be7cac98b094797a6013e89ec61"
 
 [[files]]
 file = "config/naturalist-server.properties"
-hash = "c628c56f64342a393c328da6bd5800c196ea74b04a3d84299ce3dc6a3d703fc7"
+hash = "1590f086a43df62dc668f42e222e45e1b052b242dc08a2bd454929b672f9ca25"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -1150,7 +1150,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "2684f87618ced174f24c973d3608a4a5e3e11b5ec91ed126ffa889ea7bf9ce75"
+hash = "51ae2b8284a807489dda69ba2a5878ba17e8fca0aff38676e98931d06e5fd7fe"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -2038,7 +2038,7 @@ hash = "f8472f5327a263d5d24c2425c41380e37fc1b96953b965bae15b845ee0b908aa"
 
 [[files]]
 file = "kubejs/client_scripts/kp_conjuntos_cliente.js"
-hash = "125159be88c95cd37ae087e9646797c699d4f21e8450b06224d2e40d674e2b22"
+hash = "888a73809a38e897fc96134bb88d25a1308d0f0e5c51f941dea695798c6ed34a"
 
 [[files]]
 file = "kubejs/client_scripts/kp_diario_cliente.js"
