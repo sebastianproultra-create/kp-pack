@@ -3666,7 +3666,7 @@ hash = "9b12013e1a6c37b9f353cde005a7edf3dbc721255a6b037d91a27d9b847fc05c"
 
 [[files]]
 file = "kubejs/server_scripts/kp_conjuntos.js"
-hash = "d2db1510309cabf2d63ac31d57e5dc65ae2e23d412e5ec7639e9e7b1fb592963"
+hash = "fd7ce2e2fbe67aedc29f5345a6f55fd902c4150f54dc85802171de587c90c584"
 
 [[files]]
 file = "kubejs/server_scripts/kp_contador_muertes.js"
@@ -3743,6 +3743,10 @@ hash = "a4dcca870e4ec6d9e1c849f7047119535b117eea1dcb7210346f2788acd8cc50"
 [[files]]
 file = "kubejs/server_scripts/kp_muerte.js"
 hash = "207098d3fd0f10c0a9d4e3d0d4130d5132381933c0ca8c5b882782b968de9e83"
+
+[[files]]
+file = "kubejs/server_scripts/kp_naturalist.js"
+hash = "f7f581f09ed7bca93bc0edc77eec08c446734fb02ffffff09ce18da7abc19289"
 
 [[files]]
 file = "kubejs/server_scripts/kp_olvidadas.js"
