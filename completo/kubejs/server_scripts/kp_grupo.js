@@ -26,4 +26,5 @@ var MINIMO = {
   'graveyard:lich': 3,
   'mebahelcreaturesdraugr:skeletal_dragon': 3
 }
+global.kpJefes = MINIMO
 })()

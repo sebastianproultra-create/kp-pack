@@ -11,6 +11,7 @@
     ;[p.headArmorItem, p.chestArmorItem, p.legsArmorItem, p.feetArmorItem].forEach(function (it) {
       var d = PIEZA[String(it.id)]
       if (!d) return
+      if (it.damageValue >= it.maxDamage) return // destrozada (mod kp_armaduras)
       var esc = it.nbt && it.nbt.getInt('kp_escalon') ? it.nbt.getInt('kp_escalon') : d[2]
       var c = cuenta[d[0]] || (cuenta[d[0]] = { rol: d[1], clase: d[3], n: 0, esc: esc })
       c.n++

@@ -8,6 +8,8 @@ StartupEvents.registry('item', event => {
   event.create('placa_netherite').rarity('uncommon').tooltip(Text.translate('item.kubejs.placa_netherite.desc').gray())
   event.create('placa_epica').rarity('rare').tooltip(Text.translate('item.kubejs.placa_epica.desc').gray())
   event.create('placa_celestial').rarity('epic').tooltip(Text.translate('item.kubejs.placa_celestial.desc').gray())
+  event.create('invocador_zombie').rarity('uncommon').tooltip(Text.translate('item.kubejs.invocador_zombie.desc').gray())
+  event.create('invocador_esqueleto').rarity('uncommon').tooltip(Text.translate('item.kubejs.invocador_esqueleto.desc').gray())
   event.create('cristal_pulido_champion').rarity('rare').tooltip(Text.translate('item.kubejs.cristal_pulido_champion.desc').gray())
   event.create('cristal_pulido_champion_olvidado').rarity('epic').tooltip(Text.translate('item.kubejs.cristal_pulido_champion_olvidado.desc').gray())
   event.create('cristal_pulido_conqueror').rarity('rare').tooltip(Text.translate('item.kubejs.cristal_pulido_conqueror.desc').gray())

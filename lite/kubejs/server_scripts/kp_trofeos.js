@@ -2,6 +2,8 @@
 // Sin límite diario: para equiparse todos hay que repetir jefes.
 const RADIO = 64
 const TROFEOS_POR_JEFE = 2
+// Los mutantes de la etapa 1 dejan más (pedido 2026-12-26).
+const TROFEOS_EXTRA = { 'mutantmonsters:mutant_zombie': 4, 'mutantmonsters:mutant_skeleton': 4 }
 const CRISTALES = ['armory_rpgs:champion_upgrade_crystal', 'armory_rpgs:conqueror_upgrade_crystal', 'armory_rpgs:redeemer_upgrade_crystal',
   'armory_rpgs:vanquisher_upgrade_crystal', 'more_rpg_classes:warden_upgrade_crystal', 'more_rpg_classes:virtuoso_upgrade_crystal',
   'more_rpg_classes:ravager_upgrade_crystal', 'more_rpg_classes:ascetic_upgrade_crystal']
@@ -33,16 +35,18 @@ EntityEvents.death(event => {
   if (!lista) return
   var presentes = event.level.players.filter(p => cerca(p, e))
   if (!presentes.length) return
-  // 2 trofeos por jefe, cada uno sorteado aparte (los cristales pueden salir distintos).
+  var cuantos = TROFEOS_EXTRA[String(e.type)] || TROFEOS_POR_JEFE
+  // Cada trofeo se sortea aparte (los cristales pueden salir distintos).
   var nombres = []
-  for (var k = 0; k < TROFEOS_POR_JEFE; k++) {
+  for (var k = 0; k < cuantos; k++) {
     var item = lista[Math.floor(Math.random() * lista.length)]
     e.getServer().runCommandSilent('execute in ' + e.level.dimension + ' run summon minecraft:item ' + Math.floor(e.x) + ' ' + Math.floor(e.y + 1) + ' ' + Math.floor(e.z)
       + ' {Item:{id:"' + item + '",Count:1b},Tags:["kp_trofeo_' + escalonDe(lista) + '"],Glowing:1b,Invulnerable:1b,Age:-32768}')
     nombres.push(Item.of(item).item.getDescriptionId())
   }
+  if (lista.length == 1) nombres = [nombres[0]]
   presentes.forEach(p => {
-    var t = Text.of('El jefe dejó ' + TROFEOS_POR_JEFE + ' trofeos para el grupo: ').gold()
+    var t = Text.of('El jefe dejó ' + cuantos + ' trofeos para el grupo: ').gold()
     nombres.forEach((n, i) => { t = t.append(Text.translate(n).yellow()); if (i < nombres.length - 1) t = t.append(Text.of(', ').gold()) })
     p.tell(t)
   })

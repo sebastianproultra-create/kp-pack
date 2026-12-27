@@ -1,12 +1,12 @@
 name = "KP Completo"
 author = "KP"
-version = "2026.12.24-0230"
+version = "2026.12.27-0129"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5da07193e7e56f2ec5ec31ca7077435d46ea874902cd37ea5f68d847037996f2"
+hash = "af2f99cfa41442f225e461ebffd610d3b6df7d81e10b8c336f7eba790a41023f"
 
 [versions]
 minecraft = "1.20.1"

@@ -10,7 +10,13 @@
   var TOPE_GOLPE = 0.45      // un solo golpe nunca pasa de este % de tu vida máxima
   var TOPE_JEFE = 0.4        // ni un jefe te mata en menos de tres golpes seguidos estando con vida llena
   var RADIO = 10
-  var DANO_BASE = 1.15     // todos los monstruos normales, desde la etapa 1
+  var DANO_BASE = 1        // todos los monstruos normales, desde la etapa 1 (1,15 hasta 2026-12-26: morían demasiado)
+  // Los que más matan según el registro de Holy (2026-12-27) pegan menos. El primero que encaje manda.
+  var SUAVES = [
+    [0.8, /^(mebahelcreaturesdraugr:(draugr|draugr_archer|skeleton_warrior)|takesapillage:(legioner|archer)|graveyard:(wraith|corrupted_vindicator)|naturalist:bear)$/],
+    [0.9, /^(minecraft:skeleton|naturalist:(black_bear|tiger)|mebahelcreaturesdraugr:.*|enderzoology:fallen_(knight|mount)|graveyard:(acolyte|corrupted_pillager)|mobs_of_mythology:kobold_warrior)$/]
+  ]
+  function suave(id) { for (var i = 0; i < SUAVES.length; i++) if (SUAVES[i][1].test(id)) return SUAVES[i][0]; return 1 }
   var VIDA_BASE = 0.2
   var avisos = {}
   var reloj = 0
@@ -44,7 +50,7 @@
     var atacante = fuente.actual
     if (!atacante || atacante.isPlayer() || !atacante.isLiving()) return golpe
     if (global.kpJefes && global.kpJefes[String(atacante.type)]) {
-      if (global.kpDanoJefe) golpe *= global.kpDanoJefe(victima.server)
+      if (global.kpDanoJefe) golpe *= global.kpDanoJefe(victima)
       if (global.kpDanoExtra && global.kpDanoExtra[String(atacante.type)]) golpe *= global.kpDanoExtra[String(atacante.type)]
       return Math.min(golpe, victima.maxHealth * TOPE_JEFE)
     }
@@ -57,7 +63,7 @@
       if (e.isLiving() && !e.isPlayer() && e.target && String(e.target.uuid) == String(victima.uuid)) n++
     }
     mult += Math.max(0, n - LIBRES) * POR_ENEMIGO
-    mult = Math.min(mult, MAX_MULT) * DANO_BASE * (1 + (global.kpEtapa ? global.kpEtapa(victima.server) - 1 : 0) * POR_ETAPA)
+    mult = Math.min(mult, MAX_MULT) * DANO_BASE * suave(String(atacante.type)) * (1 + (global.kpEtapa ? global.kpEtapa(victima.server) - 1 : 0) * POR_ETAPA)
 
     var dano = Math.min(golpe * mult, victima.maxHealth * TOPE_GOLPE)
 

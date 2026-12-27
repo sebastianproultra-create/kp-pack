@@ -1,0 +1,8 @@
+name = "kp_barcos-1.0.0.jar"
+filename = "kp_barcos-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sebastianproultra-create/kp-pack/main/archivos/mods/kp_barcos-1.0.0.jar"
+hash-format = "sha1"
+hash = "edd36f148245dfeacd2d99d5acef831b34a616c0"

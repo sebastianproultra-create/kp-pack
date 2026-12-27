@@ -117,6 +117,14 @@ file = "config/berserker_rpg/tweaks_v2.json"
 hash = "0d138f4e503a0b57cee8703a3b4e2419d21dee1a65c66d4c9d14f793fc561cfe"
 
 [[files]]
+file = "config/better_looting.toml"
+hash = "332ecd78d40e5ca2bde4a09b45e0140e5156edb0281ae908c2b0fd76833b0b94"
+
+[[files]]
+file = "config/better_looting/skins/README.txt"
+hash = "1bd19e4cede5557553c11e809451c5c90797c28fcaa3c531b6b858d755c8ff14"
+
+[[files]]
 file = "config/bettercombat/client.json5"
 hash = "8b11818b19f97decfcb119cce4038bfe28e83fbf3d2173a5472df678fce1a842"
 
@@ -290,7 +298,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "07df6c6c46deba4f44e051c621ce69c66cad40fdb40060d89810b364d2ee79ac"
+hash = "dbcd445cd9caa5fc922e558c2405535baf308038c88dfe19123c9b2fd92ec8d5"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -514,7 +522,7 @@ hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
 
 [[files]]
 file = "config/indium-renderer.properties"
-hash = "a4376d53a509ff508787d18fb25eaf7d517228124aff6f2d757e7ab6ba24d448"
+hash = "f89c03781c26c5b87aee21a7d80416136321037d13abc96cef94b480f2c639b5"
 
 [[files]]
 file = "config/iris.properties"
@@ -546,7 +554,7 @@ hash = "477842561502a6dcb4383a5c9afaa6b9bfbe509a8961238109a5e5c9be1b09f8"
 
 [[files]]
 file = "config/jade/usernamecache.json"
-hash = "1ed8607801e182748544b6fc8b273f05fc3c390fef9ed904713f81d4d29709e9"
+hash = "0fc6ba4fa51687cc83b0b2b3bd037b2ee904105a77c851b6672682094cd28a84"
 
 [[files]]
 file = "config/jewelry/items_v8.json"
@@ -786,7 +794,7 @@ hash = "c44243b05b0178794f2f54f18fd600551cef3439847d0c3afd30b91143d504b5"
 
 [[files]]
 file = "config/mutantmonsters-common.toml"
-hash = "ecb5aefb98b6a80cf4a5294a24173fe805f0e0117ebfb8164682f4a550f5c63e"
+hash = "bc41aafe93b02bac7cb81f470354853b550a4e74c00cf472e2eb09896e936409"
 
 [[files]]
 file = "config/mutantmonsters-server.toml"
@@ -802,7 +810,7 @@ hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
 
 [[files]]
 file = "config/naturalist-client.properties"
-hash = "d99467d40fb47790bf97d7c0c6c5b240071e1be7cac98b094797a6013e89ec61"
+hash = "8499141b206a527d7f280e3659db4c777485742730d16caca136e6e38b722f4c"
 
 [[files]]
 file = "config/naturalist-server.properties"
@@ -995,6 +1003,10 @@ hash = "3e5b250f6fa5e4ffb246fd04e6dcffde1cbf4da77d424e9d88e115444427cb09"
 [[files]]
 file = "config/skill_tree_rpgs/effects.json"
 hash = "6a536b0a67d857d51af410e3dd438402fc6cb040ba87ab347498d5048d6c8745"
+
+[[files]]
+file = "config/smallships-client.toml"
+hash = "3dc59064c0d5fe6d61503a645ae8a85951e6cf6a52ffa3410844299b8ba18d71"
 
 [[files]]
 file = "config/sodium-extra-options.json"
@@ -1354,11 +1366,11 @@ hash = "043267bb55756fde1cc9e84f6cb7735c54ae9a632b9bd16b201b3bf7deafc066"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "27483c105f59c1d45da7bc3f43c6d2bb4e5e857f2b68d923f4dd7f7aff22b01e"
+hash = "420a2303cd8890af914ad8e3b62cf308bd1060febb0af903296b06c40114d04d"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/es_ar.json"
-hash = "d547b37f90188441f703dfc99a1dc860b55d77d44c3768980e5885ab07332735"
+hash = "588f7a6e883ad4fbff9c55dbe1fd20dc0612e1850707a4de386bcb84b465e70e"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/es_co.json"
@@ -1366,11 +1378,11 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/es_es.json"
-hash = "d547b37f90188441f703dfc99a1dc860b55d77d44c3768980e5885ab07332735"
+hash = "588f7a6e883ad4fbff9c55dbe1fd20dc0612e1850707a4de386bcb84b465e70e"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/es_mx.json"
-hash = "d547b37f90188441f703dfc99a1dc860b55d77d44c3768980e5885ab07332735"
+hash = "588f7a6e883ad4fbff9c55dbe1fd20dc0612e1850707a4de386bcb84b465e70e"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/diario_cazador_3d.json"
@@ -1551,6 +1563,14 @@ hash = "aaa322db9b5b82feef503dcf6bf9d8e9e89d80c2f851a9e786cba9304b72aaa8"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/hoja_diario.png"
 hash = "0872e87f60f87f9b113f33a188e659f0e4ece3a0235ab00eb463d16aa7ae6fa7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/invocador_esqueleto.png"
+hash = "2173e2e1f30e5f8b24b7ed42ac0f838b45df927360de59f8f6b92fd946cf6d04"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/invocador_zombie.png"
+hash = "6321aba8fe02ebac7a0529d52048ebbcdcb9f8d6b61626878d88b9db954bb707"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/mago_rota_chest.png"
@@ -2030,7 +2050,7 @@ hash = "1ba3a0a8d814935da476a118c092e8c8311e07a4fada1cdead19bca9ab3eb6fe"
 
 [[files]]
 file = "kubejs/client_scripts/kp_armadura_info.js"
-hash = "6176ec594b3fb89be8e4067bf1a83b7332ab626e12dd18aed808e61c2e1d3ae8"
+hash = "6437b83717a7e734f6c5a402d5a2fa2a75732ffb526f439988a46dc505258ba8"
 
 [[files]]
 file = "kubejs/client_scripts/kp_cine_cliente.js"
@@ -3666,7 +3686,7 @@ hash = "9b12013e1a6c37b9f353cde005a7edf3dbc721255a6b037d91a27d9b847fc05c"
 
 [[files]]
 file = "kubejs/server_scripts/kp_conjuntos.js"
-hash = "fd7ce2e2fbe67aedc29f5345a6f55fd902c4150f54dc85802171de587c90c584"
+hash = "a3dafff439b335b642326ab23177013a1ec581de47079a781faacf66a3eece41"
 
 [[files]]
 file = "kubejs/server_scripts/kp_contador_muertes.js"
@@ -3682,7 +3702,7 @@ hash = "82b087440364f1c40cfd30eb3d5ae9fb543f7850bc7545a7e7bf4a85321d472b"
 
 [[files]]
 file = "kubejs/server_scripts/kp_desafio.js"
-hash = "155d4c9ba32752c486778b4e3da9edad51d9754f275265b6b15fd10d55ebcc32"
+hash = "5bd5a70b5926c42504a465c05ee52c93b109284ef895951ac077b15ecaba41d6"
 
 [[files]]
 file = "kubejs/server_scripts/kp_diario.js"
@@ -3698,11 +3718,11 @@ hash = "562883703c085e191694d2ad5e887e96a49f24cc584874d72fef73cceadf1f33"
 
 [[files]]
 file = "kubejs/server_scripts/kp_fragmentos.js"
-hash = "c3e56e86dc52389428d18072c718d12ee7b9188e5f2528f34979f4d4dbe679fd"
+hash = "bad84fa197900a088015b0257a722abc1135b75748a99b3ef7652180de725ee8"
 
 [[files]]
 file = "kubejs/server_scripts/kp_grupo.js"
-hash = "948e8b5d1d105b7b6102fe91fec11b4cce0aaecc3bed65f9a90e0230847f1d50"
+hash = "0d8cc7a7da755c03724f9e2d3ed840061594542a34c09863bfc138ff3909b7d7"
 
 [[files]]
 file = "kubejs/server_scripts/kp_guardia_jefes.js"
@@ -3725,8 +3745,12 @@ file = "kubejs/server_scripts/kp_historia.js"
 hash = "9274a761a428c9744d65587c31325659fa530e913ffabba75b90bed40c5fbae4"
 
 [[files]]
+file = "kubejs/server_scripts/kp_invocador.js"
+hash = "94bb668a33a697278e2bdd72338e993680cd3cb492b4f70aea6d430508216caf"
+
+[[files]]
 file = "kubejs/server_scripts/kp_jefes.js"
-hash = "07d8304c8d31528728804fff79c6bbf52e169dd27ceec1dc21e03ba04b10732e"
+hash = "e175f5c4945205dff040710485cdff77187a7d62febd2692b0af4a234744598b"
 
 [[files]]
 file = "kubejs/server_scripts/kp_materiales.js"
@@ -3770,7 +3794,7 @@ hash = "5ca93ad2bd9c8a51f73a95b75e5abbdee6f0bd578b2f1f5d9b6c5f824a27fa73"
 
 [[files]]
 file = "kubejs/server_scripts/kp_recetas.js"
-hash = "b48f80450510d8bb6bac8404442fb60f46df2784718dc0a06f29b7f59447a091"
+hash = "772cc29568124e92e024c1197d7be230525b4abe8777b2addeed328828da2720"
 
 [[files]]
 file = "kubejs/server_scripts/kp_registro.js"
@@ -3790,7 +3814,7 @@ hash = "e723c039636cb457cc893c51c0fb522d3ca00213dd0a8c079a4d9cc7b2b54d2b"
 
 [[files]]
 file = "kubejs/server_scripts/kp_trofeos.js"
-hash = "93222d4ab3bab935c75c1cea8c9c540e16c8ccf6f9827c55a529269a23e41b56"
+hash = "6ff6e4039ebc38913190d9f072d4ed2aa88c60925ed7dd57d595a9a4fb95c0d9"
 
 [[files]]
 file = "kubejs/server_scripts/kp_waystones_privadas.js"
@@ -3803,6 +3827,10 @@ hash = "b653d1360aa55d0c775b0c6e56f1a464d28eb235db605ff7e740c65c4c4e334d"
 [[files]]
 file = "kubejs/startup_scripts/kp_ajenas.js"
 hash = "7f9f2bd5870fd41b6a351b3eaeb25e2f75ebce322424ed030e075f7a4b26c0d5"
+
+[[files]]
+file = "kubejs/startup_scripts/kp_durabilidad.js"
+hash = "e86a28408c89b434e347a493fbcf76a129a82589c4abd61a105d83461777e78c"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_etapas.js"
@@ -3818,7 +3846,7 @@ hash = "5f7677750bda94461372276e3c8a2cc737375be4e03336a2f91a9116133b519f"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_objetos.js"
-hash = "a9c73d0867189dc1b69549a7fa2a968515b7cc7d3d3215db451fb0141afea041"
+hash = "de2bce21dbaaa6418dc561fb68badca1c73777d971f07ad94ce4e3fd41381b0d"
 
 [[files]]
 file = "kubejs/startup_scripts/kp_punos_ocultos.js"
@@ -4093,6 +4121,11 @@ hash = "d365c792303b78e424bd2941337ad54d3adf06935b02f992abb06f239ddd52d6"
 metafile = true
 
 [[files]]
+file = "mods/better_looting-1.20.1-fabric-2.1.2.jar.pw.toml"
+hash = "aa604f73cbb36426f7bdecefb9a5110e5094f069737ca70f5e5dac6f2fb0e3a5"
+metafile = true
+
+[[files]]
 file = "mods/bettercombat-fabric-1.9.0+1.20.1.jar.pw.toml"
 hash = "6061e0da6ea96c49c355e85a3d2671285672a40a0919e62ca9c68f7220bafb40"
 metafile = true
@@ -4289,7 +4322,7 @@ metafile = true
 
 [[files]]
 file = "mods/kp-diario.jar.pw.toml"
-hash = "48630f43f82fe3bd0e76815d3aab629ecdfe22721fc6de813d8460f7144fc857"
+hash = "f3b672a1eaa9e61ee08abd01a76922aa01db42bd01a83032889c371309ad6ecc"
 metafile = true
 
 [[files]]
@@ -4298,13 +4331,33 @@ hash = "4dfc5ba253e1023561805f55b2d164df1e1c4d1ea92ab964530960b38d88408e"
 metafile = true
 
 [[files]]
+file = "mods/kp_armaduras-1.0.0.jar.pw.toml"
+hash = "7d8876866194ecf71ed3eaebe6618d3847237a334695292800a310cf966ae5df"
+metafile = true
+
+[[files]]
+file = "mods/kp_barcos-1.0.0.jar.pw.toml"
+hash = "3413e03d2d87c38fe63c557702d1322b348c065c3291c5d74a088db68063f9a2"
+metafile = true
+
+[[files]]
+file = "mods/kp_botin-1.0.0.jar.pw.toml"
+hash = "f8037c211dc9371a0c5a69069ce5c8466956a28763cab5723d5830bcf7ef92f6"
+metafile = true
+
+[[files]]
 file = "mods/kp_dano-1.0.0.jar.pw.toml"
 hash = "78aa20a85e0e5f246368aee9989c8fc9f55f505743d014c057ceee791d11a32e"
 metafile = true
 
 [[files]]
+file = "mods/kp_forja-1.0.0.jar.pw.toml"
+hash = "6ed433fcdb5534d957691c705e0b0495d4d7a1d00da50b9369f07d30bf3b0f9e"
+metafile = true
+
+[[files]]
 file = "mods/kp_hada-1.0.0.jar.pw.toml"
-hash = "b8139bd33856c29786520807b1e3fedd99ce0e281a96fadb8f0f5210433b0dc8"
+hash = "3382eeab5a40898577150705a9179bfc55b56b063ec70ac326bf0029b339ae87"
 metafile = true
 
 [[files]]
@@ -4525,6 +4578,11 @@ metafile = true
 [[files]]
 file = "mods/skill_tree-fabric-1.6.2+1.20.1.jar.pw.toml"
 hash = "dedec6db0ede59379518401d3e8bf3088b65b754ce05825b3a047bbb4b3dfcf3"
+metafile = true
+
+[[files]]
+file = "mods/smallships-fabric-1.20.1-2.0.2.jar.pw.toml"
+hash = "141fe3c5586d32346079feaeaad24f7115a09e838617011917315a484d71f492"
 metafile = true
 
 [[files]]

@@ -1,12 +1,12 @@
 // Jefes: vida por etapa (además del escalado por jugadores de rpgdifficulty) e invocaciones bloqueadas hasta que el mundo llegue a su etapa.
 // Vida base por jefe (antes del escalado por jugadores cercanos de rpgdifficulty, que la multiplica ~1.3 con uno): sube con la etapa y el jefe hito (el más fuerte) cierra cada una.
 var JEFES_VIDA = {
-  'mutantmonsters:mutant_zombie': 2100, 'mutantmonsters:mutant_skeleton': 1800, 'aquamirae:maze_mother': 3500, 'mutantmonsters:mutant_enderman': 6200,
-  'soulsweapons:night_shade': 1600, 'soulsweapons:draugr_boss': 2700,
-  'minecraft:elder_guardian': 3100, 'bosses_of_mass_destruction:void_blossom': 3900, 'mebahelcreaturesdraugr:draugr_overlord': 3500, 'soulsweapons:returning_knight': 5100,
-  'bosses_of_mass_destruction:lich': 3900, 'aquamirae:captain_cornelia': 3900, 'graveyard:lich': 4200, 'soulsweapons:moonknight': 4700, 'minecraft:warden': 5500,
-  'bosses_of_mass_destruction:gauntlet': 5700, 'soulsweapons:chaos_monarch': 6200, 'mebahelcreaturesdraugr:skeletal_dragon': 6000, 'soulsweapons:accursed_lord_boss': 7000, 'minecraft:wither': 7500,
-  'bosses_of_mass_destruction:obsidilith': 8300, 'soulsweapons:day_stalker': 9400, 'soulsweapons:night_prowler': 9400, 'minecraft:ender_dragon': 11700
+  'mutantmonsters:mutant_zombie': 2200, 'mutantmonsters:mutant_skeleton': 1900, 'aquamirae:maze_mother': 3700, 'mutantmonsters:mutant_enderman': 6500,
+  'soulsweapons:night_shade': 1700, 'soulsweapons:draugr_boss': 2850,
+  'minecraft:elder_guardian': 3250, 'bosses_of_mass_destruction:void_blossom': 4100, 'mebahelcreaturesdraugr:draugr_overlord': 3700, 'soulsweapons:returning_knight': 5350,
+  'bosses_of_mass_destruction:lich': 4100, 'aquamirae:captain_cornelia': 4100, 'graveyard:lich': 4400, 'soulsweapons:moonknight': 4950, 'minecraft:warden': 5800,
+  'bosses_of_mass_destruction:gauntlet': 6000, 'soulsweapons:chaos_monarch': 6500, 'mebahelcreaturesdraugr:skeletal_dragon': 6300, 'soulsweapons:accursed_lord_boss': 7350, 'minecraft:wither': 7900,
+  'bosses_of_mass_destruction:obsidilith': 8700, 'soulsweapons:day_stalker': 9850, 'soulsweapons:night_prowler': 9850, 'minecraft:ender_dragon': 12300
 }
 
 // Etapa mínima del mundo para poder invocar con cada objeto. La etapa sube al derrotar al jefe hito de la etapa anterior (el más fuerte de cada etapa).
@@ -104,17 +104,17 @@ ItemEvents.pickedUp('kubejs:hoja_diario', event => {
   server.runCommandSilent('title @a subtitle {"text":"' + (ahora > HITOS.length ? 'Camino completado' : 'Etapa ' + ahora + ': los monstruos son más fuertes') + '","color":"gold"}')
 })
 
-// Cuantos hay conectados decide vida y daño de los jefes.
-var VIDA_POR_JUGADOR = 0.25, VIDA_TOPE = 3
-var DANO_POR_JUGADOR = 0.06, DANO_TOPE = 1.5
-function porJugadores(server, paso, tope) {
-  return Math.min(tope, 1 + paso * Math.max(0, server.players.size() - 1))
+// Cuántos hay conectados decide vida y daño de los jefes (confirmado 2026-12-26): ir solo con gente en el server es más difícil.
+var VIDA_POR_JUGADOR = 0.15, VIDA_TOPE = 3
+var DANO_POR_JUGADOR = 0.02, DANO_TOPE = 1.2
+function porJugadores(e, paso, tope) {
+  return Math.min(tope, 1 + paso * Math.max(0, e.getServer().players.size() - 1))
 }
-global.kpDanoJefe = server => porJugadores(server, DANO_POR_JUGADOR, DANO_TOPE)
+global.kpDanoJefe = victima => porJugadores(victima, DANO_POR_JUGADOR, DANO_TOPE)
 
 // Se reajusta al golpearlo, por si entraron o salieron jugadores; conserva la proporción de vida que le queda.
-function ajustarVida(e, server) {
-  var mult = porJugadores(server, VIDA_POR_JUGADOR, VIDA_TOPE)
+function ajustarVida(e) {
+  var mult = porJugadores(e, VIDA_POR_JUGADOR, VIDA_TOPE)
   var antes = e.persistentData.getDouble('kp_mult') || 1
   if (Math.abs(mult - antes) < 0.001) return
   var parte = e.health / e.maxHealth
@@ -123,9 +123,9 @@ function ajustarVida(e, server) {
   e.setHealth(e.maxHealth * parte)
 }
 
-// Los minijefes de la primera etapa piden ayuda al ir perdiendo (a 2/3 y a 1/3 de vida) y pegan más.
+// Los minijefes de la primera etapa piden ayuda al ir perdiendo (a 2/3 y a 1/3 de vida) y todos los jefes pegan x0,95 (pedido 2026-12-26: bajar el daño solo un pelín).
 var REFUERZOS = { 'mutantmonsters:mutant_zombie': 'minecraft:zombie', 'mutantmonsters:mutant_skeleton': 'minecraft:skeleton' }
-global.kpDanoExtra = { 'mutantmonsters:mutant_zombie': 1.45, 'mutantmonsters:mutant_skeleton': 1.45, 'soulsweapons:draugr_boss': 1.1, 'soulsweapons:night_shade': 1.1, 'aquamirae:maze_mother': 1.1, 'minecraft:elder_guardian': 1.1, 'bosses_of_mass_destruction:void_blossom': 1.1, 'mebahelcreaturesdraugr:draugr_overlord': 1.1, 'soulsweapons:returning_knight': 1.1, 'bosses_of_mass_destruction:lich': 1.1, 'aquamirae:captain_cornelia': 1.1, 'graveyard:lich': 1.1, 'soulsweapons:moonknight': 1.1, 'minecraft:warden': 1.1, 'bosses_of_mass_destruction:gauntlet': 1.1, 'soulsweapons:chaos_monarch': 1.1, 'mebahelcreaturesdraugr:skeletal_dragon': 1.1, 'soulsweapons:accursed_lord_boss': 1.1, 'mutantmonsters:mutant_enderman': 1.1, 'minecraft:wither': 1.1, 'bosses_of_mass_destruction:obsidilith': 1.1, 'soulsweapons:day_stalker': 1.1, 'soulsweapons:night_prowler': 1.1, 'minecraft:ender_dragon': 1.1 }
+global.kpDanoExtra = { 'mutantmonsters:mutant_zombie': 0.95, 'mutantmonsters:mutant_skeleton': 0.75, 'soulsweapons:draugr_boss': 0.95, 'soulsweapons:night_shade': 0.95, 'aquamirae:maze_mother': 0.95, 'minecraft:elder_guardian': 0.95, 'bosses_of_mass_destruction:void_blossom': 0.95, 'mebahelcreaturesdraugr:draugr_overlord': 0.95, 'soulsweapons:returning_knight': 0.95, 'bosses_of_mass_destruction:lich': 0.95, 'aquamirae:captain_cornelia': 0.95, 'graveyard:lich': 0.95, 'soulsweapons:moonknight': 0.95, 'minecraft:warden': 0.95, 'bosses_of_mass_destruction:gauntlet': 0.95, 'soulsweapons:chaos_monarch': 0.95, 'mebahelcreaturesdraugr:skeletal_dragon': 0.95, 'soulsweapons:accursed_lord_boss': 0.95, 'mutantmonsters:mutant_enderman': 0.95, 'minecraft:wither': 0.95, 'bosses_of_mass_destruction:obsidilith': 0.95, 'soulsweapons:day_stalker': 0.95, 'soulsweapons:night_prowler': 0.95, 'minecraft:ender_dragon': 0.95 }
 
 function refuerzos(e, server) {
   var tipo = REFUERZOS[String(e.type)]
@@ -157,7 +157,7 @@ function asegurarVida(e) {
 EntityEvents.hurt(event => {
   if (!JEFES_VIDA[String(event.entity.type)]) return
   asegurarVida(event.entity)
-  ajustarVida(event.entity, event.server)
+  ajustarVida(event.entity)
   // El aviso de daño llega antes de restar la vida: se mira en el tick siguiente.
   var jefe = event.entity, server = event.server
   server.scheduleInTicks(1, () => { if (jefe.alive) refuerzos(jefe, server) })
@@ -171,7 +171,7 @@ EntityEvents.spawned(event => {
   var vida = base
   e.setMaxHealth(vida)
   e.setHealth(vida)
-  ajustarVida(e, event.server)
+  ajustarVida(e)
   event.server.scheduleInTicks(10, () => { if (e.alive) asegurarVida(e) })
 })
 

@@ -82,5 +82,9 @@
  "item.kubejs.witcher_rota_legs": "Grebas rotas (Witcher)",
  "item.kubejs.witcher_rota_feet": "Botas rotas (Witcher)",
  "item.kubejs.fragmento_coraza": "Fragmento de coraza",
- "item.kubejs.fragmento_coraza.desc": "Lo sueltan a veces los mobs duros (no los jefes). Fabrica armadura de clase de escalón 1."
+ "item.kubejs.fragmento_coraza.desc": "Lo sueltan zombies, esqueletos, piglins, saqueadores, draugr y otros enemigos; los más duros, más seguido. Fabrica armadura de clase de escalón 1.",
+ "item.kubejs.invocador_zombie": "Invocador de zombie mutante",
+ "item.kubejs.invocador_zombie.desc": "Clic derecho lejos de las waystones: en 3 segundos aparece un zombie mutante. Se gasta al usarlo.",
+ "item.kubejs.invocador_esqueleto": "Invocador de esqueleto mutante",
+ "item.kubejs.invocador_esqueleto.desc": "Clic derecho lejos de las waystones: en 3 segundos aparece un esqueleto mutante. Se gasta al usarlo."
 }

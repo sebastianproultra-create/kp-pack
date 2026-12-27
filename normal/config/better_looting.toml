@@ -1,0 +1,11 @@
+[Visual]
+enableTooltipPreview = false
+customOverlayTitle = "Botín"
+newLabelText = ""
+panelWidth = 150
+
+[Interaction]
+scrollMode = "STAND_STILL"
+
+[Core]
+enableSuperMerge = false

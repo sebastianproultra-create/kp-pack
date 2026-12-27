@@ -24,6 +24,18 @@ ServerEvents.recipes(event => {
   event.shaped('mythicmetals:copper_leggings', ['mmm', 'm m', 'm m'], CU).id('kp:cobre/grebas')
   event.shaped('mythicmetals:copper_boots', ['m m', 'm m'], CU).id('kp:cobre/botas')
 
+  // Dos mods usaban la misma receta y solo salía una de las dos piezas (pedido 2026-12-26).
+  var METAL = { iron: 'minecraft:iron_ingot', gold: 'minecraft:gold_ingot', diamond: 'minecraft:diamond' }
+  Object.keys(METAL).forEach(m => {
+    var K = { X: METAL[m], n: 'minecraft:iron_nugget', '#': '#c:wood_sticks' }
+    event.remove({ id: `simplyswords:${m}_sai` })
+    event.shaped(`simplyswords:${m}_sai`, ['nXn', ' # '], K).id(`kp:arma/${m}_sai`)
+    event.remove({ id: `simplyswords:${m}_spear` })
+    event.shaped(`simplyswords:${m}_spear`, [' nX', ' #n', '#  '], K).id(`kp:arma/${m}_spear`)
+  })
+  event.remove({ id: 'hybrid_aquatic:diving_boots' })
+  event.shaped('hybrid_aquatic:diving_boots', ['C C', 'L L'], { C: 'minecraft:copper_ingot', L: 'minecraft:leather' }).id('kp:cobre/botas_buceo')
+
   // Legendarias que partían de una pieza de netherite (ya no se fabrica): ahora parten del lingote.
   event.remove({ id: 'soulsweapons:chaos_helmet' })
   event.smithing('soulsweapons:chaos_helmet', 'minecraft:netherite_upgrade_smithing_template',

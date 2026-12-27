@@ -36,7 +36,7 @@ ItemEvents.tooltip(event => {
         continue
       }
       var titulo = n.d ? Text.of('Mejora en la mesa de herrería → ').gray().append(Text.translate('item.' + n.d.replace(':', '.')).aqua())
-        : Text.of('Versión olvidada, en la mesa de crafteo:').lightPurple()
+        : Text.of('Versión olvidada, en la mesa de armero:').lightPurple()
       text.add(linea++, titulo)
       text.add(linea++, kpMateriales(n.m))
     }
