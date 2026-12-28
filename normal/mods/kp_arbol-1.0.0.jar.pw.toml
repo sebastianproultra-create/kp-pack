@@ -1,0 +1,8 @@
+name = "kp_arbol-1.0.0.jar"
+filename = "kp_arbol-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sebastianproultra-create/kp-pack/main/archivos/mods/kp_arbol-1.0.0.jar"
+hash-format = "sha1"
+hash = "eafddd56d20ac93ed510a73fc48d79cb60c51768"

@@ -8,6 +8,10 @@ ServerEvents.recipes(event => {
   event.shaped('travelersbackpack:iron_tier_upgrade', ['AEA', 'ABA', 'AAA'], {
     A: '#c:iron_ingots', E: 'kubejs:esencia_mazmorra', B: 'travelersbackpack:blank_upgrade'
   }).id('kp:mochila_hierro')
+  // Alternativa sin jefe: fragmentos de coraza en vez de la esencia (pedido 2026-12-27).
+  event.shaped('travelersbackpack:iron_tier_upgrade', ['FAF', 'ABA', 'FAF'], {
+    A: '#c:iron_ingots', F: 'kubejs:fragmento_coraza', B: 'travelersbackpack:blank_upgrade'
+  }).id('kp:mochila_hierro_coraza')
   event.shaped('travelersbackpack:gold_tier_upgrade', ['AMA', 'MBM', 'AMA'], {
     A: '#c:gold_ingots', M: '#kp:metal_raro', B: 'travelersbackpack:blank_upgrade'
   }).id('kp:mochila_oro')

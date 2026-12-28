@@ -39,7 +39,9 @@
   // KubeJS no deja cambiar el daño en Fabric: lo hace el mod kp_dano, con el daño ya pasado por la armadura.
   Java.loadClass('kp.dano.Dano').poner(function (victima, fuente, golpe) {
     var g = reto(victima, fuente, golpe)
+    if (global.kpDragon) g = global.kpDragon(victima, fuente, g)
     if (global.kpArma) g = global.kpArma(victima, fuente, g)
+    if (global.kpMago) g = global.kpMago(victima, fuente, g)
     // Los bonus de conjunto (kp_conjuntos.js) van encima.
     if (global.kpConjunto) g = global.kpConjunto(victima, fuente, g)
     return global.kpRitmo ? global.kpRitmo(victima, fuente, g) : g

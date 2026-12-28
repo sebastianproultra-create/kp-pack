@@ -80,6 +80,8 @@ ServerEvents.tags('item', event => {
   // Condiciones de las Maestrías mágicas de la pestaña Armas (herramientas/maestrias.py).
   event.add('kp:arma/magia_danio', ['#rpg_series:weapon_type/damage_staff', '#rpg_series:weapon_type/damage_wand'])
   event.add('kp:arma/magia_sagrada', ['#rpg_series:weapon_type/healing_staff', '#rpg_series:weapon_type/healing_wand'])
+  // El mago de agua sirve con todos (kp_clases.js).
+  event.add('kp:arma/baston', ['#rpg_series:weapon_type/damage_staff', '#rpg_series:weapon_type/damage_wand', '#rpg_series:weapon_type/healing_staff', '#rpg_series:weapon_type/healing_wand'])
   // Puños rescatados (startup_scripts/kp_punos_ocultos.js): rama Knuckle y botín de únicas.
   var ocultos = ['ender_dragon_knuckle', 'elder_guardian_knuckle', 'wither_knuckle', 'glacial_knuckle'].map(p => 'forcemaster_rpg:' + p)
   event.add('forcemaster_rpg:knuckles', ocultos)

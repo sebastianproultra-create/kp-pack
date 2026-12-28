@@ -84,15 +84,50 @@ function clasesDelArma(stack) {
 }
 
 var CAT_CLASE = new RL('skill_tree_rpgs', 'class_skills')
-function claseDe(player) {
+function raizDe(player) {
   var cat = SkillsAPI.getCategory(CAT_CLASE).orElse(null)
   if (!cat) return null
   var lista = cat.streamUnlockedSkills(player).collect(Collectors.toList())
   for (var i = 0; i < lista.size(); i++) {
-    var c = RAIZ[String(lista.get(i).getId())]
-    if (c) return c
+    var id = String(lista.get(i).getId())
+    if (RAIZ[id]) return id
   }
   return null
+}
+function claseDe(player) {
+  var r = raizDe(player)
+  return r ? RAIZ[r] : null
+}
+
+// El mago de agua usa cualquier bastón o varita (pedido 2026-12-27): sin castigo, y el poder del elemento más fuerte
+// del bastón le cuenta también como agua (cada bastón solo da poder de su propio elemento).
+var RAIZ_AGUA = 'b7p70wd9hp5bh4ae'
+var ID_AGUA = UUID.fromString('a4d2f6b8-1c3e-4a5b-8f70-2e9d6c1b7a45')
+var baston = null
+function esBaston(stack) {
+  if (stack.isEmpty()) return false
+  if (!baston) baston = Ingredient.of('#kp:arma/baston')
+  return baston.test(stack)
+}
+function poderDe(stack, escuela) {
+  var attr = Registros.ATTRIBUTE.get(new RL('spell_power:' + escuela))
+  var suma = 0
+  if (attr) stack.getAttributeModifiers(Slot.MAINHAND).get(attr).forEach(m => { if (m.getOperation() == Operacion.ADDITION) suma += m.getAmount() })
+  return suma
+}
+function aguaDelBaston(p) {
+  var inst = p.getAttribute(Registros.ATTRIBUTE.get(new RL('spell_power:water')))
+  if (!inst) return
+  var arma = p.getMainHandItem(), extra = 0
+  if (esBaston(arma) && raizDe(p) == RAIZ_AGUA) {
+    var mejor = 0
+    ESCUELAS.forEach(e => { mejor = Math.max(mejor, poderDe(arma, e)) })
+    extra = Math.max(0, mejor - poderDe(arma, 'water'))
+  }
+  var puesto = inst.getModifier(ID_AGUA)
+  if ((puesto ? puesto.getAmount() : 0) == extra) return
+  if (puesto) inst.removeModifier(ID_AGUA)
+  if (extra > 0) inst.addTransientModifier(new Modificador(ID_AGUA, 'kp_baston_agua', extra, Operacion.ADDITION))
 }
 
 function aplicar(player, castigar) {
@@ -120,7 +155,9 @@ function tieneCastigo(player, attrId, uuid) {
 }
 
 function revisarArma(p) {
-  var manos = [clasesDelArma(p.getMainHandItem()), armaSecundaria(p.getOffhandItem())].filter(a => a)
+  var agua = raizDe(p) == RAIZ_AGUA
+  var manos = [agua && esBaston(p.getMainHandItem()) ? null : clasesDelArma(p.getMainHandItem()),
+    agua && esBaston(p.getOffhandItem()) ? null : armaSecundaria(p.getOffhandItem())].filter(a => a)
   var ajena = null
   if (manos.length) {
     var clase = claseDe(p)
@@ -139,7 +176,7 @@ function revisarArma(p) {
 }
 
 PlayerEvents.tick(event => {
-  if (event.player.getServer().getTickCount() % 10 == 0) revisarArma(event.player)
+  if (event.player.getServer().getTickCount() % 10 == 0) { revisarArma(event.player); aguaDelBaston(event.player) }
 })
 
 PlayerEvents.loggedIn(event => {
@@ -205,7 +242,25 @@ PlayerEvents.loggedIn(event => {
   event.player.persistentData.putInt('kp_armadura_ajena', 0)
   aplicarArmadura(event.player, 0)
 })
+// Los hechizos ignoran armadura y escudos, y las túnicas multiplican el bastón x2-x2,6: magos y elementales pegan menos (pedido 2026-12-27).
+// Lo llama kp_desafio.js. Solo hechizos: ni golpes con el bastón ni flechas ni curas.
+var DANO_MAGO = 0.75
+var ARMADURA_MAGIA = 0.5 // parte de lo que la armadura le quitaría a un arma que también le quita a su magia
+var Reglas = Java.loadClass('net.minecraft.world.damagesource.CombatRules')
+global.kpMago = function (victima, fuente, golpe) {
+  var a = fuente.actual
+  if (!a || !a.isPlayer() || a == victima) return golpe
+  // getType() dice 'player' también en los hechizos: hay que mirar el tipo registrado (minecraft: = golpe, flecha, poción).
+  var tipo = fuente.typeHolder().unwrapKey().orElse(null)
+  if (!tipo || String(tipo.location().getNamespace()) == 'minecraft') return golpe
+  var c = claseDe(a)
+  if (c != 'mago' && c != 'elemental') return golpe
+  golpe *= DANO_MAGO
+  var dureza = victima.getAttributeValue('minecraft:generic.armor_toughness')
+  return golpe - (golpe - Reglas.getDamageAfterAbsorb(golpe, victima.getArmorValue(), dureza)) * ARMADURA_MAGIA
+}
 global.kpClasesDelArma = clasesDelArma
 global.kpClaseDe = claseDe
 global.kpRevisarArma = revisarArma
+global.kpAguaDelBaston = aguaDelBaston
 })()

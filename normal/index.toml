@@ -118,7 +118,7 @@ hash = "0d138f4e503a0b57cee8703a3b4e2419d21dee1a65c66d4c9d14f793fc561cfe"
 
 [[files]]
 file = "config/better_looting.toml"
-hash = "332ecd78d40e5ca2bde4a09b45e0140e5156edb0281ae908c2b0fd76833b0b94"
+hash = "31b69e132a6e0923cf62bf7e3c37e0552ac70e4f7553a7bd38e38484f4c6cbf3"
 
 [[files]]
 file = "config/better_looting/skins/README.txt"
@@ -298,7 +298,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "dbcd445cd9caa5fc922e558c2405535baf308038c88dfe19123c9b2fd92ec8d5"
+hash = "29df059d97b8f13e360b0e8df11a883eff7c6b00448a8ccca9ac616678e797fa"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -522,7 +522,7 @@ hash = "e3405be4923e267264e0de6f94421bc32a5dd3e67372570cf591d23402e221cf"
 
 [[files]]
 file = "config/indium-renderer.properties"
-hash = "f89c03781c26c5b87aee21a7d80416136321037d13abc96cef94b480f2c639b5"
+hash = "009d11b7ba8e87d9a9983e71a84cfc6ca2cc68b15ab669a46d632b7e1491faae"
 
 [[files]]
 file = "config/iris.properties"
@@ -786,7 +786,7 @@ hash = "a154837d5183da4ba1112b30c1459e785a1e640e8409abce695edfb160021f9d"
 
 [[files]]
 file = "config/mrpgc_skill_tree/effects_v0.json"
-hash = "05b41a72f67a124d38bd3b7f979923b392651f31e642ae939a4c89f1f7ace55c"
+hash = "334d8b1aa2342e15d6365fa80ace99d4b40c9cd0caf7dbd1bfab58eaf233647a"
 
 [[files]]
 file = "config/mrpgc_skill_tree/tweaks_v0.json"
@@ -810,11 +810,11 @@ hash = "40a40330e7082ed9e8dcaebd8a2f602ce91d8c47df0137f875e3a5d2da551134"
 
 [[files]]
 file = "config/naturalist-client.properties"
-hash = "8499141b206a527d7f280e3659db4c777485742730d16caca136e6e38b722f4c"
+hash = "072c2b386222a8d91bb8bcd3728cd073aa99643682413fccfea716073193273d"
 
 [[files]]
 file = "config/naturalist-server.properties"
-hash = "1590f086a43df62dc668f42e222e45e1b052b242dc08a2bd454929b672f9ca25"
+hash = "8b1161a5e843f21b6275e96f10873abe38a2cc9beaa9a2dbdd278dc528fe409f"
 
 [[files]]
 file = "config/paladins/effects.json"
@@ -1007,6 +1007,10 @@ hash = "6a536b0a67d857d51af410e3dd438402fc6cb040ba87ab347498d5048d6c8745"
 [[files]]
 file = "config/smallships-client.toml"
 hash = "3dc59064c0d5fe6d61503a645ae8a85951e6cf6a52ffa3410844299b8ba18d71"
+
+[[files]]
+file = "config/smallships-server.toml"
+hash = "b46d713d312c663916356b9caa669c0f9e82787104dea0ae32943eff1d17565a"
 
 [[files]]
 file = "config/sodium-extra-options.json"
@@ -1962,11 +1966,11 @@ hash = "425eda1a28b21ddd6dd2888d93c1f0e092bd09a4cade3ea16663522f805b5876"
 
 [[files]]
 file = "kubejs/assets/mrpgc_skill_tree/lang/es_es.json"
-hash = "ac6ffc004dc55daf19dae8f70bd5b444cbd32fefe1bfdcb59727457499a643f6"
+hash = "841b9ff9e9fbf189cc91974432051a1bd342eb4b5b06fa7223f080dda21d3e35"
 
 [[files]]
 file = "kubejs/assets/mrpgc_skill_tree/lang/es_mx.json"
-hash = "ac6ffc004dc55daf19dae8f70bd5b444cbd32fefe1bfdcb59727457499a643f6"
+hash = "841b9ff9e9fbf189cc91974432051a1bd342eb4b5b06fa7223f080dda21d3e35"
 
 [[files]]
 file = "kubejs/assets/mythicmetals/lang/es_es.json"
@@ -2091,6 +2095,10 @@ hash = "bf0657e1b5958722092917ac2ba2676e27d3e71c363e6f97594f212643a87797"
 [[files]]
 file = "kubejs/config/common.properties"
 hash = "4263a2c532cb362e1bf7ae27862986c964580f2c3264e17adec2d0b3611b421e"
+
+[[files]]
+file = "kubejs/data/elemental_wizards_rpg/spell/aqua_waterball.json"
+hash = "2fa4e8c25f978c03f72a1a9b2045f203876349e9f58a8a87cc886bb774f4628e"
 
 [[files]]
 file = "kubejs/data/forcemaster_rpg/spell_assignments/elder_guardian_knuckle.json"
@@ -2398,7 +2406,7 @@ hash = "cb2a4c4e6c906acd4573a4e839263bdc9d84c62062cb81282e8d471524288b7f"
 
 [[files]]
 file = "kubejs/data/mrpgc_skill_tree/spell/weapon_aqua_staff_modifier_2.json"
-hash = "ab518baad397a38541a434d463ac0d61ff12d5b60403407553d43b1756c34604"
+hash = "e87e12d9264487bb03dcd5ce3fb856d29d23246d509810c4114a90a92012d7ff"
 
 [[files]]
 file = "kubejs/data/mrpgc_skill_tree/spell/weapon_aqua_staff_root.json"
@@ -2442,7 +2450,7 @@ hash = "88c5af5d1606039249876b9e1f24acb1c92bf82dbebdcfa91088aef1d6b06ca2"
 
 [[files]]
 file = "kubejs/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/definitions.json"
-hash = "f55af8f0208bb62f56e643d4884ae716b0cbcfe14c5f7b7a4ba045dea3ad360c"
+hash = "7da7dd7a6e1b1b333bc05e0debd5f7dcb191b506adbdeeda39e47dd74becdc4c"
 
 [[files]]
 file = "kubejs/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/skills.json"
@@ -3678,7 +3686,7 @@ hash = "5cf1423e9bd9352d9a1f20b3ba0666d4c78c6927677a1dc820788a517061aecc"
 
 [[files]]
 file = "kubejs/server_scripts/kp_clases.js"
-hash = "b294dbd07c5895b5db09dfce863ba2c74193564b544bebe5e6d0c8750d0ad930"
+hash = "23a82a560cce581e02a576b51d89122b7963d1bc2af4ac2b1b9330da9cdeee04"
 
 [[files]]
 file = "kubejs/server_scripts/kp_comparador.js"
@@ -3702,7 +3710,7 @@ hash = "82b087440364f1c40cfd30eb3d5ae9fb543f7850bc7545a7e7bf4a85321d472b"
 
 [[files]]
 file = "kubejs/server_scripts/kp_desafio.js"
-hash = "5bd5a70b5926c42504a465c05ee52c93b109284ef895951ac077b15ecaba41d6"
+hash = "d47138c00465a4ff58f79c98338fb823f037aee3baa9f97576a8cae00ba08ad3"
 
 [[files]]
 file = "kubejs/server_scripts/kp_diario.js"
@@ -3762,7 +3770,7 @@ hash = "a45d152230c1585dab624a58cbd2425ea6d5505bce0f0b633da39cad43b994ff"
 
 [[files]]
 file = "kubejs/server_scripts/kp_mochilas.js"
-hash = "a4dcca870e4ec6d9e1c849f7047119535b117eea1dcb7210346f2788acd8cc50"
+hash = "4f308029fdf5e9337a07bd5accb47a3c7bd4c0feef4bcc3713860ba2680ce75d"
 
 [[files]]
 file = "kubejs/server_scripts/kp_muerte.js"
@@ -3786,7 +3794,7 @@ hash = "c53b3ec586ff69b92094bb09ff94625ea102f091af234ad2c8edeabca15b0e5a"
 
 [[files]]
 file = "kubejs/server_scripts/kp_punos.js"
-hash = "2112ae268b7908d9d87cd3b57f2ef4b9b1d1bf0c5d936d3f840a7d733eb253b5"
+hash = "0d2200ec6a44bcf7c72b89f837f7771654127cd1d9d1630ed830ca7cfa58fbe6"
 
 [[files]]
 file = "kubejs/server_scripts/kp_reaparecer.js"
@@ -4323,6 +4331,11 @@ metafile = true
 [[files]]
 file = "mods/kp_ajustes.jar.pw.toml"
 hash = "4dfc5ba253e1023561805f55b2d164df1e1c4d1ea92ab964530960b38d88408e"
+metafile = true
+
+[[files]]
+file = "mods/kp_arbol-1.0.0.jar.pw.toml"
+hash = "9cae4282059640e64ad172d86b138a2c3f2e382c89ed2bbc1f7766d96641554d"
 metafile = true
 
 [[files]]
